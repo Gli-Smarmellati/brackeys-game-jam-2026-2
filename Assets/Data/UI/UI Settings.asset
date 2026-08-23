@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a4d9c68cff137240869025b1347e35e, type: 3}
+  m_Name: UI Settings
+  m_EditorClassIdentifier: 
+  m_settings:
+  - rid: 8622305844733935810
+  - rid: 8622305844733935811
+  - rid: 8622305844733935812
+  - rid: 8622305844733935813
+  - rid: 8622305844733935814
+  - rid: 8622305844733935815
+  - rid: 8622305844733935816
+  - rid: 8622305844733935817
+  - rid: 8622305844733935818
+  references:
+    version: 2
+    RefIds:
+    - rid: 8622305844733935810
+      type: {class: UiSharedSettings, ns: SmartUI.Runtime.Data, asm: SmartUI.Runtime}
+      data:
+        <Name>k__BackingField: Shared
+        m_themeChangeFadeTime: 1
+        m_highlightFadeTime: 0.15
+        m_highlightProgression:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - rid: 8622305844733935811
+      type: {class: UiLoadingScreen/UiLoadingSettings, ns: SmartUI.Runtime.UI, asm: SmartUI.Runtime}
+      data:
+        <Name>k__BackingField: Loading
+        m_fadeInTime: 0.5
+        m_fadeOutTime: 1
+        m_delay: 1
+    - rid: 8622305844733935812
+      type: {class: UiGenericFeedback/UiGenericSettings, ns: SmartUI.Runtime.UI.Feedbacks, asm: SmartUI.Runtime}
+      data:
+        <Name>k__BackingField: Generic
+        m_stateTransitionTime: 0.15
+    - rid: 8622305844733935813
+      type: {class: UiOutlineFeedback/UiOutlineSettings, ns: SmartUI.Runtime.UI.Feedbacks, asm: SmartUI.Runtime}
+      data:
+        <Name>k__BackingField: Outline
+        m_fadeInTime: 0.5
+        m_thicknessNormal: 8
+        m_thicknessSelected: 12
+    - rid: 8622305844733935814
+      type: {class: SmartPanelHideable/UiPanelHideSettings, ns: SmartUI.Runtime.UI.Components, asm: SmartUI.Runtime}
+      data:
+        <Name>k__BackingField: Panel
+        m_slideTime: 0.4
+    - rid: 8622305844733935815
+      type: {class: UiButton/UiButtonSettings, ns: SmartUI.Runtime.UI.Components, asm: SmartUI.Runtime}
+      data:
+        <Name>k__BackingField: Button
+        m_stateTransitionTime: 0.15
+    - rid: 8622305844733935816
+      type: {class: UiPage/UiPageSettings, ns: SmartUI.Runtime.UI.Components, asm: SmartUI.Runtime}
+      data:
+        <Name>k__BackingField: Page
+        m_fadeInTime: 0.5
+        m_fadeOutTime: 0.25
+        m_popInCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0.8
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        m_popOutCurve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - rid: 8622305844733935817
+      type: {class: UiTab/UiTabSettings, ns: SmartUI.Runtime.UI.Components, asm: SmartUI.Runtime}
+      data:
+        <Name>k__BackingField: Tab
+        m_scalePressTime: 0.15
+        m_pressAnimation:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 1
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 1
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        m_scaleReleaseTime: 0.5
+        m_releaseAnimation:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - rid: 8622305844733935818
+      type: {class: UiToggle/UiToggleSettings, ns: SmartUI.Runtime.UI.Components, asm: SmartUI.Runtime}
+      data:
+        <Name>k__BackingField: Toggle
+        m_stateTransitionTime: 0.15
+        m_toggleFadeTime: 0.4
