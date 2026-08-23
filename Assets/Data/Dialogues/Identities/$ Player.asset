@@ -9,10 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d38e2e46e7c2449699a34365dcc2b756, type: 3}
+  m_Script: {fileID: 11500000, guid: f300699b089f4fcebba26f57c3182b75, type: 3}
   m_Name: $ Player
   m_EditorClassIdentifier: 
   <Uid>k__BackingField: player
   <Name>k__BackingField: Player
   <Title>k__BackingField: 
   <Aka>k__BackingField: 
+  <Portrait>k__BackingField: {fileID: 21300000, guid: 8f12948578fb0a24bac52ec18ee4850a, type: 3}
