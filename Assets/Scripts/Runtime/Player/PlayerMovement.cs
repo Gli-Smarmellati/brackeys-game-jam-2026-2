@@ -29,7 +29,7 @@ namespace Runtime.Player
             if (_animator == null)
                 _animator = GetComponent<Animator>();
 
-            if (_spriteRenderer == null) ;
+            if (_spriteRenderer == null) { }
         }
 
         private void Start()
@@ -39,14 +39,14 @@ namespace Runtime.Player
 
         void Update()
         {
-            float moveX = Input.GetAxisRaw("Horizontal");
-            float moveZ = Input.GetAxisRaw("Vertical");
+            float inputX = Input.GetAxisRaw("Horizontal");
+            float inputZ = Input.GetAxisRaw("Vertical");
 
-            _movement = new Vector3(moveX, 0f, moveZ).normalized;
+            _movement = MovementBasedOnCamera(inputX, inputZ);
 
-            if (moveX != 0 && _spriteRenderer != null)
+            if (inputX != 0 && _spriteRenderer != null)
             {
-                _spriteRenderer.flipX = moveX < 0;
+                _spriteRenderer.flipX = inputX < 0;
             }
 
             if (_animator != null)
@@ -59,6 +59,24 @@ namespace Runtime.Player
         {
             Vector3 targetVelocity = _movement * _moveSpeed;
             _rb.linearVelocity = new Vector3(targetVelocity.x, _rb.linearVelocity.y, targetVelocity.z);
+        }
+
+        private Vector3 MovementBasedOnCamera(float hMove, float vMove)
+        {
+            Vector3 result;
+            
+            Transform camTransform = Camera.main.transform;
+            Vector3 forward = camTransform.forward;
+            Vector3 right = camTransform.right;
+
+            forward.y = 0f;
+            right.y = 0f;
+            forward.Normalize();
+            right.Normalize();
+
+            result = (forward * vMove + right * hMove).normalized;
+
+            return result;
         }
     }
 }
