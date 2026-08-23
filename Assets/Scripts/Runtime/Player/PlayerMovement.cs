@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 namespace Runtime.Player
 {
@@ -17,6 +18,7 @@ namespace Runtime.Player
 
         private Rigidbody _rb;
         private Vector3 _movement;
+        private Camera _camera;
 
         void Awake()
         {
@@ -29,12 +31,16 @@ namespace Runtime.Player
             if (_animator == null)
                 _animator = GetComponent<Animator>();
 
-            if (_spriteRenderer == null) { }
+            if (_spriteRenderer == null) Debug.LogWarning("Sprite renderer not found");
+
+            _camera = Camera.main;
+            if (_camera == null) Debug.LogWarning("Camera not found");
         }
 
         private void Start()
         {
             _rb.freezeRotation = true;
+            _rb.interpolation = RigidbodyInterpolation.Interpolate;
         }
 
         void Update()
@@ -65,7 +71,7 @@ namespace Runtime.Player
         {
             Vector3 result;
             
-            Transform camTransform = Camera.main.transform;
+            Transform camTransform = _camera.transform;
             Vector3 forward = camTransform.forward;
             Vector3 right = camTransform.right;
 
