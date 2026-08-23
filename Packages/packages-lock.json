@@ -7,7 +7,7 @@
       "dependencies": {
         "com.itstheconnection.variables-system": "0.0.1"
       },
-      "hash": "4df2b4ba4d5f758a5233d4c0d814b30bf201591c"
+      "hash": "55729238d2e7424bc53b78b9e25b17f417296ea6"
     },
     "com.itstheconnection.izinspector": {
       "version": "https://www.gitlab.com/untold/izinspector.git",
@@ -35,7 +35,7 @@
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "dfaf15e59972bc102ae0f5a13e77adaba6f2aee8"
+      "hash": "bd9f2c2c4d6c68038c6f503ad9b0e3251a30f4b4"
     },
     "com.itstheconnection.variables-system": {
       "version": "https://www.gitlab.com/untold/variables-system.git",
