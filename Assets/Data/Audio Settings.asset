@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06d23e1b14e94914b6720cdf16b43fb9, type: 3}
+  m_Name: Audio Settings
+  m_EditorClassIdentifier: 
+  m_MainBusName: bus:/Main
+  m_MusicBusName: bus:/Main/Music
+  m_SfxBusName: bus:/Main/Sfx
+  m_MainBusVolume:
+    <Name>k__BackingField: mainBusVolume
+    <DefaultValue>k__BackingField: 1
+  m_MusicBusVolume:
+    <Name>k__BackingField: musicBusVolume
+    <DefaultValue>k__BackingField: 1
+  m_SfxBusVolume:
+    <Name>k__BackingField: sfxBusVolume
+    <DefaultValue>k__BackingField: 1
