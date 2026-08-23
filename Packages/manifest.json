@@ -2,6 +2,7 @@
   "dependencies": {
     "com.itstheconnection.izinspector": "https://www.gitlab.com/untold/izinspector.git",
     "com.itstheconnection.smart-ui": "https://www.gitlab.com/untold/unity-smart-ui.git",
+    "com.unity.cinemachine": "3.1.7",
     "com.unity.feature.2d": "2.0.1",
     "com.unity.ide.rider": "3.0.40",
     "com.unity.ide.visualstudio": "2.0.27",

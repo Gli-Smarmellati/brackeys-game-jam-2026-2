@@ -1,35 +1,29 @@
 using UnityEngine;
+using Unity.Cinemachine;
 namespace Runtime.Player
 {
-
+    [AddComponentMenu("Core/Camera Movement Controller")]
     public class CameraFollow : MonoBehaviour
     {
         [Header("Configuration")]
+        [SerializeField] private CinemachineCamera _cinemachineCamera;
         [SerializeField] private Transform _target;
-
-        [SerializeField] private Vector3 _offset = new Vector3(-10f, 10f, -10f);
-
-        [SerializeField] private float smoothTime = 0.2f;
-
-        private Vector3 _currentVelocity;
 
         private void Awake()
         {
+            if (_cinemachineCamera == null)
+                _cinemachineCamera = GetComponent<CinemachineCamera>();
+
             if (_target == null)
             {
                 GameObject player = GameObject.FindWithTag("Player");
-                if (player != null)
-                    _target = player.transform;
+                if (player != null) _target = player.transform;
             }
-        }
 
-        private void LateUpdate()
-        {
-            if (_target == null) return;
-
-            Vector3 targetPosition = _target.position + _offset;
-
-            transform.position = Vector3.SmoothDamp(transform.position, targetPosition, ref _currentVelocity, smoothTime);
+            if (_cinemachineCamera != null && _target != null)
+            {
+                _cinemachineCamera.Target.TrackingTarget = _target;
+            }
         }
     }
 }
