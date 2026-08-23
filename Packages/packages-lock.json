@@ -1,5 +1,14 @@
 {
   "dependencies": {
+    "com.itstheconnection.branched-dialogues": {
+      "version": "https://gitlab.com/untold/branched-dialogue.git#experimental/total-graph",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.itstheconnection.variables-system": "0.0.1"
+      },
+      "hash": "4df2b4ba4d5f758a5233d4c0d814b30bf201591c"
+    },
     "com.itstheconnection.izinspector": {
       "version": "https://www.gitlab.com/untold/izinspector.git",
       "depth": 0,
@@ -7,12 +16,42 @@
       "dependencies": {},
       "hash": "5b84c5bd5d867e3005a22d90dd84b73b7ea6124e"
     },
+    "com.itstheconnection.knowledge": {
+      "version": "https://www.gitlab.com/untold/knowledge.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "9162fbfdf1a67573cd27e21aad905595301e3a0c"
+    },
     "com.itstheconnection.smart-ui": {
       "version": "https://www.gitlab.com/untold/unity-smart-ui.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
       "hash": "c2392f0df4f55d6e30d827cf165ca0b06ea60bee"
+    },
+    "com.itstheconnection.totalgraph": {
+      "version": "https://www.gitlab.com/untold/total-graph.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "dfaf15e59972bc102ae0f5a13e77adaba6f2aee8"
+    },
+    "com.itstheconnection.variables-system": {
+      "version": "https://www.gitlab.com/untold/variables-system.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "02ddbe95227802fbf67cac580800d1c26b822d88"
+    },
+    "com.qiaozhilei.easy-text-effects": {
+      "version": "https://github.com/LeiQiaoZhi/Easy-Text-Effects-for-Unity.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.ugui": "1.0.0"
+      },
+      "hash": "102249bba7e95ec4f3c3cfbaf4f0afd9b1b4ccce"
     },
     "com.unity.2d.animation": {
       "version": "10.2.3",
