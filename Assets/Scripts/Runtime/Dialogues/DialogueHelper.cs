@@ -48,6 +48,7 @@ namespace Runtime.Dialogues
         #endregion
 
         #region Private Methods
+        protected override DialogueSO OnGetDialogue() => m_Dialogue;
         #endregion
 
         #region Event Methods
