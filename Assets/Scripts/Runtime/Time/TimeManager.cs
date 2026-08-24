@@ -6,7 +6,7 @@ public class TimeManager : MonoBehaviour
     public float MaxTime = 5f;
     private float TimeLeft;
 
-    private void Start()
+    private void Awake()
     {
         TimeLeft = MaxTime;
     }
@@ -16,9 +16,9 @@ public class TimeManager : MonoBehaviour
         return TimeLeft;
     }
 
-    public void SpendTime(float timeSpend)
+    public void SpendTime(float timeSpent)
     {
-        TimeLeft -= timeSpend;
+        TimeLeft -= timeSpent;
         if (TimeLeft < 0)
         {
             TimeLeft = 0;

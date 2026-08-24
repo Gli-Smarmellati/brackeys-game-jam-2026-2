@@ -12,7 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7374f944cd1fca14aa98fdb7312ccb7b, type: 3}
   m_Name: Find Phone
   m_EditorClassIdentifier: 
-  name: Find Phone
-  timeCost: 30
+  timeCost: 0.5
   repeatable: 0
   prerequisites: []

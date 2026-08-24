@@ -5,23 +5,22 @@ using UnityEngine;
 
 public class ActionManager : MonoBehaviour
 {
-    [SerializeField] private TimeManager timeManager;
     public List<Action> completedActions;
+    [SerializeField] private TimeManager timeManager;
 
-    private bool IsActionCompleted(Action action)
-    {
-        if (completedActions.Contains(action))
-        {
-            return true;
-        }
-
-        return false;
-    }
+    private bool IsActionCompleted(Action action) => completedActions.Contains(action);
 
     private bool IsActionDoable(Action action)
     {
+        if (IsActionCompleted(action) && !action.repeatable)
+        {
+            Debug.Log($"Action {action.name} is not doable because it has already been completed and is not repeatable.");
+            return false;
+        }
+
         if (timeManager.GetTimeLeft() < action.timeCost)
         {
+            Debug.Log($"Action {action.name} is not doable because there is not enough time left.");
             return false;
         }
 
@@ -31,6 +30,7 @@ public class ActionManager : MonoBehaviour
             {
                 if (!IsActionCompleted(prereq))
                 {
+                    Debug.Log($"Action {action.name} is not doable because prerequisite {prereq.name} is not completed.");
                     return false;
                 }
             }
@@ -39,7 +39,7 @@ public class ActionManager : MonoBehaviour
         return true;
     }
 
-    private void DoAction(Action action)
+    public void DoAction(Action action)
     {
         if (IsActionDoable(action))
         {

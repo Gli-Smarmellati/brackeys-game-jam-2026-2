@@ -164,6 +164,55 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1701818962
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1701818964}
+  - component: {fileID: 1701818963}
+  m_Layer: 0
+  m_Name: Test Main
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1701818963
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1701818962}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d4c402230cc7b44c913a60b1249d9e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  actionManager: {fileID: 1789204688}
+  timeManager: {fileID: 1553015418}
+  findPhone: {fileID: 11400000, guid: 267468a5791530049b532d8876b9373b, type: 2}
+  hackPhone: {fileID: 11400000, guid: d6786fd8400a3c449ad67719551f8c1e, type: 2}
+  messageContact: {fileID: 11400000, guid: d61770d7d321ff8489ef413a4124a06d, type: 2}
+--- !u!4 &1701818964
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1701818962}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 26.556156, y: 52.917946, z: -2.3153558}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1786184084
 GameObject:
   m_ObjectHideFlags: 0
@@ -330,8 +379,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2369a63dfc36af4693ba0451861cde8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timeManager: {fileID: 1553015418}
   completedActions: []
+  timeManager: {fileID: 1553015418}
 --- !u!4 &1789204689
 Transform:
   m_ObjectHideFlags: 0
@@ -354,3 +403,4 @@ SceneRoots:
   - {fileID: 1786184087}
   - {fileID: 1789204689}
   - {fileID: 1553015419}
+  - {fileID: 1701818964}
