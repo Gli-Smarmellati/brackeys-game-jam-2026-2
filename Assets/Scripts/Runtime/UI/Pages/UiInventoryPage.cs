@@ -46,6 +46,9 @@ namespace Runtime.UI.Pages
 
             PopulateInventory();
 
+            if (_cards.Count <= 0)
+                return;
+
             try
             {
                 EventSystem.current?.SetSelectedGameObject(_cards[0].gameObject);
@@ -54,6 +57,8 @@ namespace Runtime.UI.Pages
             {
                 _cards[0].Select();
             }
+
+            OnCardSelected(_cards[0]);
         }
         #endregion
 
@@ -91,21 +96,21 @@ namespace Runtime.UI.Pages
 
         private void PopulateInventory()
         {
-            // TODO - Bind to GameManager for player's context
-            /*var player = GameManager.Singleton.GetPlayer();
+            var player = GameManager.Singleton.GetPlayer();
             var inventory = player.Inventory;
-            EnsureCardsAmount(inventory.Count);
+            var items = inventory.GetItems();
+            EnsureCardsAmount(items.Count);
 
-            for (var i = 0; i < inventory.Count; i++)
+            for (var i = 0; i < items.Count; i++)
             {
-                var item = inventory[i];
+                var item = items[i];
                 var card = _cards[i];
-                item.GetAll(out Sprite itemIcon, out string itemName, out string itemDescription);
+                item.GetAll(out var itemIcon, out var itemName, out var itemDescription);
                 card.SetImage(itemIcon);
                 card.SetInfo(itemName, itemDescription);
                 card.Data = item;
                 card.gameObject.SetActive(true);
-            }*/
+            }
         }
         #endregion
 

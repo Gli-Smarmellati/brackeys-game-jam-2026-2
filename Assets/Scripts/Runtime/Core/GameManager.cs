@@ -1,4 +1,5 @@
 using Izinspector.Runtime.Types;
+using Runtime.Player;
 using Runtime.UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -11,6 +12,7 @@ namespace Runtime.Core
     public enum GameState {
         Playing,
         Paused,
+        Journal,
         Tutorial,
         GameOver
     }
@@ -20,7 +22,7 @@ namespace Runtime.Core
     {
         #region Public Variables
         [Header("References")]
-        // [SerializeField] private PlayerContext m_Player;
+        [SerializeField] private PlayerContext m_Player;
 
         [Header("Settings")]
         [SerializeField, TextArea(2, 4)] private string m_playerDeathLoseReason;
@@ -31,6 +33,7 @@ namespace Runtime.Core
 
         #region Private Variables
         private InputAction _pauseAction;
+        private InputAction _openJournalAction;
         #endregion
 
         #region Properties
@@ -48,8 +51,8 @@ namespace Runtime.Core
                 return;
 #endif
 
-            // if (!m_Player)
-            //     m_Player = FindAnyObjectByType<PlayerContext>();
+            if (!m_Player)
+                m_Player = FindAnyObjectByType<PlayerContext>();
         }
 
         protected override void OnAwaken()
@@ -57,6 +60,10 @@ namespace Runtime.Core
             _pauseAction = m_Inputs.FindAction("Pause");
             _pauseAction.performed += OnPauseInput;
             _pauseAction.Enable();
+
+            _openJournalAction = m_Inputs.FindAction("Journal");
+            _openJournalAction.performed += OnOpenJournalInput;
+            _openJournalAction.Enable();
 
             State = GameState.Playing;
         }
@@ -73,11 +80,14 @@ namespace Runtime.Core
 
             _pauseAction.performed -= OnPauseInput;
             _pauseAction.Disable();
+
+            _openJournalAction.performed -= OnOpenJournalInput;
+            _openJournalAction.Disable();
         }
         #endregion
 
         #region Public Methods
-        // public PlayerContext GetPlayer() => m_Player;
+        public PlayerContext GetPlayer() => m_Player;
 
         public void PauseGame()
         {
@@ -103,6 +113,18 @@ namespace Runtime.Core
             State = GameState.Playing;
             OnGameStateChanged?.Invoke(State);
             Time.timeScale = 1;
+        }
+
+        public void OpenJournal()
+        {
+            if (State != GameState.Playing)
+            {
+                if (LogWarning()) Debug.LogWarning("Couldn't open journal\nGame is not running\n", this);
+                return;
+            }
+
+            State = GameState.Journal;
+            OnGameStateChanged?.Invoke(State);
         }
 
         public void RequestTutorial(TutorialInfoSO tutorial)
@@ -156,6 +178,14 @@ namespace Runtime.Core
             if (State == GameState.Playing)
                 PauseGame();
             else if (State == GameState.Paused)
+                ResumeGame();
+        }
+
+        private void OnOpenJournalInput(InputAction.CallbackContext ctx)
+        {
+            if (State == GameState.Playing)
+                OpenJournal();
+            else if (State == GameState.Journal)
                 ResumeGame();
         }
         #endregion

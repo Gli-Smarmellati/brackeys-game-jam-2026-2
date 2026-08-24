@@ -63,8 +63,7 @@ namespace Runtime.UI.Pages
 
         private void PopulateNotebook()
         {
-            // TODO - Bind to GameManager for player's context
-            /*var player = GameManager.Singleton.GetPlayer();
+            var player = GameManager.Singleton.GetPlayer();
             var notebook = player.Notebook;
             var notes = notebook.GetNotes();
             EnsureParagraphsAmount(notes.Count);
@@ -76,7 +75,7 @@ namespace Runtime.UI.Pages
                 var itemDescription = item.GetDescription();
                 paragraph.SetLabel(itemDescription);
                 paragraph.gameObject.SetActive(true);
-            }*/
+            }
         }
         #endregion
     }

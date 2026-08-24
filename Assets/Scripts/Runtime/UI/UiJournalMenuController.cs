@@ -9,8 +9,7 @@ namespace Runtime.UI {
     {
         #region Public Variables
         [Header("References")]
-        [SerializeField] private UiPausePage m_PausePage;
-        [SerializeField] private UiTutorialPage m_TutorialPage;
+        [SerializeField] private UiJournalPage m_JournalPage;
         #endregion
 
         #region Behaviour Callbacks
@@ -18,11 +17,8 @@ namespace Runtime.UI {
         {
             GameManager.OnGameStateChanged += OnGameStateChanged;
 
-            m_PausePage.Hide(false);
-            m_PausePage.OnStateChanged += OnPageStateChanged;
-
-            m_TutorialPage.Hide(false);
-            m_TutorialPage.OnStateChanged += OnPageStateChanged;
+            m_JournalPage.Hide(false);
+            m_JournalPage.OnStateChanged += OnPageStateChanged;
         }
 
         protected override void OnDisable()
@@ -34,21 +30,10 @@ namespace Runtime.UI {
         #region Event Methods
         private void OnGameStateChanged(GameState state, TutorialInfoSO tutorial)
         {
-            if (state == GameState.Paused)
-                m_PausePage.Show();
-            else if (state == GameState.Tutorial)
-            {
-                if (!tutorial)
-                    return;
-
-                m_TutorialPage.SetInfo(tutorial);
-                m_TutorialPage.Show();
-            }
-            else
-            {
-                m_PausePage.Hide();
-                m_TutorialPage.Hide();
-            }
+            if (state == GameState.Journal)
+                m_JournalPage.Show();
+            else if (state != GameState.Tutorial)
+                m_JournalPage.Hide();
         }
 
         private void OnPageStateChanged(bool isVisible)
