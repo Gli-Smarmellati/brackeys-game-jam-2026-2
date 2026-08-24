@@ -1,5 +1,6 @@
 using BranchedDialogues.Runtime.Core;
 using Runtime.Dialogues;
+using SmartUI.Runtime.UI.Components;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -8,7 +9,7 @@ using UnityEngine.UI;
 namespace BranchedDialogues.Runtime.UI
 {
     [AddComponentMenu("Dialogues/UI/Dialogue Bubble Dynamic (UI)")]
-    public class UiDialogueBubbleDynamic : UIBehaviour
+    public class UiDialogueBubbleDynamic : SmartSelectable, IPointerClickHandler, ISubmitHandler
     {
         #region Public Variables
         [Header("References")]
@@ -16,10 +17,13 @@ namespace BranchedDialogues.Runtime.UI
         [SerializeField] private Image m_PortraitRight;
 
         [Space]
+        [SerializeField] private TMP_Text m_SpeakerNameText;
         [SerializeField] private TMP_Text m_Text;
 
         [Header("Settings")]
         [SerializeField] private IdentitySO m_PlayerIdentity;
+        [SerializeField] private HorizontalAlignmentOptions m_PlayerTextAlignment;
+        [SerializeField] private HorizontalAlignmentOptions m_NormalTextAlignment;
         #endregion
 
         #region Private Variables
@@ -34,12 +38,22 @@ namespace BranchedDialogues.Runtime.UI
         #region Behaviour Callbacks
         protected override void Awake()
         {
+#if UNITY_EDITOR
+            if (!Application.isPlaying)
+                return;
+#endif
+
             _rect = GetComponent<RectTransform>();
             _parentRect = transform.parent.GetComponent<RectTransform>();
         }
 
         protected override void Start()
         {
+#if UNITY_EDITOR
+            if (!Application.isPlaying)
+                return;
+#endif
+
             var canvas = GetComponentInParent<Canvas>();
             _camera = canvas.worldCamera ?? Camera.main;
 
@@ -49,8 +63,29 @@ namespace BranchedDialogues.Runtime.UI
             gameObject.SetActive(false);
         }
 
+        protected override void OnEnable()
+        {
+            base.OnEnable();
+
+#if UNITY_EDITOR
+            if (!Application.isPlaying)
+                return;
+#endif
+
+            try
+            {
+                EventSystem.current?.SetSelectedGameObject(gameObject);
+            }
+            catch {}
+        }
+
         private void Update()
         {
+#if UNITY_EDITOR
+            if (!Application.isPlaying)
+                return;
+#endif
+
             if (!_target.Transform)
                 return;
 
@@ -60,9 +95,26 @@ namespace BranchedDialogues.Runtime.UI
 
         protected override void OnDestroy()
         {
+#if UNITY_EDITOR
+            if (!Application.isPlaying)
+                return;
+#endif
+
             DialogueManager.OnSpeechRequested -= OnSpeech;
             DialogueManager.OnSpeechDismiss -= OnDismissSpeech;
         }
+        #endregion
+
+        #region Overrides
+        public void OnPointerClick(PointerEventData eventData)
+        {
+            if (eventData.button != PointerEventData.InputButton.Left)
+                return;
+
+            Continue();
+        }
+
+        public void OnSubmit(BaseEventData eventData) => Continue();
         #endregion
 
         #region Public Methods
@@ -81,11 +133,16 @@ namespace BranchedDialogues.Runtime.UI
                 m_PortraitLeft.gameObject.SetActive(!isPlayer);
                 m_PortraitRight.gameObject.SetActive(isPlayer);
 
+                identity.TryGetName(out var characterName);
+                m_SpeakerNameText.text = characterName;
+                m_SpeakerNameText.horizontalAlignment = isPlayer ? m_PlayerTextAlignment : m_NormalTextAlignment;
+
                 var portrait = isPlayer ? m_PortraitRight : m_PortraitLeft;
                 portrait.sprite = identity.Portrait;
             }
             else
             {
+                m_SpeakerNameText.gameObject.SetActive(false);
                 m_PortraitLeft.gameObject.SetActive(false);
                 m_PortraitRight.gameObject.SetActive(false);
             }

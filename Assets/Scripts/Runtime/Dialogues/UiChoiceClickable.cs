@@ -1,26 +1,37 @@
-using BranchedDialogues.Runtime.UI;
+using BranchedDialogues.Runtime.Core;
+using SmartUI.Runtime.UI.Components;
+using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 namespace Runtime.Dialogues
 {
     [AddComponentMenu("Dialogues/UI/Choice Clickable (UI)")]
-    public class UiChoiceClickable : UiChoice
+    public class UiChoiceClickable : SmartSelectable, ISubmitHandler, ICancelHandler
     {
         [Header("References")]
         [SerializeField] private Image m_ProgressBar;
+        [SerializeField] private TMP_Text m_text;
 
         [Header("Settings")]
         [SerializeField] private float m_ProgressBarSpeed = 2f;
 
+        public UnityEvent<Choice> onChosen;
+
         private float _time;
         private bool _isPointerDown;
 
-        protected override void Awake()
-        {
-            base.Awake();
+        #region Properties
+        public Choice Choice { get; private set; }
+        #endregion
 
+        protected override void OnEnable()
+        {
+            base.OnEnable();
+
+            _isPointerDown = false;
             m_ProgressBar.fillAmount = _time = 0f;
         }
 
@@ -35,10 +46,18 @@ namespace Runtime.Dialogues
             if (_time < 1f)
                 return;
 
-            OnSubmit(null);
+            onChosen?.Invoke(Choice);
         }
 
         #region Overrides
+        public void OnSubmit(BaseEventData eventData) => _isPointerDown = true;
+
+        public void OnCancel(BaseEventData eventData)
+        {
+            _isPointerDown = false;
+            m_ProgressBar.fillAmount = _time = 0f;
+        }
+
         public override void OnPointerDown(PointerEventData eventData)
         {
             base.OnPointerDown(eventData);
@@ -57,6 +76,23 @@ namespace Runtime.Dialogues
             base.OnPointerExit(eventData);
             _isPointerDown = false;
             m_ProgressBar.fillAmount = _time = 0f;
+        }
+        #endregion
+
+        #region Public Methods
+        public void ShowOption(Choice choice)
+        {
+            Choice = choice;
+            gameObject.SetActive(choice != null);
+
+            if (Choice != null)
+                m_text.text = Choice.Text;
+        }
+
+        public void HideOption()
+        {
+            Choice = null;
+            gameObject.SetActive(false);
         }
         #endregion
     }
