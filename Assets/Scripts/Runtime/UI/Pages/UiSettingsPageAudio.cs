@@ -1,5 +1,4 @@
-// TODO - Relink AudioManager
-/*using Runtime.Audio;
+using Runtime.Audio;
 using SmartUI.Runtime.UI.Components;
 using UnityEngine;
 
@@ -63,4 +62,4 @@ namespace Runtime.UI.Pages {
         }
         #endregion
     }
-}*/
+}

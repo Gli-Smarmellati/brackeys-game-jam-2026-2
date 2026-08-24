@@ -1,5 +1,5 @@
 using Izinspector.Runtime.Types;
-// using Runtime.Core;
+using Runtime.Core;
 using SmartUI.Runtime.UI;
 using SmartUI.Runtime.UI.Components;
 using UnityEngine;
@@ -20,12 +20,6 @@ namespace Runtime.UI.Pages
         [SerializeField] private SceneReference m_MainMenuScene;
         #endregion
 
-        #region Private Variables
-        #endregion
-
-        #region Properties
-        #endregion
-
         #region Behaviour Callbacks
         protected override void Awake()
         {
@@ -33,15 +27,9 @@ namespace Runtime.UI.Pages
 
             m_ResumeButton.OnClicked += OnResume;
             m_BackToMenuButton.OnClicked += OnBackToMenu;
-            // m_RestartButton.OnClicked += OnRestart;
+            m_RestartButton.OnClicked += OnRestart;
             m_QuitButton.OnClicked += OnQuit;
         }
-        #endregion
-
-        #region Public Methods
-        #endregion
-
-        #region Private Methods
         #endregion
 
         #region Event Methods
@@ -49,8 +37,7 @@ namespace Runtime.UI.Pages
 
         private void OnBackToMenu(UiButton caller) => UiLoadingScreen.Singleton.TryLoadScenes(m_MainMenuScene);
 
-        // TODO - Relink GameManager
-        // private void OnRestart(UiButton caller) => UiLoadingScreen.Singleton.TryLoadScenes(GameManager.Singleton.gameObject.scene.path);
+        private void OnRestart(UiButton caller) => UiLoadingScreen.Singleton.TryLoadScenes(GameManager.Singleton.gameObject.scene.path);
 
         private void OnQuit(UiButton caller)
         {

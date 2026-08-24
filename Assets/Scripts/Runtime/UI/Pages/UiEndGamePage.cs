@@ -1,5 +1,5 @@
 using Izinspector.Runtime.Types;
-// using Runtime.Core;
+using Runtime.Core;
 using SmartUI.Runtime.UI;
 using SmartUI.Runtime.UI.Components;
 using TMPro;
@@ -22,12 +22,6 @@ namespace Runtime.UI.Pages
         [SerializeField] private SceneReference m_MainMenuScene;
         #endregion
 
-        #region Private Variables
-        #endregion
-
-        #region Properties
-        #endregion
-
         #region Behaviour Callbacks
         protected override void Awake()
         {
@@ -36,23 +30,16 @@ namespace Runtime.UI.Pages
             m_RetryButton.OnClicked += OnRetry;
             m_MenuButton.OnClicked += OnBackToMenu;
 
-            // TODO - Relink GameManager
-            // GameManager.OnGameEnd += OnGameLost;
+            GameManager.OnGameEnd += OnGameLost;
 
             gameObject.SetActive(false);
         }
 
         protected override void OnDestroy()
         {
-            // GameManager.OnGameEnd -= OnGameLost;
+            GameManager.OnGameEnd -= OnGameLost;
             base.OnDestroy();
         }
-        #endregion
-
-        #region Public Methods
-        #endregion
-
-        #region Private Methods
         #endregion
 
         #region Event Methods

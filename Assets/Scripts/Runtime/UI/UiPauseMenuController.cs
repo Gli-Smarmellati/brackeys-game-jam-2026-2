@@ -1,5 +1,4 @@
-// TODO - Relink GameManager
-/*using Runtime.Core;
+using Runtime.Core;
 using Runtime.UI.Pages;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -13,12 +12,6 @@ namespace Runtime.UI
         [Header("References")]
         [SerializeField] private UiPausePage m_PausePage;
         [SerializeField] private UiTutorialPage m_TutorialPage;
-        #endregion
-
-        #region Private Variables
-        #endregion
-
-        #region Properties
         #endregion
 
         #region Behaviour Callbacks
@@ -37,12 +30,6 @@ namespace Runtime.UI
         {
             GameManager.OnGameStateChanged -= OnGameStateChanged;
         }
-        #endregion
-
-        #region Public Methods
-        #endregion
-
-        #region Private Methods
         #endregion
 
         #region Event Methods
@@ -74,4 +61,4 @@ namespace Runtime.UI
         }
         #endregion
     }
-}*/
+}
