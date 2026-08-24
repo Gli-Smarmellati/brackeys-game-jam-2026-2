@@ -88,28 +88,28 @@ MonoBehaviour:
       type: {class: UiPage/UiPageSettings, ns: SmartUI.Runtime.UI.Components, asm: SmartUI.Runtime}
       data:
         <Name>k__BackingField: Page
-        m_fadeInTime: 0.5
-        m_fadeOutTime: 0.25
+        m_fadeInTime: 0.25
+        m_fadeOutTime: 0.15
         m_popInCurve:
           serializedVersion: 2
           m_Curve:
           - serializedVersion: 3
             time: 0
             value: 0.8
-            inSlope: 0
-            outSlope: 0
+            inSlope: 0.41302785
+            outSlope: 0.41302785
             tangentMode: 0
             weightedMode: 0
             inWeight: 0
-            outWeight: 0
+            outWeight: 0.0734375
           - serializedVersion: 3
             time: 1
             value: 1
-            inSlope: 0
-            outSlope: 0
+            inSlope: -0.112861834
+            outSlope: -0.112861834
             tangentMode: 0
             weightedMode: 0
-            inWeight: 0
+            inWeight: 0.06718749
             outWeight: 0
           m_PreInfinity: 2
           m_PostInfinity: 2
@@ -120,20 +120,20 @@ MonoBehaviour:
           - serializedVersion: 3
             time: 0
             value: 1
-            inSlope: 0
-            outSlope: 0
+            inSlope: -3.177612
+            outSlope: -3.177612
             tangentMode: 0
             weightedMode: 0
             inWeight: 0
-            outWeight: 0
+            outWeight: 0.065625
           - serializedVersion: 3
             time: 1
-            value: 0.8
+            value: 0
             inSlope: 0
             outSlope: 0
             tangentMode: 0
             weightedMode: 0
-            inWeight: 0
+            inWeight: 0.33333334
             outWeight: 0
           m_PreInfinity: 2
           m_PostInfinity: 2
