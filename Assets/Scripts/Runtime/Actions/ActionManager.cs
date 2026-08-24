@@ -5,7 +5,7 @@ using UnityEngine;
 
 public class ActionManager : MonoBehaviour
 {
-
+    [SerializeField] private TimeManager timeManager;
     public List<Action> completedActions;
 
     private bool IsActionCompleted(Action action)
@@ -20,6 +20,11 @@ public class ActionManager : MonoBehaviour
 
     private bool IsActionDoable(Action action)
     {
+        if (timeManager.GetTimeLeft() < action.timeCost)
+        {
+            return false;
+        }
+
         if (action.prerequisites != null && action.prerequisites.Length > 0)
         {
             foreach (var prereq in action.prerequisites)
@@ -39,6 +44,7 @@ public class ActionManager : MonoBehaviour
         if (IsActionDoable(action))
         {
             completedActions.Add(action);
+            timeManager.SpendTime(action.timeCost);
             Debug.Log($"Action {action.name} completed.");
         }
         else
