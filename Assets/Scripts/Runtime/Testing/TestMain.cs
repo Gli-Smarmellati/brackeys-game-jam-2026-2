@@ -11,13 +11,15 @@ public class TestMain : MonoBehaviour
 
     void Start()
     {
-        for (int i = 0; i < 5; i++)
+        for (int i = 0; i < 2; i++)
         {
             // reverse to check if prereqs and time left works properly
-            Debug.Log($"Time left: {timeManager.GetTimeLeft()}");
+            Debug.Log($"Time left: {timeManager.TimeLeft}");
             actionManager.DoAction(messageContact);
             actionManager.DoAction(hackPhone);
             actionManager.DoAction(findPhone);
+
+            timeManager.StartNewDay();
         }
     }
 
