@@ -4,6 +4,7 @@ using Runtime.Inventory;
 using SmartUI.Runtime.UI.Components;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 namespace Runtime.UI.Pages
@@ -44,6 +45,15 @@ namespace Runtime.UI.Pages
                 return;
 
             PopulateInventory();
+
+            try
+            {
+                EventSystem.current?.SetSelectedGameObject(_cards[0].gameObject);
+            }
+            catch
+            {
+                _cards[0].Select();
+            }
         }
         #endregion
 
