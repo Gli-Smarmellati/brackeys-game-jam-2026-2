@@ -75,6 +75,7 @@ public class ActionManager : MonoBehaviour
 
     private bool IsPrerequisiteMet(Prerequisite prerequisite)
     {
+        // todo implement executeeffect in here.
         switch (prerequisite.type)
         {
             case Action.PrerequisiteType.ActionCompleted:
