@@ -1,0 +1,114 @@
+using System.Collections.Generic;
+using Runtime.Core;
+using Runtime.Inventory;
+using SmartUI.Runtime.UI.Components;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace Runtime.UI.Pages
+{
+    [AddComponentMenu("UI/Inventory/Inventory Page (UI)")]
+    public class UiInventoryPage : UiPage
+    {
+        #region Public Variables
+        [Header("Prefabs")]
+        [SerializeField] private UiCard m_CardPrefab;
+
+        [Header("References")]
+        [SerializeField] private RectTransform m_CardsContainer;
+
+        [Space]
+        [SerializeField] private Image m_ItemPreviewImage;
+        [SerializeField] private TMP_Text m_ItemNameText;
+        [SerializeField] private TMP_Text m_ItemDescriptionText;
+        #endregion
+
+        #region Private Variables
+        private readonly List<UiCard> _cards = new();
+        #endregion
+
+        #region Behaviour Callbacks
+        protected override void Awake()
+        {
+            base.Awake();
+
+            GetExistingCards();
+        }
+
+        protected override void OnEnable()
+        {
+            base.OnEnable();
+
+            if (!GameManager.Singleton)
+                return;
+
+            PopulateInventory();
+        }
+        #endregion
+
+        #region Private Methods
+        private void GetExistingCards()
+        {
+            _cards.AddRange(m_CardsContainer.GetComponentsInChildren<UiCard>());
+            foreach (var card in _cards)
+            {
+                card.onSelected.AddListener(OnCardSelected);
+                card.gameObject.SetActive(false);
+            }
+        }
+
+        private void EnsureCardsAmount(int count)
+        {
+            var delta = _cards.Count - count;
+            switch (delta)
+            {
+                case > 0:
+                    for (var i = _cards.Count - 1; i >= count; i--)
+                        _cards[i].gameObject.SetActive(false);
+                    break;
+                case < 0:
+                    for (var i = _cards.Count; i < count; i++)
+                    {
+                        var card = Instantiate(m_CardPrefab, m_CardsContainer);
+                        card.onSelected.AddListener(OnCardSelected);
+                        card.gameObject.SetActive(false);
+                        _cards.Add(card);
+                    }
+                    break;
+            }
+        }
+
+        private void PopulateInventory()
+        {
+            // TODO - Bind to GameManager for player's context
+            /*var player = GameManager.Singleton.GetPlayer();
+            var inventory = player.Inventory;
+            EnsureCardsAmount(inventory.Count);
+
+            for (var i = 0; i < inventory.Count; i++)
+            {
+                var item = inventory[i];
+                var card = _cards[i];
+                item.GetAll(out Sprite itemIcon, out string itemName, out string itemDescription);
+                card.SetImage(itemIcon);
+                card.SetInfo(itemName, itemDescription);
+                card.Data = item;
+                card.gameObject.SetActive(true);
+            }*/
+        }
+        #endregion
+
+        #region Event Methods
+        private void OnCardSelected(UiCard card)
+        {
+            if (card.Data is not ItemDataSO itemData)
+                return;
+
+            m_ItemPreviewImage.sprite = itemData.GetIcon();
+            m_ItemNameText.text = itemData.GetName();
+            m_ItemDescriptionText.text = itemData.GetDescription();
+        }
+        #endregion
+    }
+}

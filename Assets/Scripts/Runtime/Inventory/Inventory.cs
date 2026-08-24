@@ -13,6 +13,10 @@ namespace Runtime.Inventory
         [SerializeField] private List<ItemDataSO> m_Items = new();
         #endregion
 
+        #region Properties
+        public int Count => m_Items.Count;
+        #endregion
+
         #region Public Methods
         /// <summary>
         /// Tries to add the given item to the inventory.
