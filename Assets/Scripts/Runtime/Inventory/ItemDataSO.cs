@@ -1,0 +1,52 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace Runtime.Inventory
+{
+    public enum ItemType
+    {
+        Object,
+        Note,
+        Picture,
+        Edible,
+        Weapon
+    }
+
+    [CreateAssetMenu(menuName = "Data/Item", fileName = "New Item Data", order = 0)]
+    public class ItemDataSO : ScriptableObject, IComparable<ItemDataSO>, IEqualityComparer<ItemDataSO>
+    {
+        #region Public Variables
+        [Header("Settings")]
+        [SerializeField] private Sprite m_ItemIcon;
+        [SerializeField] private string m_ItemName;
+        [SerializeField] private string m_ItemDescription;
+
+        [Space]
+        [SerializeField] private ItemType m_ItemType = ItemType.Object;
+        #endregion
+
+        #region Overrides
+        public int CompareTo(ItemDataSO other) => string.CompareOrdinal(m_ItemName, other?.m_ItemName);
+
+        public bool Equals(ItemDataSO x, ItemDataSO y) => string.Equals(x?.m_ItemName, y?.m_ItemName);
+
+        public int GetHashCode(ItemDataSO obj) => obj.m_ItemName.GetHashCode();
+        #endregion
+
+        #region Public Methods
+        public Sprite GetIcon() => m_ItemIcon;
+        public string GetName() => m_ItemName;
+        public string GetDescription() => m_ItemDescription;
+
+        public void GetAll(out Sprite itemIcon, out string itemName, out string itemDescription)
+        {
+            itemIcon = m_ItemIcon;
+            itemName = m_ItemName;
+            itemDescription = m_ItemDescription;
+        }
+
+        public bool IsOfType(ItemType itemType) => m_ItemType == itemType;
+        #endregion
+    }
+}
