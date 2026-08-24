@@ -1,3 +1,4 @@
+using BranchedDialogues.Runtime.Components;
 using Runtime.Inventory;
 using UnityEngine;
 
@@ -8,8 +9,9 @@ namespace Runtime.Player
     {
         #region Public Variables
         [Header("References")]
-        [field: SerializeField] public Inventory.Inventory Inventory { get; private set; }
-        [field: SerializeField] public Notebook Notebook { get; private set; }
+        [field: SerializeField] public InventoryHolder Inventory { get; private set; }
+        [field: SerializeField] public NotebookHolder Notebook { get; private set; }
+        [field: SerializeField] public Identifiable Identifiable { get; private set; }
         #endregion
 
         #region Private Variables
@@ -21,8 +23,9 @@ namespace Runtime.Player
         #region Behaviour Callbacks
         private void OnValidate()
         {
-            Inventory ??= GetComponent<Inventory.Inventory>();
-            Notebook ??= GetComponent<Notebook>();
+            Inventory ??= GetComponent<InventoryHolder>();
+            Notebook ??= GetComponent<NotebookHolder>();
+            Identifiable ??= GetComponent<Identifiable>();
         }
         #endregion
 

@@ -5,7 +5,7 @@ namespace Runtime.Inventory
 {
     [AddComponentMenu("Inventory/Notebook")]
     [RequireComponent(typeof(InventoryHolder))]
-    public class Notebook : MonoBehaviour
+    public class NotebookHolder : MonoBehaviour
     {
         #region Public Variables
         [Header("References")]

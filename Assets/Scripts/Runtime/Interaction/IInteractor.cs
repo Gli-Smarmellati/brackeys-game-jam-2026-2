@@ -9,7 +9,7 @@ namespace Runtime.Interaction
         public Vector3 Position { get; }
         public Transform Transform { get; }
         public InventoryHolder Inventory { get; }
-        public Notebook Notebook { get; }
+        public NotebookHolder Notebook { get; }
         #endregion
     }
 }
