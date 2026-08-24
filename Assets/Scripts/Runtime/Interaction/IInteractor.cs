@@ -1,3 +1,4 @@
+using Runtime.Inventory;
 using UnityEngine;
 
 namespace Runtime.Interaction
@@ -7,6 +8,8 @@ namespace Runtime.Interaction
         #region Properties
         public Vector3 Position { get; }
         public Transform Transform { get; }
+        public InventoryHolder Inventory { get; }
+        public Notebook Notebook { get; }
         #endregion
     }
 }
