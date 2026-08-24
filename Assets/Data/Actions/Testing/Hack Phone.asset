@@ -12,7 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7374f944cd1fca14aa98fdb7312ccb7b, type: 3}
   m_Name: Hack Phone
   m_EditorClassIdentifier: 
-  timeCost: 0
-  repeatable: 0
+  timeCost: 1
+  repeatability: 0
   prerequisites:
-  - {fileID: 11400000, guid: 267468a5791530049b532d8876b9373b, type: 2}
+  - type: 0
+    action: {fileID: 11400000, guid: 267468a5791530049b532d8876b9373b, type: 2}
+    requiredDay: 0

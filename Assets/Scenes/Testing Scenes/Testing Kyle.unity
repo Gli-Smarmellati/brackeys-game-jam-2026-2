@@ -379,6 +379,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: '# Time Manager'
       objectReference: {fileID: 0}
+    - target: {fileID: 6902197150758473782, guid: 634a44f0e28a7fb40a039a81dce07a5f, type: 3}
+      propertyPath: actionManager
+      value: 
+      objectReference: {fileID: 1789204688}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

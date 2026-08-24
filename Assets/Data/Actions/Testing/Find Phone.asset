@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Find Phone
   m_EditorClassIdentifier: 
   timeCost: 0.5
-  repeatable: 0
+  repeatability: 2
   prerequisites: []
