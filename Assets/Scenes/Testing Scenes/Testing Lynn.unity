@@ -624,6 +624,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3369131602074105088, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4459fff084dd84526ab8fd5082d2eacb, type: 2}
     - target: {fileID: 3673813543816988463, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
       propertyPath: m_Name
       value: Collectable
@@ -688,6 +692,14 @@ PrefabInstance:
     - target: {fileID: 377603002404497891, guid: 3e4739c2fc554724d97c5982962c1e6a, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 1898895222570463255, guid: 3e4739c2fc554724d97c5982962c1e6a, type: 3}
+      propertyPath: m_StartingNotes.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1976387336987574608, guid: 3e4739c2fc554724d97c5982962c1e6a, type: 3}
+      propertyPath: m_Items.Array.size
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8514659748071990136, guid: 3e4739c2fc554724d97c5982962c1e6a, type: 3}
       propertyPath: m_LocalPosition.x
