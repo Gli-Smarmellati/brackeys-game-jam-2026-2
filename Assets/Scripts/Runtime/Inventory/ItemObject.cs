@@ -14,7 +14,7 @@ namespace Runtime.Inventory
         public ItemDataSO GetItemData() => m_ItemData;
 
         // TODO - Link interaction for collecting item
-        public void Collect(Inventory inventory)
+        public void Collect(InventoryHolder inventory)
         {
             if (!inventory.TryAddItem(m_ItemData))
             {
