@@ -16,15 +16,16 @@ public class Action : ScriptableObject
         CurrentDay
     }
 
-    public float timeCost;
+    public int cost;
     public Repeatability repeatability;
 
+    public ActionEffect[] effects;
     public Prerequisite[] prerequisites;
 
     public void PrintDetails()
     {
         Debug.Log($"Action Name: {name}");
-        Debug.Log($"Time Cost: {timeCost}");
+        Debug.Log($"Action Cost: {cost}");
         Debug.Log($"Repeatability: {repeatability}");
 
         if (prerequisites != null && prerequisites.Length > 0)

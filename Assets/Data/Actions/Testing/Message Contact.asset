@@ -12,8 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7374f944cd1fca14aa98fdb7312ccb7b, type: 3}
   m_Name: Message Contact
   m_EditorClassIdentifier: 
-  timeCost: 0.5
+  cost: 1
   repeatability: 1
+  effects: []
   prerequisites:
   - type: 0
     action: {fileID: 11400000, guid: 267468a5791530049b532d8876b9373b, type: 2}

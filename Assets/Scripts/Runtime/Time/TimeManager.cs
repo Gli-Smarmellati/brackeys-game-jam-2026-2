@@ -4,38 +4,39 @@ using UnityEngine;
 public class TimeManager : MonoBehaviour
 {
 
-    public float MaxTime = 5f;
+    public int MaxActions = 5;
     public int MaxDays = 5;
-    public float TimeLeft { get; private set; }
+    public int ActionsLeft { get; private set; }
     public int CurrentDay { get; private set; }
 
     [SerializeField] private ActionManager actionManager;
 
     private void Awake()
     {
-        TimeLeft = MaxTime;
+        ActionsLeft = MaxActions;
         CurrentDay = 1;
     }
 
     public void ResetTimeLeft()
     {
-        TimeLeft = MaxTime;
+        ActionsLeft = MaxActions;
     }
 
-    public void SpendTime(float timeSpent)
+    public void SpendActions(int actionsSpent)
     {
-        TimeLeft -= timeSpent;
-        if (TimeLeft < 0)
+        ActionsLeft -= actionsSpent;
+        if (ActionsLeft < 0)
         {
-            TimeLeft = 0;
-            StartNewDay();
+            ActionsLeft = 0;
         }
     }
 
-    public void StartNewDay()
+    public void AdvanceDay()
     {
         CurrentDay++;
+        Debug.Log("TimeManager starting new day, new CurrentDay: " + CurrentDay);
+
         ResetTimeLeft();
-        actionManager.NewDay();
+        actionManager.OnNewDay();
     }
 }

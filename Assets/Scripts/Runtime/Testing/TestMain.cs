@@ -14,12 +14,10 @@ public class TestMain : MonoBehaviour
         for (int i = 0; i < 2; i++)
         {
             // reverse to check if prereqs and time left works properly
-            Debug.Log($"Time left: {timeManager.TimeLeft}");
+            Debug.Log($"Actions left: {timeManager.ActionsLeft}");
             actionManager.DoAction(messageContact);
             actionManager.DoAction(hackPhone);
             actionManager.DoAction(findPhone);
-
-            timeManager.StartNewDay();
         }
     }
 

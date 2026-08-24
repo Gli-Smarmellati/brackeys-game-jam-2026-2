@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class ActionManager : MonoBehaviour
 {
+    // TODO fill out ExecuteEffect() (paolo?)
+
     public List<Action> completedActions = new();
     public List<Action> actionsCompletedToday = new();
 
@@ -43,10 +45,10 @@ public class ActionManager : MonoBehaviour
         }
 
         // time
-        if (timeManager.TimeLeft < action.timeCost)
+        if (timeManager.ActionsLeft < action.cost)
         {
             Debug.Log(
-                $"Action {action.name} is not doable because there is not enough time left."
+                $"Action {action.name} is not doable because there are not enough actions left."
             );
 
             return false;
@@ -71,7 +73,6 @@ public class ActionManager : MonoBehaviour
         return true;
     }
 
-
     private bool IsPrerequisiteMet(Prerequisite prerequisite)
     {
         switch (prerequisite.type)
@@ -94,7 +95,6 @@ public class ActionManager : MonoBehaviour
         }
     }
 
-
     public void DoAction(Action action)
     {
         if (!IsActionDoable(action))
@@ -106,15 +106,32 @@ public class ActionManager : MonoBehaviour
         completedActions.Add(action);
         actionsCompletedToday.Add(action);
 
-        timeManager.SpendTime(action.timeCost);
+        timeManager.SpendActions(action.cost);
 
         Debug.Log($"Action {action.name} completed.");
     }
 
-    public void NewDay()
+    public void OnNewDay()
     {
         actionsCompletedToday.Clear();
 
         Debug.Log("ActionManager initialised new day.");
+    }
+
+    private void ExecuteEffect(ActionEffect effect)
+    {
+        switch (effect.type)
+        {
+            case ActionEffect.EffectType.Dialogue:
+                break;
+            case ActionEffect.EffectType.Knowledge:
+                break;
+            case ActionEffect.EffectType.Item:
+                break;
+            case ActionEffect.EffectType.Tool:
+                break;
+            case ActionEffect.EffectType.Murder:
+                break;
+        }
     }
 }
