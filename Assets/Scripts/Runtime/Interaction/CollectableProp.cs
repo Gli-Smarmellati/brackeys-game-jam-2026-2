@@ -1,0 +1,37 @@
+using Runtime.Inventory;
+using UnityEngine;
+using UnityEngine.Events;
+
+namespace Runtime.Interaction
+{
+    [AddComponentMenu("Interaction/Collectable Prop")]
+    [RequireComponent(typeof(ItemObject))]
+    public class CollectableProp : InteractableBase
+    {
+        #region Public Variables
+        [Header("References")]
+        [SerializeField] private ItemObject m_ItemObject;
+
+        [Space]
+        public UnityEvent onCollected;
+        #endregion
+
+        #region Behaviour Callbacks
+        private void OnValidate() => m_ItemObject ??= GetComponent<ItemObject>();
+        #endregion
+
+        #region Overrides
+        protected override void OnInteract(IInteractor interactor)
+        {
+            InventoryHolder inventory = interactor.Inventory;
+
+            if (inventory.ContainsItem(m_ItemObject.GetItemData()))
+                return;
+
+            onCollected?.Invoke();
+
+            m_ItemObject.Collect(inventory);
+        }
+        #endregion
+    }
+}

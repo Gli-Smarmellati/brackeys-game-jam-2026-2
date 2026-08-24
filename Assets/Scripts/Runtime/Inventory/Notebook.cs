@@ -4,12 +4,12 @@ using UnityEngine;
 namespace Runtime.Inventory
 {
     [AddComponentMenu("Inventory/Notebook")]
-    [RequireComponent(typeof(Inventory))]
+    [RequireComponent(typeof(InventoryHolder))]
     public class Notebook : MonoBehaviour
     {
         #region Public Variables
         [Header("References")]
-        [SerializeField] private Inventory m_Inventory;
+        [SerializeField] private InventoryHolder m_Inventory;
 
         [Header("Settings")]
         [SerializeField] private List<ItemDataSO> m_StartingNotes = new();
@@ -22,7 +22,7 @@ namespace Runtime.Inventory
         #endregion
 
         #region Behaviour Callbacks
-        private void OnValidate() => m_Inventory ??= GetComponent<Inventory>();
+        private void OnValidate() => m_Inventory ??= GetComponent<InventoryHolder>();
 
         private void Awake() => m_Inventory.TryAddMany(m_StartingNotes);
         #endregion

@@ -4,9 +4,9 @@ using UnityEngine;
 
 namespace Runtime.Inventory
 {
-    [AddComponentMenu("Inventory/Inventory")]
+    [AddComponentMenu("Inventory/Inventory Holder")]
     [PublicAPI]
-    public class Inventory : MonoBehaviour
+    public class InventoryHolder : MonoBehaviour
     {
         #region Public Variables
         [Header("Settings")]
