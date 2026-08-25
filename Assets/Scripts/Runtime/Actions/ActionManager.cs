@@ -137,8 +137,6 @@ public class ActionManager : MonoBehaviour
 
         switch (effect.type)
         {
-            case ActionEffect.EffectType.Dialogue:
-                break;
             case ActionEffect.EffectType.Knowledge:
                 playerContext.Notebook.TakeNode(effect.itemData);
 
@@ -146,8 +144,6 @@ public class ActionManager : MonoBehaviour
             case ActionEffect.EffectType.Item:
                 playerContext.Inventory.TryAddItem(effect.itemData);
 
-                break;
-            case ActionEffect.EffectType.Tool:
                 break;
             case ActionEffect.EffectType.Murder:
                 break;
