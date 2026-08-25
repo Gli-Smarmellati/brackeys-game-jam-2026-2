@@ -44,8 +44,6 @@ namespace Runtime.UI.Pages
             PrepareColorFormat();
         }
 
-        private void PrepareColorFormat() => _colorFormatIn = $"<color=#{ColorUtility.ToHtmlStringRGB(m_HighlightColor)}>";
-
         protected override void OnEnable()
         {
             base.OnEnable();
@@ -72,6 +70,8 @@ namespace Runtime.UI.Pages
         #endregion
 
         #region Private Methods
+        private void PrepareColorFormat() => _colorFormatIn = $"<color=#{ColorUtility.ToHtmlStringRGB(m_HighlightColor)}>";
+
         private void GetExistingCards()
         {
             _cards.AddRange(m_CardsContainer.GetComponentsInChildren<UiCard>());
