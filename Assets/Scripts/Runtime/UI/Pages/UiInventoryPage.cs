@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using Runtime.Core;
 using Runtime.Inventory;
+using Runtime.UI.Notifications;
 using SmartUI.Runtime.UI.Components;
 using TMPro;
 using UnityEngine;
@@ -23,9 +24,14 @@ namespace Runtime.UI.Pages
         [SerializeField] private Image m_ItemPreviewImage;
         [SerializeField] private TMP_Text m_ItemNameText;
         [SerializeField] private TMP_Text m_ItemDescriptionText;
+
+        [Space]
+        [SerializeField] private Color m_HighlightColor = new(0.23f, 0.47f, 0.73f);
         #endregion
 
         #region Private Variables
+        private string _colorFormatIn;
+
         private readonly List<UiCard> _cards = new();
         #endregion
 
@@ -35,7 +41,10 @@ namespace Runtime.UI.Pages
             base.Awake();
 
             GetExistingCards();
+            PrepareColorFormat();
         }
+
+        private void PrepareColorFormat() => _colorFormatIn = $"<color=#{ColorUtility.ToHtmlStringRGB(m_HighlightColor)}>";
 
         protected override void OnEnable()
         {
@@ -122,7 +131,11 @@ namespace Runtime.UI.Pages
 
             m_ItemPreviewImage.sprite = itemData.GetIcon();
             m_ItemNameText.text = itemData.GetName();
-            m_ItemDescriptionText.text = itemData.GetDescription();
+
+            var description = itemData.GetDescription()
+                .Replace("[", _colorFormatIn)
+                .Replace("]", "</color>");
+            m_ItemDescriptionText.text = description;
         }
         #endregion
     }
