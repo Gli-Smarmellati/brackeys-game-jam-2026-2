@@ -1,0 +1,3 @@
+[submodule "Assets/Plugins/UI Devices Icons"]
+	path = Assets/Plugins/UI Devices Icons
+	url = https://gitlab.com/untold/ui-devices-icons.git
