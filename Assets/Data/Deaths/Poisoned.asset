@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3db3090c6aedc248925a497048c37e8, type: 3}
+  m_Name: Poisoned
+  m_EditorClassIdentifier: 
+  <DisplayName>k__BackingField: Poisoned
+  <Priority>k__BackingField: 30
+  <OutroText>k__BackingField: 
+  m_conditions:
+  - m_action: {fileID: 11400000, guid: e80afa2c2d780384ca61bbb6392d94e6, type: 2}
+    m_mustBeCompleted: 0
+    m_scope: 0
+  - m_action: {fileID: 11400000, guid: 0228b73fc3e02f340ad754f457b4403a, type: 2}
+    m_mustBeCompleted: 1
+    m_scope: 0

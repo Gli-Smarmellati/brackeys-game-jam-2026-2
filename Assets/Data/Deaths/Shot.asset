@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3db3090c6aedc248925a497048c37e8, type: 3}
+  m_Name: Shot
+  m_EditorClassIdentifier: 
+  <DisplayName>k__BackingField: Shot
+  <Priority>k__BackingField: 20
+  <OutroText>k__BackingField: 
+  m_conditions:
+  - m_action: {fileID: 11400000, guid: fd15d5b79123b9347aaf321c9145a5e2, type: 2}
+    m_mustBeCompleted: 1
+    m_scope: 0
+  - m_action: {fileID: 11400000, guid: ba2d7064346b72b4e898bfaf65a7e919, type: 2}
+    m_mustBeCompleted: 1
+    m_scope: 0
+  - m_action: {fileID: 11400000, guid: ba73cf81daca92b4ba54099adf2933cf, type: 2}
+    m_mustBeCompleted: 0
+    m_scope: 0

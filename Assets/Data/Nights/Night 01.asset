@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32f8f8d35a2c4e246917c3652480df9b, type: 3}
+  m_Name: Night 01
+  m_EditorClassIdentifier: 
+  <NightNumber>k__BackingField: 1
+  <OpeningText>k__BackingField: That stab... it felt real. I need to figure out what's
+    going on.
+  <ForcedEventText>k__BackingField: 
