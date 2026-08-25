@@ -67,7 +67,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 2D Art
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: aa05fd42bcf29c24589c9779b30c94db, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a76525996168e4f43a6f48eb7bc651da, type: 2}
   m_sharedMaterial: {fileID: 6918552772452463591, guid: aa05fd42bcf29c24589c9779b30c94db, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -75,7 +75,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294946543
-  m_fontColor: {r: 0.18039216, g: 0.03529412, b: 0.2509804, a: 1}
+  m_fontColor: {r: 0.4156863, g: 0.28235295, b: 0.24705884, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -134,6 +134,6 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 16}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}

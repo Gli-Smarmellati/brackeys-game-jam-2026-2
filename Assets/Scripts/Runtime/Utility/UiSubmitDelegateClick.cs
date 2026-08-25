@@ -14,6 +14,10 @@ namespace Runtime.Utility
         [SerializeField] private SmartSelectable m_Selectable;
         #endregion
 
+        #region Private Variables
+        private bool _didSubmit;
+        #endregion
+
         #region Behaviour Callbacks
 #if UNITY_EDITOR
         protected override void OnValidate()
@@ -28,14 +32,17 @@ namespace Runtime.Utility
         public void OnSubmit(BaseEventData eventData) {
             var clickEvent = new PointerEventData(EventSystem.current);
             m_Selectable.OnPointerDown(clickEvent);
-            // m_Selectable?.Invoke("OnClick", 0f);
+            _didSubmit = true;
         }
 
         public void OnCancel(BaseEventData eventData) {
             var clickEvent = new PointerEventData(EventSystem.current);
             m_Selectable.OnPointerUp(clickEvent);
             m_Selectable.OnPointerExit(clickEvent);
-            m_Selectable?.Invoke("OnClick", 0f);
+
+            if (_didSubmit)
+                m_Selectable?.Invoke("OnClick", 0f);
+            _didSubmit = false;
         }
         #endregion
     }

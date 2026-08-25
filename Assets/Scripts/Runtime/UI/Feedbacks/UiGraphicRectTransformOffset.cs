@@ -54,6 +54,9 @@ namespace Runtime.UI.Feedbacks {
             if (_animateCoroutine != null)
                 StopCoroutine(_animateCoroutine);
 
+            if (!Application.isPlaying)
+                return;
+
             _targetOffset = targetOffset;
             if (transitionTime > 0)
                 _animateCoroutine = StartCoroutine(AnimateCO(transitionTime));

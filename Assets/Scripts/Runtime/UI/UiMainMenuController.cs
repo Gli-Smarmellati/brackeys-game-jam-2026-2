@@ -11,6 +11,7 @@ namespace Runtime.UI
     {
         #region Public Variables
         [Header("References")]
+        [SerializeField] private CanvasGroup m_MainMenuCanvasGroup;
         [SerializeField] private UiButton m_PlayButton;
         [SerializeField] private UiButton m_SettingsButton;
         [SerializeField] private UiButton m_CreditsButton;
@@ -40,6 +41,11 @@ namespace Runtime.UI
 
             m_SettingsPage.Hide();
             m_CreditsPage.Hide();
+
+            m_SettingsPage.OnStateChanged += OnAnyPageStateChange;
+            m_CreditsPage.OnStateChanged += OnAnyPageStateChange;
+
+            EventSystem.current.SetSelectedGameObject(m_PlayButton.gameObject);
         }
         #endregion
 
@@ -63,6 +69,13 @@ namespace Runtime.UI
 #else
             Application.Quit();
 #endif
+        }
+
+        private void OnAnyPageStateChange(bool isVisible) {
+            m_MainMenuCanvasGroup.interactable = !isVisible;
+
+            if (!isVisible)
+                EventSystem.current.SetSelectedGameObject(m_PlayButton.gameObject);
         }
         #endregion
     }
