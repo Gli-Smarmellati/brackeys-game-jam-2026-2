@@ -4,7 +4,7 @@ using UnityEngine.EventSystems;
 
 namespace Runtime.UI.Feedbacks
 {
-    public abstract class UiFeedbackBase : UIBehaviour, IUiFeedback
+    public abstract class UiSimpleFeedbackBase : UIBehaviour, IUiFeedback
     {
         #region Private Variables
         protected RectTransform rectTransform => (RectTransform)transform;

@@ -7,7 +7,7 @@ namespace Runtime.Utility
 {
     [AddComponentMenu("UI/Submit Delegate Click (UI)")]
     [RequireBaseComponent(typeof(SmartSelectable))]
-    public class UiSubmitDelegateClick : UIBehaviour, ISubmitHandler
+    public class UiSubmitDelegateClick : UIBehaviour, ISubmitHandler, ICancelHandler
     {
         #region Public Variables
         [Header("References")]
@@ -25,7 +25,18 @@ namespace Runtime.Utility
         #endregion
 
         #region Overrides
-        public void OnSubmit(BaseEventData eventData) => m_Selectable?.Invoke("OnClick", 0f);
+        public void OnSubmit(BaseEventData eventData) {
+            var clickEvent = new PointerEventData(EventSystem.current);
+            m_Selectable.OnPointerDown(clickEvent);
+            // m_Selectable?.Invoke("OnClick", 0f);
+        }
+
+        public void OnCancel(BaseEventData eventData) {
+            var clickEvent = new PointerEventData(EventSystem.current);
+            m_Selectable.OnPointerUp(clickEvent);
+            m_Selectable.OnPointerExit(clickEvent);
+            m_Selectable?.Invoke("OnClick", 0f);
+        }
         #endregion
     }
 }

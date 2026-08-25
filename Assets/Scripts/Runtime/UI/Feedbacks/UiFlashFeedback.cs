@@ -5,7 +5,7 @@ using UnityEngine.UI;
 namespace Runtime.UI.Feedbacks
 {
     [AddComponentMenu("UI/Feedbacks/Flash Feedback (UI)")]
-    public class UiFlashFeedback : UiFeedbackBase
+    public class UiFlashFeedback : UiSimpleFeedbackBase
     {
         #region Public Variables
         [Header("References")]

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace Runtime.UI.Feedbacks
 {
     [AddComponentMenu("UI/Feedbacks/Bounce Feedback (UI)")]
-    public class UiBounceFeedback : UiFeedbackBase
+    public class UiBounceFeedback : UiSimpleFeedbackBase
     {
         #region Public Variables
         [Header("Settings")]

@@ -66,7 +66,7 @@ MonoBehaviour:
       type: {class: UiGenericFeedback/UiGenericSettings, ns: SmartUI.Runtime.UI.Feedbacks, asm: SmartUI.Runtime}
       data:
         <Name>k__BackingField: Generic
-        m_stateTransitionTime: 0.15
+        m_stateTransitionTime: 0.1
     - rid: 8622305844733935813
       type: {class: UiOutlineFeedback/UiOutlineSettings, ns: SmartUI.Runtime.UI.Feedbacks, asm: SmartUI.Runtime}
       data:
