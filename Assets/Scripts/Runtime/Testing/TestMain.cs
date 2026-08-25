@@ -10,28 +10,25 @@ public class TestMain : MonoBehaviour
     [SerializeField] private Action findPhone;
     [SerializeField] private Action hackPhone;
     [SerializeField] private Action messageContact;
+    [SerializeField] private Action triggerMurder;
 
     void Start()
     {
-        for (int i = 0; i < 3; i++)
-        {
-            // reverse to check if prereqs and time left works properly
-            Debug.Log($"Actions left: {timeManager.ActionsLeft}");
-            actionManager.DoAction(messageContact);
-            actionManager.DoAction(hackPhone);
-            actionManager.DoAction(findPhone);
-
-            Debug.Log("--- End of Day ---");
-            timeManager.AdvanceDay();
-
-            Debug.Log(playerContext.Inventory.GetItems());
-            Debug.Log(playerContext.Notebook.GetNotes());
-        }
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            // reversed messageContact and findPhone to check if prereqs and time left works properly
+            Debug.Log($"Actions left: {timeManager.ActionsLeft}");
+
+            actionManager.DoAction(messageContact);
+            actionManager.DoAction(hackPhone);
+            actionManager.DoAction(findPhone);
+
+            actionManager.DoAction(triggerMurder);
+        }
     }
 }

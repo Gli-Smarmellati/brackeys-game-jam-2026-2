@@ -1,4 +1,5 @@
 using Runtime.Core;
+using Runtime.Nights;
 using Runtime.Player;
 using System.Collections.Generic;
 using UnityEngine;
@@ -12,6 +13,7 @@ public class ActionManager : MonoBehaviour
 
     [SerializeField] private GameManager gameManager;
     [SerializeField] private TimeManager timeManager;
+    [SerializeField] private NightManager nightManager;
 
     private bool IsActionCompleted(Action action) => completedActions.Contains(action);
     private bool IsActionCompletedToday(Action action) => actionsCompletedToday.Contains(action);
@@ -113,7 +115,7 @@ public class ActionManager : MonoBehaviour
 
         timeManager.SpendActions(action.cost);
 
-        Debug.Log($"Action {action.name} completed.");
+        Debug.Log($"Action {action.name} completed. Actions left today: {timeManager.ActionsLeft}");
     }
 
     public void OnNewDay()
@@ -146,6 +148,8 @@ public class ActionManager : MonoBehaviour
 
                 break;
             case ActionEffect.EffectType.Murder:
+                timeManager.SpendActions(99); // trigger OnActionsDepleted
+
                 break;
         }
     }
