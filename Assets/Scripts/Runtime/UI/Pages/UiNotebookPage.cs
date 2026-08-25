@@ -14,9 +14,14 @@ namespace Runtime.UI.Pages
 
         [Header("References")]
         [SerializeField] private RectTransform m_ParagraphsContainer;
+
+        [Header("Settings")]
+        [SerializeField] private Color m_HighlightColor = new(0.23f, 0.47f, 0.73f);
         #endregion
 
         #region Private Variables
+        private string _colorFormatIn;
+
         private readonly List<UiLabel> _paragraphs = new();
         #endregion
 
@@ -25,6 +30,7 @@ namespace Runtime.UI.Pages
         {
             base.Awake();
 
+            PrepareColorFormat();
             GetExistingParagraphs();
         }
 
@@ -40,6 +46,8 @@ namespace Runtime.UI.Pages
         #endregion
 
         #region Private Methods
+        private void PrepareColorFormat() => _colorFormatIn = $"<color=#{ColorUtility.ToHtmlStringRGB(m_HighlightColor)}>";
+
         private void GetExistingParagraphs() => _paragraphs.AddRange(m_ParagraphsContainer.GetComponentsInChildren<UiLabel>());
 
         private void EnsureParagraphsAmount(int count)
@@ -72,8 +80,10 @@ namespace Runtime.UI.Pages
             {
                 var item = notes[i];
                 var paragraph = _paragraphs[i];
-                var itemDescription = item.GetDescription();
-                paragraph.SetLabel(itemDescription);
+                var description = item.GetDescription()
+                    .Replace("[", _colorFormatIn)
+                    .Replace("]", "</color>");
+                paragraph.SetLabel(description);
                 paragraph.gameObject.SetActive(true);
             }
         }
