@@ -1,3 +1,4 @@
+using Runtime.Inventory;
 using System;
 using UnityEngine;
 
@@ -15,4 +16,5 @@ public class ActionEffect
     }
 
     public EffectType type;
+    public ItemDataSO itemData;
 }
