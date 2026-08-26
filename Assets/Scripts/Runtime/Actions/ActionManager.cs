@@ -92,7 +92,7 @@ public class ActionManager : MonoBehaviour
                     return false;
                 }
 
-                return IsActionCompleted(prerequisite.action);
+                return IsActionCompletedToday(prerequisite.action);
             case Action.PrerequisiteType.CurrentDay:
                 return timeManager.CurrentDay >= prerequisite.requiredDay;
             case Action.PrerequisiteType.ActionNotCompleted:
@@ -101,7 +101,7 @@ public class ActionManager : MonoBehaviour
                     Debug.LogWarning("ActionNotCompleted prerequisite has no Action assigned.");
                     return false;
                 }
-                return !IsActionCompleted(prerequisite.action);
+                return !IsActionCompletedToday(prerequisite.action);
             case Action.PrerequisiteType.ItemInInventory:
                 if (prerequisite.item == null)
                 {
