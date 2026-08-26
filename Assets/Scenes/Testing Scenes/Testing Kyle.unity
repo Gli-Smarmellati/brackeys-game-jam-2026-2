@@ -420,6 +420,14 @@ MonoBehaviour:
   messageContact: {fileID: 11400000, guid: d61770d7d321ff8489ef413a4124a06d, type: 2}
   sayAccident: {fileID: 11400000, guid: 83b6f4cac11dcb74c9f6a6a7b89a4ce9, type: 2}
   triggerMurder: {fileID: 11400000, guid: db89112cbe209c64887794aa5ee97a9d, type: 2}
+  actionsToTest:
+  - {fileID: 11400000, guid: 267468a5791530049b532d8876b9373b, type: 2}
+  - {fileID: 11400000, guid: 83b6f4cac11dcb74c9f6a6a7b89a4ce9, type: 2}
+  - {fileID: 11400000, guid: d6786fd8400a3c449ad67719551f8c1e, type: 2}
+  - {fileID: 11400000, guid: d61770d7d321ff8489ef413a4124a06d, type: 2}
+  - {fileID: 11400000, guid: 92c8f738e7cd2034dabea4efb3e69c53, type: 2}
+  - {fileID: 11400000, guid: 35937de3578cc1c4c850a0e697bf5b26, type: 2}
+  - {fileID: 11400000, guid: db89112cbe209c64887794aa5ee97a9d, type: 2}
 --- !u!4 &1701818964
 Transform:
   m_ObjectHideFlags: 0

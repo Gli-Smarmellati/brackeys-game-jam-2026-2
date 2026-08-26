@@ -15,4 +15,8 @@ MonoBehaviour:
   cost: 0
   repeatability: 0
   effects: []
-  prerequisites: []
+  prerequisites:
+  - type: 4
+    action: {fileID: 0}
+    item: {fileID: 11400000, guid: bd5da1f8dbf40194a9bdab6786b15634, type: 2}
+    requiredDay: 0
