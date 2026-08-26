@@ -60,6 +60,14 @@ namespace Runtime.Inventory
         }
 
         /// <summary>
+        /// Removes all non-permanent items from the inventory.
+        /// </summary>
+        public void PurgeNonPermanentItems()
+        {
+            m_Items.RemoveAll(item => item != null && !item.IsPermanent);
+        }
+
+        /// <summary>
         /// Whether the inventory contains the given item.
         /// </summary>
         /// <param name="item">The item to check for.</param>
