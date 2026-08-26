@@ -152,10 +152,10 @@ MonoBehaviour:
         m_choiceMaker: {fileID: 11400000, guid: 3cb9cc0e804afb64fae9531e56a678e3, type: 2}
         m_choices:
         - <Uid>k__BackingField: who are you?
-          <Text>k__BackingField: Who are you?
+          <Text>k__BackingField: '[Who] are you?'
           <Visible>k__BackingField: 1
         - <Uid>k__BackingField: greet
-          <Text>k__BackingField: Hello
+          <Text>k__BackingField: Hello [mate]!
           <Visible>k__BackingField: 1
     - rid: 1004
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
@@ -201,7 +201,7 @@ MonoBehaviour:
           m_connectedLinksIds: []
           m_type: 1
         m_speaker: {fileID: 11400000, guid: 3cb9cc0e804afb64fae9531e56a678e3, type: 2}
-        m_text: I'm NPC 01
+        m_text: I'm [NPC 01], how come you didn't know that already?
     - rid: 1006
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:

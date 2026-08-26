@@ -30,6 +30,7 @@ namespace BranchedDialogues.Runtime.UI
 
         [Space]
         [SerializeField] private float m_TypingInterval = 0.02f;
+        [SerializeField] private Color m_HighlightColor = new(0.23f, 0.47f, 0.73f);
         #endregion
 
         #region Private Variables
@@ -39,6 +40,8 @@ namespace BranchedDialogues.Runtime.UI
         private Camera _camera;
 
         private ISpeaker _target;
+
+        private string _highlightFormat;
 
         private Coroutine _typingCoroutine;
         #endregion
@@ -53,6 +56,8 @@ namespace BranchedDialogues.Runtime.UI
 
             _rect = GetComponent<RectTransform>();
             _parentRect = transform.parent.GetComponent<RectTransform>();
+
+            _highlightFormat = $"<color=#{ColorUtility.ToHtmlStringRGB(m_HighlightColor)}>";
         }
 
         protected override void Start()
@@ -151,15 +156,16 @@ namespace BranchedDialogues.Runtime.UI
         private IEnumerator TypingCO()
         {
             var mod = m_TextEffect.GetModifierGroupAt(0);
-
             mod.Mask.Start = 0f;
+
             var totalTime = m_TypingInterval * m_Text.text.Length;
+            var interval = new WaitForSeconds(m_TypingInterval);
 
             var t = 0f;
             while (t < totalTime) {
                 t += m_TypingInterval;
                 mod.Mask.Start = t / totalTime;
-                yield return new WaitForSeconds(m_TypingInterval);
+                yield return interval;
             }
 
             mod.Mask.Start = 1f;
@@ -172,7 +178,7 @@ namespace BranchedDialogues.Runtime.UI
         private void OnSpeech(ISpeaker chatter, string text)
         {
             _target = chatter;
-            m_Text.text = text;
+            m_Text.text = text.Replace("[", _highlightFormat).Replace("]", "</color>");
 
             if (chatter.Identity is PortrayableIdentity identity)
             {

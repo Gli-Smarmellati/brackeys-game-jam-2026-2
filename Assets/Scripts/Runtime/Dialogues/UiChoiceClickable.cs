@@ -11,21 +11,35 @@ namespace Runtime.Dialogues
     [AddComponentMenu("Dialogues/UI/Choice Clickable (UI)")]
     public class UiChoiceClickable : SmartSelectable, ISubmitHandler, ICancelHandler
     {
+        #region Public Variables
         [Header("References")]
         [SerializeField] private Image m_ProgressBar;
         [SerializeField] private TMP_Text m_text;
 
         [Header("Settings")]
         [SerializeField] private float m_ProgressBarSpeed = 2f;
+        [SerializeField] private Color m_HighlightColor = new(0.23f, 0.47f, 0.73f);
 
         public UnityEvent<Choice> onChosen;
+        #endregion
 
+        #region Private Variables
         private float _time;
         private bool _isPointerDown;
+        private string _highlightFormat;
+        #endregion
 
         #region Properties
         public Choice Choice { get; private set; }
         #endregion
+
+        #region Behaviour Callbacks
+        protected override void Awake()
+        {
+            base.Awake();
+
+            _highlightFormat = $"<color=#{ColorUtility.ToHtmlStringRGB(m_HighlightColor)}>";
+        }
 
         protected override void OnEnable()
         {
@@ -48,6 +62,7 @@ namespace Runtime.Dialogues
 
             onChosen?.Invoke(Choice);
         }
+        #endregion
 
         #region Overrides
         public void OnSubmit(BaseEventData eventData) => _isPointerDown = true;
@@ -86,7 +101,7 @@ namespace Runtime.Dialogues
             gameObject.SetActive(choice != null);
 
             if (Choice != null)
-                m_text.text = Choice.Text;
+                m_text.text = Choice.Text.Replace("[", _highlightFormat).Replace("]", "</color>");
         }
 
         public void HideOption()
