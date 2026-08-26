@@ -152,28 +152,29 @@ public class ActionManager : MonoBehaviour
     {
         foreach (ActionEffect effect in action.effects)
         {
-            ExecuteEffect(effect);
+            if (!ExecuteEffect(effect))
+            {
+                Debug.LogWarning($"Effect {effect.type} of Action {action.name} failed to execute. Skipping effect activation.");
+            }
         }
     }
 
-    private void ExecuteEffect(ActionEffect effect)
+    private bool ExecuteEffect(ActionEffect effect)
     {
         PlayerContext playerContext = gameManager.GetPlayer();
 
         switch (effect.type)
         {
             case ActionEffect.EffectType.Knowledge:
-                playerContext.Notebook.TakeNode(effect.itemData);
-
-                break;
+                return playerContext.Notebook.TakeNode(effect.itemData);
             case ActionEffect.EffectType.Item:
-                playerContext.Inventory.TryAddItem(effect.itemData);
-
-                break;
+                return playerContext.Inventory.TryAddItem(effect.itemData);
             case ActionEffect.EffectType.Murder:
                 timeManager.SpendActions(99); // trigger OnActionsDepleted
 
-                break;
+                return true;
+            default:
+                return false;
         }
     }
 }
