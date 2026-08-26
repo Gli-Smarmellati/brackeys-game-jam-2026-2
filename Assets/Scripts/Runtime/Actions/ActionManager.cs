@@ -1,3 +1,6 @@
+using Runtime.Core;
+using Runtime.Nights;
+using Runtime.Player;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -8,7 +11,9 @@ public class ActionManager : MonoBehaviour
     public List<Action> completedActions = new();
     public List<Action> actionsCompletedToday = new();
 
+    [SerializeField] private GameManager gameManager;
     [SerializeField] private TimeManager timeManager;
+    [SerializeField] private NightManager nightManager;
 
     private bool IsActionCompleted(Action action) => completedActions.Contains(action);
     private bool IsActionCompletedToday(Action action) => actionsCompletedToday.Contains(action);
@@ -75,7 +80,6 @@ public class ActionManager : MonoBehaviour
 
     private bool IsPrerequisiteMet(Prerequisite prerequisite)
     {
-        // todo implement executeeffect in here.
         switch (prerequisite.type)
         {
             case Action.PrerequisiteType.ActionCompleted:
@@ -107,9 +111,11 @@ public class ActionManager : MonoBehaviour
         completedActions.Add(action);
         actionsCompletedToday.Add(action);
 
+        ExecuteEachEffect(action);
+
         timeManager.SpendActions(action.cost);
 
-        Debug.Log($"Action {action.name} completed.");
+        Debug.Log($"Action {action.name} completed. Actions left today: {timeManager.ActionsLeft}");
     }
 
     public void OnNewDay()
@@ -119,19 +125,31 @@ public class ActionManager : MonoBehaviour
         Debug.Log("ActionManager initialised new day.");
     }
 
+    private void ExecuteEachEffect(Action action)
+    {
+        foreach (ActionEffect effect in action.effects)
+        {
+            ExecuteEffect(effect);
+        }
+    }
+
     private void ExecuteEffect(ActionEffect effect)
     {
+        PlayerContext playerContext = gameManager.GetPlayer();
+
         switch (effect.type)
         {
-            case ActionEffect.EffectType.Dialogue:
-                break;
             case ActionEffect.EffectType.Knowledge:
+                playerContext.Notebook.TakeNode(effect.itemData);
+
                 break;
             case ActionEffect.EffectType.Item:
-                break;
-            case ActionEffect.EffectType.Tool:
+                playerContext.Inventory.TryAddItem(effect.itemData);
+
                 break;
             case ActionEffect.EffectType.Murder:
+                timeManager.SpendActions(99); // trigger OnActionsDepleted
+
                 break;
         }
     }

@@ -14,5 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   cost: 1
   repeatability: 2
-  effects: []
+  effects:
+  - type: 2
+    itemData: {fileID: 11400000, guid: 71ee0962dff61df449e20b07d1b76b31, type: 2}
   prerequisites: []
