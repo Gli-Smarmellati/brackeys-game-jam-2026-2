@@ -16,4 +16,4 @@ MonoBehaviour:
   m_ItemName: Wine
   m_ItemDescription: "A small silver [key]. \u201C[Electrical]\u201D is the only
     word you can read from its faded engraving."
-  m_ItemType: 3
+  m_ItemType: 0
