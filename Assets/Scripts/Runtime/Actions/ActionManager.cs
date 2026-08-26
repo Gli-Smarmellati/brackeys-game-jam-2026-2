@@ -80,6 +80,8 @@ public class ActionManager : MonoBehaviour
 
     private bool IsPrerequisiteMet(Prerequisite prerequisite)
     {
+        PlayerContext playerContext = gameManager.GetPlayer();
+
         switch (prerequisite.type)
         {
             case Action.PrerequisiteType.ActionCompleted:
@@ -93,6 +95,27 @@ public class ActionManager : MonoBehaviour
                 return IsActionCompleted(prerequisite.action);
             case Action.PrerequisiteType.CurrentDay:
                 return timeManager.CurrentDay >= prerequisite.requiredDay;
+            case Action.PrerequisiteType.ActionNotCompleted:
+                if (prerequisite.action == null)
+                {
+                    Debug.LogWarning("ActionNotCompleted prerequisite has no Action assigned.");
+                    return false;
+                }
+                return !IsActionCompleted(prerequisite.action);
+            case Action.PrerequisiteType.ItemInInventory:
+                if (prerequisite.item == null)
+                {
+                    Debug.LogWarning("ItemInInventory prerequisite has no Item assigned.");
+                    return false;
+                }
+                return playerContext.Inventory.ContainsItem(prerequisite.item);
+            case Action.PrerequisiteType.NoteInNotebook:
+                if (prerequisite.item == null)
+                {
+                    Debug.LogWarning("NoteInNotebook prerequisite has no Item assigned.");
+                    return false;
+                }
+                return playerContext.Notebook.ContainsNote(prerequisite.item);
             default:
                 Debug.LogWarning($"Unknown prerequisite type: {prerequisite.type}");
 
