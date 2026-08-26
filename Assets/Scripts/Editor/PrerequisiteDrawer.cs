@@ -15,7 +15,7 @@ public class PrerequisiteDrawer : PropertyDrawer
         SerializedProperty type = property.FindPropertyRelative("type");
         SerializedProperty action = property.FindPropertyRelative("action");
         SerializedProperty requiredDay = property.FindPropertyRelative("requiredDay");
-
+        SerializedProperty item = property.FindPropertyRelative("item");
         position.height = EditorGUIUtility.singleLineHeight;
 
         EditorGUI.PropertyField(position, type);
@@ -34,6 +34,18 @@ public class PrerequisiteDrawer : PropertyDrawer
                     requiredDay,
                     new GUIContent("Required Day")
                 );
+
+                break;
+            case Action.PrerequisiteType.ActionNotCompleted:
+                EditorGUI.PropertyField(position, action, new GUIContent("Action"));
+
+                break;
+            case Action.PrerequisiteType.ItemInInventory:
+                EditorGUI.PropertyField(position, item, new GUIContent("Item"));
+
+                break;
+            case Action.PrerequisiteType.NoteInNotebook:
+                EditorGUI.PropertyField(position, item, new GUIContent("Item"));
 
                 break;
         }

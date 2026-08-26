@@ -13,7 +13,10 @@ public class Action : ScriptableObject
     public enum PrerequisiteType
     {
         ActionCompleted,
-        CurrentDay
+        CurrentDay,
+        ActionNotCompleted,
+        ItemInInventory,
+        NoteInNotebook,
     }
 
     public int cost;

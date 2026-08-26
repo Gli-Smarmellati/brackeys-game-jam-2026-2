@@ -18,4 +18,5 @@ MonoBehaviour:
   prerequisites:
   - type: 0
     action: {fileID: 11400000, guid: 267468a5791530049b532d8876b9373b, type: 2}
+    item: {fileID: 0}
     requiredDay: 0
