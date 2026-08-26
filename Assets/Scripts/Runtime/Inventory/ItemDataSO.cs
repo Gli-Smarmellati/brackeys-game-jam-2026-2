@@ -25,6 +25,11 @@ namespace Runtime.Inventory
 
         [Space]
         [SerializeField] private ItemType m_ItemType = ItemType.Object;
+        [SerializeField] private bool m_IsPermanent;
+        #endregion
+
+        #region Properties
+        public bool IsPermanent => m_ItemType == ItemType.Note || m_IsPermanent;
         #endregion
 
         #region Overrides

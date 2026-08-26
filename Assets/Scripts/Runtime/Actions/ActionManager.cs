@@ -145,6 +145,17 @@ public class ActionManager : MonoBehaviour
     {
         actionsCompletedToday.Clear();
 
+        var player = gameManager != null ? gameManager.GetPlayer() : null;
+        if (player?.Inventory != null)
+        {
+            player.Inventory.PurgeNonPermanentItems();
+        }
+        else
+        {
+            Debug.LogWarning("ActionManager: Could not purge inventory on new day. " +
+                "Reference to GameManager, Player, or Inventory is missing.", this);
+        }
+
         Debug.Log("ActionManager initialised new day.");
     }
 
