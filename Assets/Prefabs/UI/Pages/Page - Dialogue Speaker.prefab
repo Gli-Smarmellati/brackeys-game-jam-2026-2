@@ -296,9 +296,11 @@ MonoBehaviour:
   m_PortraitRight: {fileID: 1252648069738773272}
   m_SpeakerNameText: {fileID: 8405329215327482431}
   m_Text: {fileID: 4929862869604697957}
+  m_TextEffect: {fileID: 948461757575580914}
   m_PlayerIdentity: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
   m_PlayerTextAlignment: 4
   m_NormalTextAlignment: 0
+  m_TypingInterval: 0.02
 --- !u!1 &2517149328600563003
 GameObject:
   m_ObjectHideFlags: 0
@@ -406,6 +408,7 @@ GameObject:
   - component: {fileID: 6776304864344165943}
   - component: {fileID: 7741815486547419331}
   - component: {fileID: 4929862869604697957}
+  - component: {fileID: 948461757575580914}
   m_Layer: 5
   m_Name: Text - Prompt
   m_TagString: Untagged
@@ -534,6 +537,104 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &948461757575580914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2615712266128278555}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7031a4f9ddf1440d58f10c89d1dab9fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _autoUpdate: 1
+  _rightToLeft: 0
+  _strength: 1
+  _offset: 0
+  _modifierGroups:
+  - _strength: 1
+    _offset: 0
+    _extent: 1
+    _pivot: {x: 0, y: 0, z: 0}
+    _curve:
+      _rise: 0.25
+      _fall: 0.75
+      _separateProfiles: 0
+      _risingProfile:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      _fallingProfile:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    _mask:
+      _start: 1
+      _end: 1
+    _positionModifier:
+      _enabled: 0
+      _invert: 0
+      _position: {x: 0, y: 0, z: 0}
+    _rotationModifier:
+      _enabled: 0
+      _invert: 0
+      _rotation: {x: 0, y: 0, z: 0}
+    _scaleModifier:
+      _enabled: 0
+      _invert: 0
+      _scale: {x: 1, y: 1, z: 1}
+    _colorModifier:
+      _enabled: 0
+      _invert: 0
+      _color:
+        serializedVersion: 2
+        rgba: 4286611584
+    _opacityModifier:
+      _enabled: 1
+      _invert: 0
+      _opacity: 0
 --- !u!1 &2616204702939681747
 GameObject:
   m_ObjectHideFlags: 0

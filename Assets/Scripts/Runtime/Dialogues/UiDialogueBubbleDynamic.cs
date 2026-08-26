@@ -1,6 +1,8 @@
+using System.Collections;
 using BranchedDialogues.Runtime.Core;
 using Runtime.Dialogues;
 using SmartUI.Runtime.UI.Components;
+using TextFx;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -19,11 +21,15 @@ namespace BranchedDialogues.Runtime.UI
         [Space]
         [SerializeField] private TMP_Text m_SpeakerNameText;
         [SerializeField] private TMP_Text m_Text;
+        [SerializeField] private TextFxController m_TextEffect;
 
         [Header("Settings")]
         [SerializeField] private IdentitySO m_PlayerIdentity;
         [SerializeField] private HorizontalAlignmentOptions m_PlayerTextAlignment;
         [SerializeField] private HorizontalAlignmentOptions m_NormalTextAlignment;
+
+        [Space]
+        [SerializeField] private float m_TypingInterval = 0.02f;
         #endregion
 
         #region Private Variables
@@ -33,6 +39,8 @@ namespace BranchedDialogues.Runtime.UI
         private Camera _camera;
 
         private ISpeaker _target;
+
+        private Coroutine _typingCoroutine;
         #endregion
 
         #region Behaviour Callbacks
@@ -71,6 +79,8 @@ namespace BranchedDialogues.Runtime.UI
             if (!Application.isPlaying)
                 return;
 #endif
+
+            _typingCoroutine = StartCoroutine(TypingCO());
 
             try
             {
@@ -121,7 +131,41 @@ namespace BranchedDialogues.Runtime.UI
         #endregion
 
         #region Public Methods
-        public void Continue() => DialogueManager.Continue();
+        public void Continue()
+        {
+            if (_typingCoroutine != null)
+            {
+                StopCoroutine(_typingCoroutine);
+                _typingCoroutine = null;
+
+                var mod = m_TextEffect.GetModifierGroupAt(0);
+                mod.Mask.Start = 1f;
+                return;
+            }
+
+            DialogueManager.Continue();
+        }
+        #endregion
+
+        #region Private Methods
+        private IEnumerator TypingCO()
+        {
+            var mod = m_TextEffect.GetModifierGroupAt(0);
+
+            mod.Mask.Start = 0f;
+            var totalTime = m_TypingInterval * m_Text.text.Length;
+
+            var t = 0f;
+            while (t < totalTime) {
+                t += m_TypingInterval;
+                mod.Mask.Start = t / totalTime;
+                yield return new WaitForSeconds(m_TypingInterval);
+            }
+
+            mod.Mask.Start = 1f;
+
+            _typingCoroutine = null;
+        }
         #endregion
 
         #region Event Methods

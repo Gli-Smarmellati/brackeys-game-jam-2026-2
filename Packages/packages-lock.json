@@ -44,15 +44,6 @@
       "dependencies": {},
       "hash": "02ddbe95227802fbf67cac580800d1c26b822d88"
     },
-    "com.qiaozhilei.easy-text-effects": {
-      "version": "https://github.com/LeiQiaoZhi/Easy-Text-Effects-for-Unity.git",
-      "depth": 0,
-      "source": "git",
-      "dependencies": {
-        "com.unity.ugui": "1.0.0"
-      },
-      "hash": "102249bba7e95ec4f3c3cfbaf4f0afd9b1b4ccce"
-    },
     "com.unity.2d.animation": {
       "version": "10.2.3",
       "depth": 1,
@@ -365,6 +356,15 @@
         "com.unity.modules.ui": "1.0.0",
         "com.unity.modules.imgui": "1.0.0"
       }
+    },
+    "me.freedee.text-fx": {
+      "version": "https://github.com/kay-af/TextFx.git#v1.0.3-git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.ugui": "2.0.0"
+      },
+      "hash": "30c38d95db16629b31c17ef9d5881ed641198ad5"
     },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
