@@ -108,6 +108,9 @@ namespace BranchedDialogues.Runtime.UI
         #region Overrides
         public void OnPointerClick(PointerEventData eventData)
         {
+            if (!IsInteractable())
+                return;
+
             if (eventData.button != PointerEventData.InputButton.Left)
                 return;
 
