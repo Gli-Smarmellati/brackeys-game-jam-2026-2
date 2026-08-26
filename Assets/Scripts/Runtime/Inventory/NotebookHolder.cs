@@ -28,6 +28,8 @@ namespace Runtime.Inventory
         #endregion
 
         #region Public Methods
+        public bool ContainsNote(ItemDataSO item) => m_Inventory.ContainsItem(item);
+
         /// <summary>
         /// Tries to add the given note to the notebook.
         /// </summary>

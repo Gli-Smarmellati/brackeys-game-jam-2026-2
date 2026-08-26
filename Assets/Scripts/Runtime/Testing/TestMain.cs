@@ -10,7 +10,10 @@ public class TestMain : MonoBehaviour
     [SerializeField] private Action findPhone;
     [SerializeField] private Action hackPhone;
     [SerializeField] private Action messageContact;
+    [SerializeField] private Action sayAccident;
     [SerializeField] private Action triggerMurder;
+
+    public Action[] actionsToTest;
 
     void Start()
     {
@@ -24,11 +27,10 @@ public class TestMain : MonoBehaviour
             // reversed messageContact and findPhone to check if prereqs and time left works properly
             Debug.Log($"Actions left: {timeManager.ActionsLeft}");
 
-            actionManager.DoAction(messageContact);
-            actionManager.DoAction(hackPhone);
-            actionManager.DoAction(findPhone);
-
-            actionManager.DoAction(triggerMurder);
+            foreach (Action action in actionsToTest)
+            {
+                actionManager.DoAction(action);
+            }
         }
     }
 }

@@ -328,8 +328,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Inventory: {fileID: 1409249814}
-  m_StartingNotes:
-  - {fileID: 11400000, guid: bd5da1f8dbf40194a9bdab6786b15634, type: 2}
+  m_StartingNotes: []
 --- !u!114 &1409249814
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -342,8 +341,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d10d174b81644dabce54deb4a2853af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Items:
-  - {fileID: 11400000, guid: 71ee0962dff61df449e20b07d1b76b31, type: 2}
+  m_Items: []
 --- !u!114 &1409249815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -418,7 +416,16 @@ MonoBehaviour:
   findPhone: {fileID: 11400000, guid: 267468a5791530049b532d8876b9373b, type: 2}
   hackPhone: {fileID: 11400000, guid: d6786fd8400a3c449ad67719551f8c1e, type: 2}
   messageContact: {fileID: 11400000, guid: d61770d7d321ff8489ef413a4124a06d, type: 2}
+  sayAccident: {fileID: 11400000, guid: 83b6f4cac11dcb74c9f6a6a7b89a4ce9, type: 2}
   triggerMurder: {fileID: 11400000, guid: db89112cbe209c64887794aa5ee97a9d, type: 2}
+  actionsToTest:
+  - {fileID: 11400000, guid: 267468a5791530049b532d8876b9373b, type: 2}
+  - {fileID: 11400000, guid: 83b6f4cac11dcb74c9f6a6a7b89a4ce9, type: 2}
+  - {fileID: 11400000, guid: d6786fd8400a3c449ad67719551f8c1e, type: 2}
+  - {fileID: 11400000, guid: d61770d7d321ff8489ef413a4124a06d, type: 2}
+  - {fileID: 11400000, guid: 92c8f738e7cd2034dabea4efb3e69c53, type: 2}
+  - {fileID: 11400000, guid: 35937de3578cc1c4c850a0e697bf5b26, type: 2}
+  - {fileID: 11400000, guid: db89112cbe209c64887794aa5ee97a9d, type: 2}
 --- !u!4 &1701818964
 Transform:
   m_ObjectHideFlags: 0
