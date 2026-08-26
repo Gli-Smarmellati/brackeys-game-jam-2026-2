@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a481df975a8b4b4f98ce391aa8db031, type: 3}
+  m_Name: Safe_HintData
+  m_EditorClassIdentifier: 
+  rules:
+  - hintMessage: Of course the safe is closed. Were there any dates I came across?
+    requiredItem: {fileID: 0}
+    mustHaveItem: 0
+    requiredFlag: {fileID: 11400000, guid: db525beaf91ece244bf7755d48be9931, type: 2}
+    expectedFlagState: 0
+  fallbackHintMessage: 
