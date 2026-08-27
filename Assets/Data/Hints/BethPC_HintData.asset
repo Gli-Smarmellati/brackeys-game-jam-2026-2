@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: BethPC_HintData
   m_EditorClassIdentifier: 
   rules:
-  - hintMessage: "Beth\u2019s PC. She used to always talk about how it was an exclusive
-      custom build. It was her prized possession during college. As for the password,
-      could there be any clues nearby?"
+  - hintMessage: "[Beth]\u2019s PC. \nShe used to always talk about how it was an
+      exclusive custom build. It was her prized possession during college. \nAs for
+      the [password], could there be any clues nearby?"
     requiredItem: {fileID: 0}
     mustHaveItem: 0
     requiredFlag: {fileID: 11400000, guid: 881ade6f27f1b434b8d1ddce1376bdca, type: 2}

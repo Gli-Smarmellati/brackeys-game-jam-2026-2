@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Fusebox_HintData
   m_EditorClassIdentifier: 
   rules:
-  - hintMessage: The fusebox has a standard keyhole. A traditional key should be
-      able to do the trick if I want to mess with it.
+  - hintMessage: "The [fusebox] has a standard keyhole. \nA traditional [key] should
+      be able to do the trick if I want to mess with it."
     requiredItem: {fileID: 11400000, guid: 8dee14923669431478095b6fd15ff18f, type: 2}
     mustHaveItem: 0
     requiredFlag: {fileID: 0}

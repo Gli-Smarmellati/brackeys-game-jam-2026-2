@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
   m_ItemName: Knife
-  m_ItemDescription: "A chef\u2019s [knife] made of stainless steel. The [blade]
-    also looks like it\u2019s been [newly sharpened]."
+  m_ItemDescription: "A chef\u2019s [knife] made of stainless steel. \nThe [blade]
+    also looks like it\u2019s been [newly sharpened].\n<i> Taking this will mean
+    I can [avoid getting stabbed]. </i>"
   m_ItemType: 4
+  m_IsPermanent: 0

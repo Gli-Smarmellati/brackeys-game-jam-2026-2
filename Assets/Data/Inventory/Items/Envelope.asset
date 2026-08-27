@@ -14,7 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
   m_ItemName: Envelope
-  m_ItemDescription: An [envelope] adorned with a spiral seal that is [addressed
+  m_ItemDescription: 'An [envelope] adorned with a spiral seal that is [addressed
     to Beth]. <i>This is the same letter [I gave to Beth years ago] before I left.
-    [Why does Alex have it]?<i>
+    </i>
+
+    <i>[Why does Alex have it]?</i>'
   m_ItemType: 0
+  m_IsPermanent: 0

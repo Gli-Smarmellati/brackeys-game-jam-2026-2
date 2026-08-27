@@ -10,10 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 21d8e1ea266840a18a9180e035a66cdc, type: 3}
-  m_Name: Pack of Aspirine
+  m_Name: Photo Album
   m_EditorClassIdentifier: 
-  m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
-  m_ItemName: Pack of Aspirin
-  m_ItemDescription: "A [box of aspirin] labeled \u201Clow dosage\u201D. Only one
-    sachet is left."
+  m_ItemIcon: {fileID: 21300000, guid: 7a2197e5ec2f8dc4891d0ebd2209c125, type: 3}
+  m_ItemName: Photo Album
+  m_ItemDescription: "A [photo album] with pictures of [you] and [Beth]. There\u2019s
+    a note on it with a message and date: \n<i> \u201CLiving life with my bestest
+    friend. [BEST DAY EVER!]\u201D </i> <i> 30/05/2015</i> "
   m_ItemType: 0
+  m_IsPermanent: 0

@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: Bathroom_HintData
   m_EditorClassIdentifier: 
   rules:
-  - hintMessage: "It sounds like someone\u2019s sick in there. Maybe I can find something
-      that can help them out, and hopefully that will give me access to the bathroom. "
+  - hintMessage: "It sounds like someone\u2019s sick in there. \nMaybe I can find
+      [something that can help them out], and hopefully that will give me access
+      to the [bathroom]. "
     requiredItem: {fileID: 11400000, guid: 8bff5c11725ec684594b5938800d2f35, type: 2}
     mustHaveItem: 0
     requiredFlag: {fileID: 0}
