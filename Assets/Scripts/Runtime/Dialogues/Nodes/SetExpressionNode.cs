@@ -21,7 +21,7 @@ namespace Runtime.Dialogues.Nodes
             base.OnSetUp();
             AddInput(k_portIn, "In", true, typeof(void));
             AddOutput(k_portOut, "Out", false, typeof(void));
-            this.Colorize(k_colorText);
+            this.Colorize(k_colorBranch);
         }
 #endif
 
