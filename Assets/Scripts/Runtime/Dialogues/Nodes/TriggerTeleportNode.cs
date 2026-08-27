@@ -1,9 +1,11 @@
 using BranchedDialogues.Runtime.Core;
+using Runtime.Teleport;
 using TotalGraph.Runtime.Attributes;
 using TotalGraph.Runtime.Utility;
 using UnityEngine;
 
-namespace Runtime.Dialogues.Nodes {
+namespace Runtime.Dialogues.Nodes
+{
     [SearchAs("Events/Teleport")]
     [System.Serializable]
     public sealed class TriggerTeleportNode : DialogueNodeBase
@@ -21,8 +23,10 @@ namespace Runtime.Dialogues.Nodes {
         protected override void OnSetUp()
         {
             base.OnSetUp();
+
             AddInput(k_portIn, "In", true, typeof(void));
             AddOutput(k_portOut, "Out", false, typeof(void));
+
             this.Colorize(k_colorBranch);
         }
 #endif
@@ -31,15 +35,32 @@ namespace Runtime.Dialogues.Nodes {
         {
             if (DialogueManager.TryGetSpeaker(m_Identity, out var speaker))
             {
-                if (m_WaitForTeleportToFinish)
+                // swapped SendMessage for a direct ref so it warns instead of failing quietly - Donags
+                if (speaker.Transform.TryGetComponent(out Teleportable teleportable))
                 {
-                    // TODO - To check when teleportation will be implemented... should subscribe the "OnDestinationReached" method
-                    speaker.Transform.SendMessage("Teleport", m_TeleportPointId);
-                    return;
-                }
+                    if (m_WaitForTeleportToFinish)
+                    {
+                        // waits for the fade out, move and fade back in before continuing - Donags
+                        void OnStateChange(TeleportState state)
+                        {
+                            if (state != TeleportState.Completed && state != TeleportState.Failed)
+                                return;
 
-                // TODO - To check when teleportation will be implemented...
-                speaker.Transform.SendMessage("Teleport", m_TeleportPointId);
+                            teleportable.OnTeleportStateChange -= OnStateChange;
+                            Continue();
+                        }
+
+                        teleportable.OnTeleportStateChange += OnStateChange;
+                        teleportable.Teleport(m_TeleportPointId);
+                        return;
+                    }
+
+                    teleportable.Teleport(m_TeleportPointId);
+                }
+                else
+                {
+                    Debug.LogWarning($"No Teleportable on {speaker.Transform.name}\n");
+                }
             }
 
             Continue();
