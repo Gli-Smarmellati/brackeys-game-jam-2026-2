@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using UnityEngine;
 
 namespace Runtime.Inventory
@@ -14,7 +13,7 @@ namespace Runtime.Inventory
     }
 
     [CreateAssetMenu(menuName = "Data/Item", fileName = "New Item Data", order = 0)]
-    public class ItemDataSO : ScriptableObject, IComparable<ItemDataSO>, IEqualityComparer<ItemDataSO>
+    public class ItemDataSO : ScriptableObject, IComparable<ItemDataSO>, IEquatable<ItemDataSO>
     {
         #region Public Variables
         [Header("Settings")]
@@ -33,11 +32,21 @@ namespace Runtime.Inventory
         #endregion
 
         #region Overrides
-        public int CompareTo(ItemDataSO other) => string.CompareOrdinal(m_ItemName, other?.m_ItemName);
+        public int CompareTo(ItemDataSO other)
+        {
+            if (other == null) return 1;
+            return string.CompareOrdinal(m_ItemName, other.m_ItemName);
+        }
 
-        public bool Equals(ItemDataSO x, ItemDataSO y) => string.Equals(x?.m_ItemName, y?.m_ItemName);
+        public bool Equals(ItemDataSO other)
+        {
+            if (other == null) return false;
+            return string.Equals(m_ItemName, other.m_ItemName, StringComparison.Ordinal);
+        }
 
-        public int GetHashCode(ItemDataSO obj) => obj.m_ItemName.GetHashCode();
+        public override bool Equals(object obj) => Equals(obj as ItemDataSO);
+
+        public override int GetHashCode() => m_ItemName != null ? m_ItemName.GetHashCode() : 0;
         #endregion
 
         #region Public Methods
