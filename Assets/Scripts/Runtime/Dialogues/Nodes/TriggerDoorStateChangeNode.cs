@@ -1,4 +1,5 @@
 using BranchedDialogues.Runtime.Core;
+using Runtime.Doors;
 using TotalGraph.Runtime.Attributes;
 using TotalGraph.Runtime.Utility;
 using UnityEngine;
@@ -26,8 +27,10 @@ namespace Runtime.Dialogues.Nodes {
 
         protected override void OnExecute()
         {
-            // TODO - To check when the door programmatical open/close system will be implemented...
-            Debug.LogWarning("DoorId: " + m_DoorId + $" would have {(m_Open ? "opened" : "closed")}\n", Executor);
+            if (DoorRegistry.TryGet(m_DoorId, out Door door))
+                door.SetOpen(m_Open);
+            else
+                Debug.LogWarning($"No door found with id '{m_DoorId}'");
 
             Continue();
         }
