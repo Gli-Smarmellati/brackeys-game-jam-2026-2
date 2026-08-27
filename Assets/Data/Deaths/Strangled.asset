@@ -14,7 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <DisplayName>k__BackingField: Strangled
   <Priority>k__BackingField: 15
-  <OutroText>k__BackingField: 
+  <OutroText>k__BackingField: "You feel a pair of hands tighten around your throat.
+    \r\nYou gasp sporadically, clawing at the person\u2019s arm, which only strengthens
+    their grip. \r\nFighting back becomes useless as you are disoriented. \r\nYour
+    strength fades away, and so does your vision. \r\nYou have run out of oxygen.  "
   m_conditions:
   - m_action: {fileID: 11400000, guid: fd15d5b79123b9347aaf321c9145a5e2, type: 2}
     m_mustBeCompleted: 1

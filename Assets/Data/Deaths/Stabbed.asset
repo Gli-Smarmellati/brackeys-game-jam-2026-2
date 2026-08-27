@@ -14,5 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <DisplayName>k__BackingField: Stabbed
   <Priority>k__BackingField: 10
-  <OutroText>k__BackingField: 
+  <OutroText>k__BackingField: "The lights go off. Before you can look for a switch,
+    a sharp pain courses through your body. \r\nThe feeling of a cold blade twists
+    and turns inside you. \r\nYou can\u2019t process who it is, and the darkness
+    and pain becomes unbearable.\r\nAs the dark figure pulls the knife out, you collapse
+    onto the floor, blood pooling out of your wound. \r\nYou\u2019re unable to move
+    as you bleed out.  "
   m_conditions: []

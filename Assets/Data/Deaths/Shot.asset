@@ -14,7 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <DisplayName>k__BackingField: Shot
   <Priority>k__BackingField: 20
-  <OutroText>k__BackingField: 
+  <OutroText>k__BackingField: "You hear a deafening noise fire in the room. \r\nYou
+    process the shock as your ears ring, and the bullet that has shot through the
+    dark and penetrated your chest. \nYou fall onto the ground, coughing up blood
+    until you lose consciousness, and bleed out."
   m_conditions:
   - m_action: {fileID: 11400000, guid: fd15d5b79123b9347aaf321c9145a5e2, type: 2}
     m_mustBeCompleted: 1
