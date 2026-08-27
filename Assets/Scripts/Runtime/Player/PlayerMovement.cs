@@ -101,7 +101,8 @@ namespace Runtime.Player
             var inputX = _moveInput.x;
             var inputZ = _moveInput.y;
 
-            _movement = MovementBasedOnCamera(inputX, inputZ);
+            if (_pathfindingCoroutine == null && _path == null)
+                _movement = MovementBasedOnCamera(inputX, inputZ);
 
             HandleSpriteBillboard();
 
@@ -116,6 +117,22 @@ namespace Runtime.Player
         {
             var targetVelocity = _movement * m_MoveSpeed;
             _rb.linearVelocity = new Vector3(targetVelocity.x, _rb.linearVelocity.y, targetVelocity.z);
+        }
+
+        private void OnDrawGizmos() {
+            if (_path == null)
+                return;
+
+            Gizmos.color = Color.red;
+            Gizmos.DrawLineStrip(_path.corners, false);
+            Gizmos.color = Color.white;
+
+#if UNITY_EDITOR
+            for (var i = 0; i < _path.corners.Length; i++) {
+                var pathCorner = _path.corners[i];
+                UnityEditor.Handles.Label(pathCorner + Vector3.up * 0.25f, i.ToString());
+            }
+#endif
         }
 
         private void OnDisable()
@@ -249,26 +266,38 @@ namespace Runtime.Player
                 var corner = _path.corners[i];
                 var pos = transform.position;
 
-                var dir = corner - pos;
-                dir.y = 0f;
-                dir.Normalize();
-
-                _moveInput = dir;
-
                 var dist = Vector3.Distance(pos, corner);
-                while (dist > m_nodeReachingThreshold && dist < prevDist)
+                while (dist > m_nodeReachingThreshold || _moveInput.sqrMagnitude < 0.01f)
                 {
-                    yield return null;
+                    pos = transform.position;
+                    var dir = corner - pos;
+                    dir.y = 0f;
+                    dir.Normalize();
+
+                    _movement = dir;
+                    Debug.DrawRay(transform.position + Vector3.up * .1f, _movement, Color.cyan, Time.deltaTime);
+
                     // The movement will continue automatically from FixedUpdate
+                    yield return null;
+
+                    pos = transform.position;
                     dist = Vector3.Distance(pos, corner);
+                    if (dist >= prevDist)
+                        break;
+
+                    prevDist = dist;
                 }
 
+                prevDist = Mathf.Infinity;
                 yield return null;
             }
 
-            _moveInput = Vector2.zero;
+            _movement = Vector3.zero;
             destinationReachedCallback?.Invoke();
             OnPathfindingStateChange?.Invoke(PathfindingState.Completed);
+
+            _path = null;
+            _pathfindingCoroutine = null;
 
             _moveInputAction.Enable();
         }
