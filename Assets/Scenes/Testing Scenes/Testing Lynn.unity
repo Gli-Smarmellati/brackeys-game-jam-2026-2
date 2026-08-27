@@ -1563,6 +1563,10 @@ PrefabInstance:
       propertyPath: m_Dialogue
       value: 
       objectReference: {fileID: 11400000, guid: a90613cced640e84992a0c6d4e1e5d3e, type: 2}
+    - target: {fileID: 697442130275173879, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
+      propertyPath: <Identity>k__BackingField
+      value: 
+      objectReference: {fileID: 11400000, guid: 3cb9cc0e804afb64fae9531e56a678e3, type: 2}
     - target: {fileID: 1265674655927482254, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.5809133
@@ -1607,6 +1611,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NPC
       objectReference: {fileID: 0}
+    - target: {fileID: 2533513249519318024, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
+      propertyPath: m_Dialogue
+      value: 
+      objectReference: {fileID: 11400000, guid: a90613cced640e84992a0c6d4e1e5d3e, type: 2}
     - target: {fileID: 2891961946346168061, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
       propertyPath: <Identity>k__BackingField
       value: 

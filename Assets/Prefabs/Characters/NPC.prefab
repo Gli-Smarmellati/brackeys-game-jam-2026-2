@@ -189,7 +189,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Highlight: {fileID: 4179413456070003796}
-  m_Priority: 0
+  m_Priority: 1
   m_Host: {fileID: 1334679162685664690}
   m_Interlocutor: {fileID: 2533513249519318024}
   onDialogueStarted:
@@ -315,6 +315,7 @@ GameObject:
   m_Component:
   - component: {fileID: 265463387301974402}
   - component: {fileID: 5740806229479022917}
+  - component: {fileID: 8101232051331872360}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -392,3 +393,25 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!95 &8101232051331872360
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8101232051331872359}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8668292ce2ba8394f96a8e16f9081436, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

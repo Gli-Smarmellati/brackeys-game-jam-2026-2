@@ -191,7 +191,7 @@ namespace BranchedDialogues.Runtime.UI
                 m_SpeakerNameText.horizontalAlignment = isPlayer ? m_PlayerTextAlignment : m_NormalTextAlignment;
 
                 var portrait = isPlayer ? m_PortraitRight : m_PortraitLeft;
-                portrait.sprite = identity.Portrait;
+                portrait.sprite = identity.CurrentPortrait;
             }
             else
             {
