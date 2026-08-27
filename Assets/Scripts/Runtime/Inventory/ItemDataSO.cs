@@ -29,24 +29,37 @@ namespace Runtime.Inventory
         #endregion
 
         #region Properties
-        public bool IsPermanent => m_ItemType == ItemType.Note || m_IsPermanent;
+        public bool IsPermanent => m_IsPermanent;
+        #endregion
+
+        #region ScriptableObject Callbacks
+        private void OnValidate()
+        {
+            if (IsPermanent_Internal())
+                m_IsPermanent = true;
+        }
         #endregion
 
         #region Overrides
         public int CompareTo(ItemDataSO other)
         {
-            if (other == null) return 1;
+            if (!other)
+                return 1;
+
             return string.CompareOrdinal(m_ItemName, other.m_ItemName);
         }
 
         public bool Equals(ItemDataSO other)
         {
-            if (other == null) return false;
+            if (!other)
+                return false;
+
             return string.Equals(m_ItemName, other.m_ItemName, StringComparison.Ordinal);
         }
 
         public override bool Equals(object obj) => Equals(obj as ItemDataSO);
 
+        // ReSharper disable NonReadonlyMemberInGetHashCode
         public override int GetHashCode() => m_ItemName != null ? m_ItemName.GetHashCode() : 0;
         #endregion
 
@@ -63,6 +76,10 @@ namespace Runtime.Inventory
         }
 
         public bool IsOfType(ItemType itemType) => itemType.HasFlag(m_ItemType);
+        #endregion
+
+        #region Private Methods
+        private bool IsPermanent_Internal() => m_ItemType.HasFlag(ItemType.Note) || m_ItemType.HasFlag(ItemType.Evidence);
         #endregion
     }
 }

@@ -64,7 +64,7 @@ namespace Runtime.Inventory
         /// </summary>
         public void PurgeNonPermanentItems()
         {
-            m_Items.RemoveAll(item => item != null && !item.IsPermanent);
+            m_Items.RemoveAll(item => item && !item.IsPermanent);
         }
 
         /// <summary>
