@@ -12,10 +12,10 @@ namespace Runtime.Teleport
         private void Update()
         {
             if (Keyboard.current.digit1Key.wasPressedThisFrame)
-                Teleporter.TryTeleport(m_Target, m_WaypointA);
+                TeleportFader.Teleport(m_Target, m_WaypointA);
 
             if (Keyboard.current.digit2Key.wasPressedThisFrame)
-                Teleporter.TryTeleport(m_Target, m_WaypointB);
+                TeleportFader.Teleport(m_Target, m_WaypointB);
         }
     }
 }
