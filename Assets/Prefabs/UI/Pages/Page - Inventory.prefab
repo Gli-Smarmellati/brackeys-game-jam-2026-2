@@ -217,13 +217,14 @@ MonoBehaviour:
   m_fadeMode: 0
   m_panelToPop: {fileID: 0}
   m_panelPopScale: 1
-  m_targetTab: Inventory
+  m_targetTab: Items
   m_navBar: {fileID: 0}
   m_CardPrefab: {fileID: 3525140003696524458, guid: f6ec550edb9eb784aaba5d617ce5a735, type: 3}
   m_CardsContainer: {fileID: 5167943023171406681}
   m_ItemPreviewImage: {fileID: 988548885113014113}
   m_ItemNameText: {fileID: 5219793556639153625}
   m_ItemDescriptionText: {fileID: 7761171630517923496}
+  m_HighlightColor: {r: 0.23, g: 0.47, b: 0.73, a: 1}
 --- !u!114 &5069925332944928835
 MonoBehaviour:
   m_ObjectHideFlags: 0
