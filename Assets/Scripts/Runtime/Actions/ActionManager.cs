@@ -177,7 +177,7 @@ public class ActionManager : MonoBehaviour
         switch (effect.type)
         {
             case ActionEffect.EffectType.Knowledge:
-                return playerContext.Notebook.TakeNode(effect.itemData);
+                return playerContext.Notebook.TakeNote(effect.itemData);
             case ActionEffect.EffectType.Item:
                 return playerContext.Inventory.TryAddItem(effect.itemData);
             case ActionEffect.EffectType.Murder:

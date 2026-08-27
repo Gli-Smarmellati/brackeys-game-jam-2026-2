@@ -35,7 +35,7 @@ namespace Runtime.Inventory
         /// </summary>
         /// <param name="item">The note to add.</param>
         /// <returns><b>True</b> if the note was successfully added, <b>false</b> otherwise.</returns>
-        public bool TakeNode(ItemDataSO item)
+        public bool TakeNote(ItemDataSO item)
         {
             if (!item.IsOfType(ItemType.Note))
             {

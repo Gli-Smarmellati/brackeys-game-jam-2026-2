@@ -25,7 +25,7 @@ namespace Runtime.Interaction
 
         protected override void OnInteract(IInteractor interactor)
         {
-            if (!interactor.Notebook.TakeNode(m_Note))
+            if (!interactor.Notebook.TakeNote(m_Note))
                 return;
 
             _inspected = true;
