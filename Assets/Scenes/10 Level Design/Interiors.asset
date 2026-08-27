@@ -40,7 +40,7 @@ MonoBehaviour:
   active: 1
   color:
     m_OverrideState: 1
-    m_Value: {r: 0.10525313, g: 0.03524386, b: 0.2264151, a: 1}
+    m_Value: {r: 0.22745098, g: 0.07241934, b: 0.035294116, a: 1}
   center:
     m_OverrideState: 1
     m_Value: {x: 0.5, y: 0.5}
@@ -90,16 +90,16 @@ MonoBehaviour:
     m_Value: 0
   contrast:
     m_OverrideState: 1
-    m_Value: -19.4
+    m_Value: -36.2
   colorFilter:
     m_OverrideState: 1
-    m_Value: {r: 0.681, g: 0.681, b: 0.681, a: 1}
+    m_Value: {r: 0.764151, g: 0.6405171, b: 0.58753115, a: 1}
   hueShift:
     m_OverrideState: 0
     m_Value: 0
   saturation:
     m_OverrideState: 1
-    m_Value: -32.3
+    m_Value: -47.9
 --- !u!114 &249112138434769521
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -177,7 +177,7 @@ MonoBehaviour:
   active: 1
   distance:
     m_OverrideState: 1
-    m_Value: 0.179
+    m_Value: 0.209
   cropToFit:
     m_OverrideState: 1
     m_Value: 1
