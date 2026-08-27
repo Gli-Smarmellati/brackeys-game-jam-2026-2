@@ -1,8 +1,20 @@
+using System.Collections;
+using Izinspector.Runtime.PropertyAttributes.Filters;
 using UnityEngine;
+using UnityEngine.AI;
+using UnityEngine.InputSystem;
+
 namespace Runtime.Player
 {
-    [AddComponentMenu("Player/Movement Controller (Player)")]
+    public enum PathfindingState {
+        Started = 0,
+        InProgress = 1,
+        Completed = 2,
+        Failed = -1
+    }
+    public delegate void PathfindingStateChangeEventHandler(PathfindingState state);
 
+    [AddComponentMenu("Player/Movement Controller (Player)")]
     [RequireComponent(typeof(Rigidbody))]
     public class PlayerMovement : MonoBehaviour
     {
@@ -12,17 +24,32 @@ namespace Runtime.Player
         [SerializeField] private Animator m_Animator;
 
         [Header("Settings")]
+        [SerializeField] private InputActionAsset m_Inputs;
+
+        [Space]
         [SerializeField] private float m_MoveSpeed = 5f;
-        [SerializeField] private float m_smoothing = 2f;
+        [SerializeField] private float m_Smoothing = 2f;
+
+        [Space]
+        [SerializeField] private bool m_FallbackToProxyLocation;
+        [SerializeField, Min(0.01f)] private float m_nodeReachingThreshold = 0.15f;
+
+        public event PathfindingStateChangeEventHandler OnPathfindingStateChange;
         #endregion
 
         #region Private Variables
         private Rigidbody _rb;
         private Camera _camera;
 
+        private InputAction _moveInputAction;
+
+        private Vector2 _moveInput;
         private Vector3 _movement;
         private float _targetRelAngle;
         private float _currentRelAngle;
+
+        private NavMeshPath _path;
+        private Coroutine _pathfindingCoroutine;
 
         private static readonly int AnimProp_Speed = Animator.StringToHash("Speed");
         #endregion
@@ -51,6 +78,16 @@ namespace Runtime.Player
             _camera = Camera.main;
             if (!_camera)
                 Debug.LogWarning("Camera not found");
+
+            _moveInputAction = m_Inputs.FindActionMap("Player").FindAction("Move");
+        }
+
+        private void OnEnable()
+        {
+            _moveInputAction.started += OnMoveInput;
+            _moveInputAction.performed += OnMoveInput;
+            _moveInputAction.canceled += OnMoveInput;
+            _moveInputAction.Enable();
         }
 
         private void Start()
@@ -61,8 +98,8 @@ namespace Runtime.Player
 
         private void Update()
         {
-            var inputX = Input.GetAxisRaw("Horizontal");
-            var inputZ = Input.GetAxisRaw("Vertical");
+            var inputX = _moveInput.x;
+            var inputZ = _moveInput.y;
 
             _movement = MovementBasedOnCamera(inputX, inputZ);
 
@@ -79,6 +116,49 @@ namespace Runtime.Player
         {
             var targetVelocity = _movement * m_MoveSpeed;
             _rb.linearVelocity = new Vector3(targetVelocity.x, _rb.linearVelocity.y, targetVelocity.z);
+        }
+
+        private void OnDisable()
+        {
+            _moveInputAction.started -= OnMoveInput;
+            _moveInputAction.performed -= OnMoveInput;
+            _moveInputAction.canceled -= OnMoveInput;
+            _moveInputAction.Disable();
+        }
+        #endregion
+
+        #region Public Methods
+#if UNITY_EDITOR
+        [Button("Move")]
+        private void Move() => TryMoveTo(null, null);
+#endif
+
+        public bool TryMoveTo(string destinationId, System.Action destinationReachCallback)
+        {
+            if (_pathfindingCoroutine != null)
+            {
+                Debug.LogWarning("Pathfinding already in progress\n", this);
+                return false;
+            }
+
+            // TODO - Find destination...
+            if (!m_FallbackToProxyLocation)
+            {
+                Debug.LogWarning($"Failed to find destination '{destinationId}'\n", this);
+                return false;
+            }
+
+            var pos = Vector3.zero;
+            _path = new();
+            if (!NavMesh.CalculatePath(transform.position, pos, NavMesh.AllAreas, _path))
+            {
+                _path = null;
+                Debug.LogWarning("Failed to calculate path\n", this);
+                return false;
+            }
+
+            _pathfindingCoroutine = StartCoroutine(PathfindingCO(destinationReachCallback));
+            return true;
         }
         #endregion
 
@@ -141,9 +221,9 @@ namespace Runtime.Player
                 }
             }
 
-            if (m_smoothing > 0f)
+            if (m_Smoothing > 0f)
             {
-                _currentRelAngle = Mathf.MoveTowardsAngle(_currentRelAngle, _targetRelAngle, m_smoothing * 180f * Time.deltaTime);
+                _currentRelAngle = Mathf.MoveTowardsAngle(_currentRelAngle, _targetRelAngle, m_Smoothing * 180f * Time.deltaTime);
             }
             else
             {
@@ -154,6 +234,48 @@ namespace Runtime.Player
             var targetRotation = billboardRot * Quaternion.Euler(0f, _currentRelAngle, 0f);
             m_SpriteRenderer.transform.rotation = targetRotation;
         }
+
+        private IEnumerator PathfindingCO(System.Action destinationReachedCallback)
+        {
+            _moveInputAction.Disable();
+            OnPathfindingStateChange?.Invoke(PathfindingState.Started);
+            yield return null;
+
+            OnPathfindingStateChange?.Invoke(PathfindingState.InProgress);
+            var prevDist = Mathf.Infinity;
+
+            for (var i = 0; i < _path.corners.Length; i++)
+            {
+                var corner = _path.corners[i];
+                var pos = transform.position;
+
+                var dir = corner - pos;
+                dir.y = 0f;
+                dir.Normalize();
+
+                _moveInput = dir;
+
+                var dist = Vector3.Distance(pos, corner);
+                while (dist > m_nodeReachingThreshold && dist < prevDist)
+                {
+                    yield return null;
+                    // The movement will continue automatically from FixedUpdate
+                    dist = Vector3.Distance(pos, corner);
+                }
+
+                yield return null;
+            }
+
+            _moveInput = Vector2.zero;
+            destinationReachedCallback?.Invoke();
+            OnPathfindingStateChange?.Invoke(PathfindingState.Completed);
+
+            _moveInputAction.Enable();
+        }
+        #endregion
+
+        #region Event Methods
+        private void OnMoveInput(InputAction.CallbackContext context) => _moveInput = context.ReadValue<Vector2>();
         #endregion
     }
 }

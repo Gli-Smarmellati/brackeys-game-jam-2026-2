@@ -11,6 +11,9 @@ namespace Runtime.Dialogues.Nodes {
         #region Public Variables
         [SerializeField] private PortrayableIdentity m_Identity;
         [SerializeField] private string m_TeleportPointId;
+
+        [Space]
+        [SerializeField] private bool m_WaitForTeleportToFinish;
         #endregion
 
         #region Overrides
@@ -24,16 +27,25 @@ namespace Runtime.Dialogues.Nodes {
         }
 #endif
 
-        protected override void OnExecute() => Continue();
-
-        protected override DialogueNodeBase OnEvaluate()
+        protected override void OnExecute()
         {
             if (DialogueManager.TryGetSpeaker(m_Identity, out var speaker))
-                speaker.Transform.SendMessage("Teleport", m_TeleportPointId);
-            // TODO - To check when teleportation will be implemented...
+            {
+                if (m_WaitForTeleportToFinish)
+                {
+                    // TODO - To check when teleportation will be implemented... should subscribe the "OnDestinationReached" method
+                    speaker.Transform.SendMessage("Teleport", m_TeleportPointId);
+                    return;
+                }
 
-            return GetChildAt(0);
+                // TODO - To check when teleportation will be implemented...
+                speaker.Transform.SendMessage("Teleport", m_TeleportPointId);
+            }
+
+            Continue();
         }
+
+        protected override DialogueNodeBase OnEvaluate() => GetChildAt(0);
         #endregion
     }
 }

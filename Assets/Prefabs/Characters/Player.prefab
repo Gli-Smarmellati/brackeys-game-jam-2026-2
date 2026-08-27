@@ -11,11 +11,13 @@ GameObject:
   - component: {fileID: 8514659748071990136}
   - component: {fileID: 8123636018435561876}
   - component: {fileID: 7256045823370369546}
+  - component: {fileID: 8789195494374152928}
   - component: {fileID: 8245162137461108817}
   - component: {fileID: 5600724178519272317}
   - component: {fileID: 8056893107221453416}
   - component: {fileID: 1976387336987574608}
   - component: {fileID: 1898895222570463255}
+  - component: {fileID: 809864170979266971}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -90,6 +92,22 @@ CapsuleCollider:
   m_Height: 1.8
   m_Direction: 1
   m_Center: {x: 0, y: 0.9, z: 0}
+--- !u!114 &8789195494374152928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 377603002404497891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d241988acb3a4c5da89abb68755f0cc4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Inventory>k__BackingField: {fileID: 1976387336987574608}
+  <Notebook>k__BackingField: {fileID: 1898895222570463255}
+  <Identifiable>k__BackingField: {fileID: 809864170979266971}
+  <Movement>k__BackingField: {fileID: 8245162137461108817}
 --- !u!114 &8245162137461108817
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104,7 +122,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_SpriteRenderer: {fileID: 5607437659431352241}
   m_Animator: {fileID: 2360547631884592253}
+  m_Inputs: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_MoveSpeed: 2.4
+  m_Smoothing: 2
+  m_FallbackToProxyLocation: 0
+  m_nodeReachingThreshold: 0.15
 --- !u!114 &5600724178519272317
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -162,6 +184,19 @@ MonoBehaviour:
   m_Inventory: {fileID: 1976387336987574608}
   m_StartingNotes:
   - {fileID: 11400000, guid: bd5da1f8dbf40194a9bdab6786b15634, type: 2}
+--- !u!114 &809864170979266971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 377603002404497891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 395b22d2edb94e1a9fd6ef03543f3b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Identity>k__BackingField: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
 --- !u!1 &1095627601853148497
 GameObject:
   m_ObjectHideFlags: 0

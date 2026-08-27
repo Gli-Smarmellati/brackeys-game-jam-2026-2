@@ -12,6 +12,7 @@ namespace Runtime.Player
         [field: SerializeField] public InventoryHolder Inventory { get; private set; }
         [field: SerializeField] public NotebookHolder Notebook { get; private set; }
         [field: SerializeField] public Identifiable Identifiable { get; private set; }
+        [field: SerializeField] public PlayerMovement Movement { get; private set; }
         #endregion
 
         #region Private Variables
@@ -26,6 +27,7 @@ namespace Runtime.Player
             Inventory ??= GetComponent<InventoryHolder>();
             Notebook ??= GetComponent<NotebookHolder>();
             Identifiable ??= GetComponent<Identifiable>();
+            Movement ??= GetComponent<PlayerMovement>();
         }
         #endregion
 
