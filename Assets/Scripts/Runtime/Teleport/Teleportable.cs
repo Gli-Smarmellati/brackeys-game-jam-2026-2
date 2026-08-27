@@ -48,28 +48,31 @@ namespace Runtime.Teleport
         #endregion
 
         #region Public Methods
-        // called by SendMessage from the dialogue nodes
-        public void Teleport(string waypointId)
+        // same shape as PlayerMovement.TryMoveTo so the nodes can just pass a callback
+        public bool TryTeleportTo(string waypointId, System.Action teleportFinishedCallback)
         {
             if (IsTeleporting)
             {
                 Debug.LogWarning("Teleport already in progress\n", this);
-                return;
+                return false;
             }
 
             if (!WaypointRegistry.TryGet(waypointId, out _))
             {
                 Debug.LogWarning($"No waypoint found with id '{waypointId}'\n", this);
                 OnTeleportStateChange?.Invoke(TeleportState.Failed);
-                return;
+                return false;
             }
 
-            _teleportCoroutine = StartCoroutine(TeleportCO(waypointId));
+            _teleportCoroutine = StartCoroutine(TeleportCO(waypointId, teleportFinishedCallback));
+            return true;
         }
+
+        public void Teleport(string waypointId) => TryTeleportTo(waypointId, null);
         #endregion
 
         #region Private Methods
-        private IEnumerator TeleportCO(string waypointId)
+        private IEnumerator TeleportCO(string waypointId, System.Action teleportFinishedCallback)
         {
             OnTeleportStateChange?.Invoke(TeleportState.Started);
 
@@ -81,6 +84,8 @@ namespace Runtime.Teleport
             yield return Fade(0f, 1f);
 
             _teleportCoroutine = null;
+
+            teleportFinishedCallback?.Invoke();
             OnTeleportStateChange?.Invoke(TeleportState.Completed);
         }
 
