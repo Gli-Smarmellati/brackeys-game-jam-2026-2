@@ -1,5 +1,6 @@
 using BranchedDialogues.Runtime.Core;
 using Runtime.Core;
+using Runtime.Teleport;
 using TotalGraph.Runtime.Attributes;
 using TotalGraph.Runtime.Utility;
 using UnityEngine;
@@ -31,8 +32,8 @@ namespace Runtime.Dialogues.Nodes {
                 return;
 
             // If movement fails, fallback to teleportation...
-            // TODO - To check when teleportation will be implemented... should subscribe the "OnDestinationReached" method
-            player.SendMessage("Teleport", m_TargetPointId);
+            // TODO - ...should subscribe the "OnDestinationReached" method
+            Teleporter.TryTeleport(player.gameObject, m_TargetPointId);
         }
 
         protected override DialogueNodeBase OnEvaluate() => GetChildAt(0);

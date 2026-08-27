@@ -1,4 +1,5 @@
 using BranchedDialogues.Runtime.Core;
+using Runtime.Teleport;
 using TotalGraph.Runtime.Attributes;
 using TotalGraph.Runtime.Utility;
 using UnityEngine;
@@ -33,13 +34,12 @@ namespace Runtime.Dialogues.Nodes {
             {
                 if (m_WaitForTeleportToFinish)
                 {
-                    // TODO - To check when teleportation will be implemented... should subscribe the "OnDestinationReached" method
-                    speaker.Transform.SendMessage("Teleport", m_TeleportPointId);
+                    // TODO - ...should subscribe the "OnDestinationReached" method
+                    Teleporter.TryTeleport(speaker.Transform, m_TeleportPointId);
                     return;
                 }
 
-                // TODO - To check when teleportation will be implemented...
-                speaker.Transform.SendMessage("Teleport", m_TeleportPointId);
+                Teleporter.TryTeleport(speaker.Transform, m_TeleportPointId);
             }
 
             Continue();
