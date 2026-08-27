@@ -17,5 +17,5 @@ MonoBehaviour:
   m_ItemDescription: "A [photo album] with pictures of [you] and [Beth]. There\u2019s
     a note on it with a message and date: \n<i> \u201CLiving life with my bestest
     friend. [BEST DAY EVER!]\u201D </i> <i> 30/05/2015</i> "
-  m_ItemType: 0
-  m_IsPermanent: 0
+  m_ItemType: 2
+  m_IsPermanent: 1

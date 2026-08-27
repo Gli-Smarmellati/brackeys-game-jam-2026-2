@@ -17,5 +17,5 @@ MonoBehaviour:
   m_ItemDescription: "The dark glass of the [cyanide bottle] obscures the colour
     of the liquid inside. The label says 250ml.\n<i> This is dangerous. Taking this
     would be helpful, as I won\u2019t have to think about being poisoned. </i> \r\n"
-  m_ItemType: 0
+  m_ItemType: 1
   m_IsPermanent: 0

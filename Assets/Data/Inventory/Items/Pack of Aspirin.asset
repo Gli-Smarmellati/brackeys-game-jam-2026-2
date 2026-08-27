@@ -16,5 +16,5 @@ MonoBehaviour:
   m_ItemName: Pack of Aspirin
   m_ItemDescription: "A [pack of aspirin] labeled \u201Clow dosage\u201D. Only one
     sachet is left."
-  m_ItemType: 0
+  m_ItemType: 1
   m_IsPermanent: 0

@@ -17,5 +17,5 @@ MonoBehaviour:
   m_ItemDescription: "A [revolver] that is [fully loaded]. The wood coating on the
     handle is [worn out]. \n<i> Holding onto this will ensure I don\u2019t end up
     [fatally shot]. </i> "
-  m_ItemType: 4
+  m_ItemType: 1
   m_IsPermanent: 0

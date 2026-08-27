@@ -16,5 +16,5 @@ MonoBehaviour:
   m_ItemName: Key
   m_ItemDescription: "A small silver [key]. \n<i> \u201C[Electrical]\u201D i</i>
     s the only word you can read from its faded engraving."
-  m_ItemType: 0
+  m_ItemType: 1
   m_IsPermanent: 0

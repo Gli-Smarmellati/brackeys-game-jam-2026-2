@@ -25,6 +25,9 @@ namespace Runtime.UI.Pages
         [SerializeField] private TMP_Text m_ItemNameText;
         [SerializeField] private TMP_Text m_ItemDescriptionText;
 
+        [Header("Settings")]
+        [SerializeField] private ItemType m_Filter = ~ItemType.Note;
+
         [Space]
         [SerializeField] private Color m_HighlightColor = new(0.23f, 0.47f, 0.73f);
         #endregion
@@ -107,7 +110,7 @@ namespace Runtime.UI.Pages
         {
             var player = GameManager.Singleton.GetPlayer();
             var inventory = player.Inventory;
-            var items = inventory.GetItems();
+            var items = inventory.GetItemsOfType(m_Filter);
             EnsureCardsAmount(items.Count);
 
             for (var i = 0; i < items.Count; i++)

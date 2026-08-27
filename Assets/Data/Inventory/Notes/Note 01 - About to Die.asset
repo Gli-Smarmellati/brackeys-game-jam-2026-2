@@ -16,4 +16,5 @@ MonoBehaviour:
   m_ItemName: Note
   m_ItemDescription: Somebody is trying to kill me, I'll be dead when the midnight
     comes!
-  m_ItemType: 1
+  m_ItemType: 2
+  m_IsPermanent: 1

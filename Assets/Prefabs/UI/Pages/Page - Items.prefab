@@ -174,7 +174,7 @@ GameObject:
   - component: {fileID: 8550280602348368582}
   - component: {fileID: 5069925332944928835}
   m_Layer: 5
-  m_Name: Page - Inventory
+  m_Name: Page - Items
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -224,6 +224,7 @@ MonoBehaviour:
   m_ItemPreviewImage: {fileID: 988548885113014113}
   m_ItemNameText: {fileID: 5219793556639153625}
   m_ItemDescriptionText: {fileID: 7761171630517923496}
+  m_Filter: 25
   m_HighlightColor: {r: 0.23, g: 0.47, b: 0.73, a: 1}
 --- !u!114 &5069925332944928835
 MonoBehaviour:
@@ -810,11 +811,11 @@ MonoBehaviour:
   m_ChildAlignment: 0
   m_StartCorner: 0
   m_StartAxis: 0
-  m_CellSize: {x: 122.40001, y: 122.40001}
-  m_Spacing: {x: 16, y: 16}
+  m_CellSize: {x: 110.40001, y: 110.40001}
+  m_Spacing: {x: 32, y: 32}
   m_Constraint: 0
   m_ConstraintCount: 2
-  m_cellMaxWidth: 160
+  m_cellMaxWidth: 120
   m_cellAspectRatio: 1
 --- !u!114 &138140267053898608
 MonoBehaviour:

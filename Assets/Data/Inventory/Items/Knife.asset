@@ -17,5 +17,5 @@ MonoBehaviour:
   m_ItemDescription: "A chef\u2019s [knife] made of stainless steel. \nThe [blade]
     also looks like it\u2019s been [newly sharpened].\n<i> Taking this will mean
     I can [avoid getting stabbed]. </i>"
-  m_ItemType: 4
+  m_ItemType: 1
   m_IsPermanent: 0

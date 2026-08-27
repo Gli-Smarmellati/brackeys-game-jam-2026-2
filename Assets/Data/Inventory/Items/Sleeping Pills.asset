@@ -17,5 +17,5 @@ MonoBehaviour:
   m_ItemDescription: "A bottle of [sleeping pills]. \nThe label is almost gone, but
     you can make out the name of the [prescription to] be [Alex].\n<i> I don\u2019t
     want the possibility of being drugged. Taking this could prevent that.</i> "
-  m_ItemType: 3
+  m_ItemType: 1
   m_IsPermanent: 0

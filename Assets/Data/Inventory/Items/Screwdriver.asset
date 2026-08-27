@@ -16,4 +16,5 @@ MonoBehaviour:
   m_ItemName: Screwdriver
   m_ItemDescription: A square blade [screwdriver] made of alloy steel. Made for ultimate
     precision.
-  m_ItemType: 0
+  m_ItemType: 1
+  m_IsPermanent: 0

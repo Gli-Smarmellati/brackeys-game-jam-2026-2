@@ -17,5 +17,5 @@ MonoBehaviour:
   m_ItemDescription: "A sealed bottle of cheap [wine]. \n<i>Alcohol is one way to
     [get the truth]. Maybe I should try to [get some answers] that way, but I\u2019ll
     have to [use something to open it first].</i>"
-  m_ItemType: 3
+  m_ItemType: 1
   m_IsPermanent: 0

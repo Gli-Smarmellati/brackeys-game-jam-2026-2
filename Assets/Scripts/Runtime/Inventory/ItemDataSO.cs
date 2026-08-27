@@ -3,13 +3,14 @@ using UnityEngine;
 
 namespace Runtime.Inventory
 {
+    [System.Flags]
     public enum ItemType
     {
-        Object,
-        Note,
-        Picture,
-        Edible,
-        Weapon
+        None = 0,
+        Tool = 1,
+        Note = 2,
+        Evidence = 4,
+        Any = ~0
     }
 
     [CreateAssetMenu(menuName = "Data/Item", fileName = "New Item Data", order = 0)]
@@ -23,7 +24,7 @@ namespace Runtime.Inventory
         [SerializeField] private string m_ItemDescription;
 
         [Space]
-        [SerializeField] private ItemType m_ItemType = ItemType.Object;
+        [SerializeField] private ItemType m_ItemType = ItemType.Tool;
         [SerializeField] private bool m_IsPermanent;
         #endregion
 
@@ -61,7 +62,7 @@ namespace Runtime.Inventory
             itemDescription = m_ItemDescription;
         }
 
-        public bool IsOfType(ItemType itemType) => m_ItemType == itemType;
+        public bool IsOfType(ItemType itemType) => itemType.HasFlag(m_ItemType);
         #endregion
     }
 }

@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 21d8e1ea266840a18a9180e035a66cdc, type: 3}
-  m_Name: Beth's Journal Pt 2
+  m_Name: Crumbled Letter Pt 4
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
-  m_ItemName: Beth's Journal (2/4)
-  m_ItemDescription: "[Beth]\u2019s journal. The last page has been [torn], but part
-    of the message remains. It looks like it\u2019s a piece of a [longer letter]."
-  m_ItemType: 0
+  m_ItemName: Crumbled Letter (4/4)
+  m_ItemDescription: A [torn letter]. <i>Looks like it's part of a [longer message].</i>
+  m_ItemType: 4
+  m_IsPermanent: 1

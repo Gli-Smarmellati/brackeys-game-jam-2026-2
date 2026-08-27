@@ -417,6 +417,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8550280602348368582, guid: 6ae59bb37b36cc546afe4eaff9e5bdcb, type: 3}
+      propertyPath: m_Filter
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8550280602348368582, guid: 6ae59bb37b36cc546afe4eaff9e5bdcb, type: 3}
       propertyPath: m_targetTab
       value: Evidence
       objectReference: {fileID: 0}
