@@ -15,8 +15,9 @@ MonoBehaviour:
   m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
   m_ItemName: Beth's Browser & Purchase History
   m_ItemDescription: "[Beth]\u2019s last purchases were [gardening gloves], a [shovel],
-    and [burlap sacks]. <i>Maybe a [gardener] and [murderer] have more things in
-    common than I thought.</i> On another tab, Chatgpt is open. The search bar has
-    written: \u201C[How to get away with murder.]\u201D <i>\u2026now this feels like
-    a joke.</i>"
+    and [burlap sacks]. \n<i>Maybe a [gardener] and [murderer] have more things in
+    common than I thought.\n</i> On another tab, Chatgpt is open. The search bar
+    has written: \u201C[How to get away with murder.]\u201D\n<i>\u2026now this feels
+    like a joke.</i>"
   m_ItemType: 1
+  m_IsPermanent: 0

@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
   m_ItemName: Wine
-  m_ItemDescription: "A sealed bottle of cheap wine. <i>Alcohol is one way to [get
-    the truth]. Maybe I should try to [get some answers] that way, but I\u2019ll
+  m_ItemDescription: "A sealed bottle of cheap [wine]. \n<i>Alcohol is one way to
+    [get the truth]. Maybe I should try to [get some answers] that way, but I\u2019ll
     have to [use something to open it first].</i>"
   m_ItemType: 3
+  m_IsPermanent: 0

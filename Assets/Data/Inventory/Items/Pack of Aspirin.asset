@@ -10,9 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 21d8e1ea266840a18a9180e035a66cdc, type: 3}
-  m_Name: Taser
+  m_Name: Pack of Aspirin
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
-  m_ItemName: Picture Frame
-  m_ItemDescription: A [taser] with a full battery pack. The [safety switch] is [off].
-  m_ItemType: 4
+  m_ItemName: Pack of Aspirin
+  m_ItemDescription: "A [pack of aspirin] labeled \u201Clow dosage\u201D. Only one
+    sachet is left."
+  m_ItemType: 0
+  m_IsPermanent: 0
