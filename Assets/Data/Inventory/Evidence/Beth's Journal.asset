@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21d8e1ea266840a18a9180e035a66cdc, type: 3}
+  m_Name: Beth's Journal
+  m_EditorClassIdentifier: 
+  m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
+  m_ItemName: Beth's Journal Missing Page
+  m_ItemDescription: "<i>[Beth]\u2019s journal missing page...</i>\n\nDear [Eli],\r\n\r\nI
+    can\u2019t stop thinking about it. The idea of it. [It\u2019s consuming me].
+    \r\nI\u2019m so grateful for you, and Alex, for being there for me. I don\u2019t
+    know how I would\u2019ve survived our final year of college otherwise. I was
+    [hesitant] to open up to anyone [since Sam], but you really stayed beside me
+    during those [tough times].\r\nAs I\u2019ve mentioned, my efforts to [reach Sam]
+    have been [in vain]. But, on a lighter note, I just moved into a new place! So,
+    I was thinking of throwing a housewarming party!!!\r\nI really hope you can make
+    it. It would mean the world to me.\r\n\r\nI don\u2019t know why, but I\u2019m
+    scared. [Sam has never responded back], but something\u2019s telling me she\u2019ll
+    come. The reason for my [sadness], [darkness], and everything in between, [in
+    human form]. Hahaha I should save that line for a poem.\r\n\r\nBack to serious
+    thought though, what would I do? How would I react? [I\u2019ll need your guidance
+    Eli]. The support you have given me through those times were nothing short of
+    great kindness. I remember [you used to call her a parasite that left after fulfilling
+    its duties].\r\n\r\nWell, how does one [get rid of such a parasite], without
+    bringing them closer? \r\nPlease come to the party so we can talk in person.
+    \r\nWe should also make bets to [see if Alex comes]. I know he prefers staying
+    at home, but [he] also [does love to be a part of the ride]. Technically, despite
+    being called a party, it would also be like staying home for him\u2026.\r\n\r\nAnyways,
+    I hope to see you soon!\r\n\r\nFrom yours truly, [Beth]"
+  m_ItemType: 4
+  m_IsPermanent: 1

@@ -146,7 +146,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Padding: {x: 0, y: 0, z: 0, w: 0}
-  m_Softness: {x: 0, y: 0}
+  m_Softness: {x: 0, y: 100}
 --- !u!1 &1922867827559130436
 GameObject:
   m_ObjectHideFlags: 0
@@ -282,6 +282,7 @@ MonoBehaviour:
   m_navBar: {fileID: 0}
   m_ParagraphPrefab: {fileID: 9197753467985398822, guid: 9fe2d34722852ca488caafcc0f9e1058, type: 3}
   m_ParagraphsContainer: {fileID: 3127101587324408518}
+  m_HighlightColor: {r: 0.23, g: 0.47, b: 0.73, a: 1}
 --- !u!1 &4750276854906635903
 GameObject:
   m_ObjectHideFlags: 0
@@ -483,7 +484,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1598501819444084568, guid: d69d78c9c64d59546868037516b68260, type: 3}
       propertyPath: m_Value
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2663622684600082078, guid: d69d78c9c64d59546868037516b68260, type: 3}
       propertyPath: m_Pivot.x

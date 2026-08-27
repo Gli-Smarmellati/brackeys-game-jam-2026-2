@@ -14,7 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
   m_ItemName: Beth's Journal (1/4)
-  m_ItemDescription: "[Beth]\u2019s journal. 7\nThe last page has been [torn], but
-    part of the message remains. It looks like it\u2019s a piece of a [longer letter]."
+  m_ItemDescription: 'This is [Beth]''s journal. It looks like the last page''s been
+    [torn].
+
+    <i>Maybe I can find the missing pieces somewhere...</i>'
   m_ItemType: 4
   m_IsPermanent: 1

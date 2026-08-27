@@ -649,6 +649,15 @@
                     "processors": "",
                     "interactions": "Hold(duration=0.6)",
                     "initialStateCheck": true
+                },
+                {
+                    "name": "ScrollView",
+                    "type": "Value",
+                    "id": "6b24f0c4-df1a-4cfc-af29-2a0cc87cc0c6",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
                 }
             ],
             "bindings": [
@@ -984,17 +993,6 @@
                 },
                 {
                     "name": "",
-                    "id": "7d584032-b699-4f68-8090-0f28f1182134",
-                    "path": "<Gamepad>/rightStick",
-                    "interactions": "",
-                    "processors": "ScaleVector2(x=0.5,y=0.5)",
-                    "groups": ";Gamepad",
-                    "action": "ScrollWheel",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "4c191405-5738-4d4b-a523-c6a301dbf754",
                     "path": "<Mouse>/rightButton",
                     "interactions": "",
@@ -1122,6 +1120,17 @@
                     "processors": "",
                     "groups": ";Gamepad",
                     "action": "Slider Value",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "20507f9a-b370-4e29-8dce-b1ba4f81be56",
+                    "path": "<Gamepad>/rightStick/y",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Gamepad",
+                    "action": "ScrollView",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

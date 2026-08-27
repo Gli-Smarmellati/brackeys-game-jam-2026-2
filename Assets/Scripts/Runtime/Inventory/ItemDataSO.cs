@@ -20,7 +20,7 @@ namespace Runtime.Inventory
         [Header("Settings")]
         [SerializeField] private Sprite m_ItemIcon;
         [SerializeField] private string m_ItemName;
-        [TextArea(2, 4)]
+        [TextArea(2, 12)]
         [SerializeField] private string m_ItemDescription;
 
         [Space]
