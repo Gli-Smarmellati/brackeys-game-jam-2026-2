@@ -13,6 +13,7 @@ namespace Runtime.Player
 
         [Header("Settings")]
         [SerializeField] private float m_MoveSpeed = 5f;
+        [SerializeField] private float m_smoothing = 2f;
         #endregion
 
         #region Private Variables
@@ -20,6 +21,10 @@ namespace Runtime.Player
         private Camera _camera;
 
         private Vector3 _movement;
+        private float _targetRelAngle;
+        private float _currentRelAngle;
+
+        private static readonly int AnimProp_Speed = Animator.StringToHash("Speed");
         #endregion
 
         #region Behaviour Callbacks
@@ -61,9 +66,13 @@ namespace Runtime.Player
 
             _movement = MovementBasedOnCamera(inputX, inputZ);
 
-            HandleSpriteBillboard(inputX);
+            HandleSpriteBillboard();
 
-            // m_Animator?.SetFloat("speed", _movement.magnitude);
+            if (Mathf.Abs(inputX) > Mathf.Epsilon)
+                m_SpriteRenderer.flipX = inputX < 0;
+
+            if (m_Animator)
+                m_Animator.SetFloat(AnimProp_Speed, _movement.magnitude);
         }
 
         private void FixedUpdate()
@@ -76,6 +85,9 @@ namespace Runtime.Player
         #region Private Methods
         private Vector3 MovementBasedOnCamera(float hMove, float vMove)
         {
+            if (!_camera)
+                return Vector3.zero;
+
             var camTransform = _camera.transform;
             var forward = camTransform.forward;
             var right = camTransform.right;
@@ -89,38 +101,58 @@ namespace Runtime.Player
             return result;
         }
 
-        private void HandleSpriteBillboard(float inputX)
+        private void HandleSpriteBillboard()
         {
             if (!m_SpriteRenderer)
                 return;
 
-            /*if (inputX != 0)
-                m_SpriteRenderer.flipX = inputX >= 0;*/
-
-            if (_movement.sqrMagnitude < 0.001f)
+            if (!_camera)
                 return;
 
-            var billboardDir = _camera.transform.position - transform.position;
-            billboardDir.y = 0f;
-            billboardDir.Normalize();
+            var camForward = _camera.transform.forward;
+            camForward.y = 0f;
+            if (camForward.sqrMagnitude < 0.0001f)
+                camForward = Vector3.forward;
+            else
+                camForward.Normalize();
 
-            var camDir = _camera.transform.forward;
-            camDir.y = 0f;
-            camDir.Normalize();
+            if (_movement.sqrMagnitude > 0.001f)
+            {
+                var moveDir = _movement.normalized;
+                var angle = Vector3.SignedAngle(camForward, moveDir, Vector3.up);
 
-            var moveDir = _movement.normalized;
-            var angle = Vector3.SignedAngle(camDir, moveDir, Vector3.up);
-            var dot = Vector3.Dot(moveDir, camDir);
-            var steppedAngle = Mathf.RoundToInt(angle / 45f) * 45f;
-            if (Mathf.Abs(Mathf.Abs(steppedAngle) - 90) < 5f)
-                steppedAngle = 0f;
-            else if (Mathf.Abs(steppedAngle) > 175f)
-                steppedAngle = 0f;
+                var sector = Mathf.RoundToInt(angle / 45f);
+                if (sector > 3) sector -= 8;
+                if (sector < -4) sector += 8;
 
-            var dir = Quaternion.AngleAxis(steppedAngle, Vector3.up * dot) * camDir;
-            Debug.DrawRay(transform.position, dir, Color.red, Time.deltaTime);
+                switch (sector)
+                {
+                    case -1:
+                    case 3:
+                        _targetRelAngle = 45f;
+                        break;
+                    case 1:
+                    case -3:
+                        _targetRelAngle = -45f;
+                        break;
+                    default:
+                        _targetRelAngle = 0f;
+                        break;
+                }
+            }
 
-            m_SpriteRenderer.transform.rotation = Quaternion.LookRotation(dir, Vector3.up);
+            if (m_smoothing > 0f)
+            {
+                _currentRelAngle = Mathf.MoveTowardsAngle(_currentRelAngle, _targetRelAngle, m_smoothing * 180f * Time.deltaTime);
+            }
+            else
+            {
+                _currentRelAngle = _targetRelAngle;
+            }
+
+            var billboardRot = Quaternion.LookRotation(camForward, Vector3.up);
+            var targetRotation = billboardRot * Quaternion.Euler(0f, _currentRelAngle, 0f);
+            m_SpriteRenderer.transform.rotation = targetRotation;
         }
         #endregion
     }
