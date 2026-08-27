@@ -9,6 +9,7 @@ namespace Runtime.Doors
         #region Public Variables
         [Header("References")]
         [SerializeField] private Collider m_Blocker;
+        [SerializeField] private Animator m_Animator;
 
         [Header("Settings")]
         [SerializeField] private string m_Id;
@@ -19,6 +20,10 @@ namespace Runtime.Doors
         public UnityEvent onClosed;
         #endregion
 
+        #region Private Variables
+        private static readonly int AnimProp_IsOpen = Animator.StringToHash("Is Open");
+        #endregion
+
         #region Properties
         public string Id => string.IsNullOrWhiteSpace(m_Id) ? name : m_Id;
 
@@ -26,6 +31,8 @@ namespace Runtime.Doors
         #endregion
 
         #region Behaviour Callbacks
+        private void OnValidate() => m_Animator ??= GetComponent<Animator>();
+
         private void Awake() => Apply(m_StartOpen);
 
         private void OnEnable() => DoorRegistry.Register(this);
@@ -57,6 +64,8 @@ namespace Runtime.Doors
 
             if (m_Blocker)
                 m_Blocker.enabled = !open;
+
+            m_Animator.SetBool(AnimProp_IsOpen, open);
         }
         #endregion
     }
