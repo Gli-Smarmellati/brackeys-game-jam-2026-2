@@ -210,7 +210,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_SpriteRenderer: {fileID: 5740806229479022917}
-  m_FadeDuration: 1
+  m_FadeDuration: 0.5
 --- !u!208 &8784716178810764674
 NavMeshObstacle:
   m_ObjectHideFlags: 0
