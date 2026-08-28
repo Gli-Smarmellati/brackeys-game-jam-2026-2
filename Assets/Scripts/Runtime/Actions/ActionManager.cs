@@ -11,7 +11,6 @@ public class ActionManager : MonoBehaviour
     public List<Action> completedActions = new();
     public List<Action> actionsCompletedToday = new();
 
-    [SerializeField] private GameManager gameManager;
     [SerializeField] private TimeManager timeManager;
     [SerializeField] private NightManager nightManager;
 
@@ -80,7 +79,7 @@ public class ActionManager : MonoBehaviour
 
     private bool IsPrerequisiteMet(Prerequisite prerequisite)
     {
-        PlayerContext playerContext = gameManager.GetPlayer();
+        var playerContext = GameManager.Singleton.GetPlayer();
 
         switch (prerequisite.type)
         {
@@ -145,16 +144,12 @@ public class ActionManager : MonoBehaviour
     {
         actionsCompletedToday.Clear();
 
-        var player = gameManager != null ? gameManager.GetPlayer() : null;
-        if (player?.Inventory != null)
-        {
+        var player = GameManager.Singleton?.GetPlayer();
+        if (player?.Inventory)
             player.Inventory.PurgeNonPermanentItems();
-        }
         else
-        {
             Debug.LogWarning("ActionManager: Could not purge inventory on new day. " +
-                "Reference to GameManager, Player, or Inventory is missing.", this);
-        }
+                             "Reference to GameManager, Player, or Inventory is missing.", this);
 
         Debug.Log("ActionManager initialised new day.");
     }
@@ -172,7 +167,7 @@ public class ActionManager : MonoBehaviour
 
     private bool ExecuteEffect(ActionEffect effect)
     {
-        PlayerContext playerContext = gameManager.GetPlayer();
+        var playerContext = GameManager.Singleton.GetPlayer();
 
         switch (effect.type)
         {

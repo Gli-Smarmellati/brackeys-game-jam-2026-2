@@ -109,6 +109,7 @@ MonoBehaviour:
   <Notebook>k__BackingField: {fileID: 1898895222570463255}
   <Identifiable>k__BackingField: {fileID: 809864170979266971}
   <Movement>k__BackingField: {fileID: 8245162137461108817}
+  <Teleport>k__BackingField: {fileID: 1836359884308287572}
 --- !u!114 &8245162137461108817
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -214,7 +215,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_SpriteRenderer: {fileID: 5607437659431352241}
-  m_FadeDuration: 0.25
+  m_FadeDuration: 0.5
 --- !u!1 &1095627601853148497
 GameObject:
   m_ObjectHideFlags: 0

@@ -8,12 +8,9 @@ namespace Runtime.Cutscenes
     [AddComponentMenu("Cutscenes/Cutscene Manager")]
     public class CutsceneManager : MonoBehaviour
     {
-        [Header("References")]
-        [SerializeField] private GameManager m_gameManager;
-
         [Header("Settings")]
         [SerializeField] private List<CutsceneStep> m_steps = new();
-        [SerializeField] private bool m_playOnStart = false;
+        [SerializeField] private bool m_playOnStart;
 
         private void Start()
         {
@@ -30,27 +27,15 @@ namespace Runtime.Cutscenes
 
         private IEnumerator CutsceneSequence()
         {
-            if (m_gameManager != null)
-            {
-                m_gameManager.StartCutscene();
-            }
-            else
-            {
-                Debug.LogWarning("CutsceneManager: Reference to GameManager is missing.", this);
-            }
+            GameManager.Singleton?.StartCutscene();
 
             foreach (var step in m_steps)
             {
-                if (step != null)
-                {
+                if (step)
                     yield return StartCoroutine(step.Execute());
-                }
             }
 
-            if (m_gameManager != null)
-            {
-                m_gameManager.EndCutscene();
-            }
+            GameManager.Singleton?.EndCutscene();
         }
     }
 }
