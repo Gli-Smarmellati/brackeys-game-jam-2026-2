@@ -121,6 +121,7 @@ GameObject:
   - component: {fileID: 6617088463707155739}
   - component: {fileID: 614961828260673838}
   - component: {fileID: 3763457990973779955}
+  - component: {fileID: 7330009531661253035}
   m_Layer: 0
   m_Name: Inspectable
   m_TagString: Untagged
@@ -212,7 +213,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -237,3 +238,16 @@ MonoBehaviour:
   onInspected:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &7330009531661253035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4497601559055074000}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7f2810d09d5e14f9616995873d61d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hintData: {fileID: 0}
