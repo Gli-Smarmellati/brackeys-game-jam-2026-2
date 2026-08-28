@@ -16,6 +16,8 @@ MonoBehaviour:
   <Name>k__BackingField: Alex
   <Title>k__BackingField: 
   <Aka>k__BackingField: 
-  <Portrait>k__BackingField: {fileID: 0}
+  <Portrait>k__BackingField: {fileID: 4486515445909031901, guid: 2448db81020d95c44a267d6c4fa1970c, type: 3}
   m_IdentityKnowledge: {fileID: 11400000, guid: 3d913f84a14fff442bf1fa4d3669eedb, type: 2}
-  m_Expressions: []
+  m_Expressions:
+  - m_Name: Flirty
+    m_Sprite: {fileID: 5380901890350588385, guid: 6c66ce216d4c3a7449aa93c2752aaf40, type: 3}

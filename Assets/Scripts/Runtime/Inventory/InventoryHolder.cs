@@ -43,8 +43,7 @@ namespace Runtime.Inventory
                 return false;
             }
 
-            if (!string.IsNullOrWhiteSpace(m_ItemObtainedNotification))
-                GameNotifications.Show(string.Format(m_ItemObtainedNotification, GameNotifications.Highlight(item.GetName())));
+            PopNotification(item);
 
             m_Items.Add(item);
             AnalyzeAutoCrafting();
@@ -113,6 +112,19 @@ namespace Runtime.Inventory
                 m_AutoCrafters.RemoveAt(i);
                 --i;
             }
+        }
+
+        private void PopNotification(ItemDataSO item)
+        {
+            if (string.IsNullOrWhiteSpace(m_ItemObtainedNotification))
+                return;
+
+            var itemName = item.Type switch {
+                ItemType.Note => $"A {GameNotifications.Highlight("note")}",
+                ItemType.Evidence => $"New {GameNotifications.Highlight("evidence")}",
+                _ => GameNotifications.Highlight(item.GetName())
+            };
+            GameNotifications.Show(string.Format(m_ItemObtainedNotification, itemName));
         }
         #endregion
     }

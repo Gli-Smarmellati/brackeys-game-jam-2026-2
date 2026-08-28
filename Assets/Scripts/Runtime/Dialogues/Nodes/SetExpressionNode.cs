@@ -19,9 +19,11 @@ namespace Runtime.Dialogues.Nodes
         protected override void OnSetUp()
         {
             base.OnSetUp();
+
+            this.Colorize(k_colorAction);
+
             AddInput(k_portIn, "In", true, typeof(void));
             AddOutput(k_portOut, "Out", false, typeof(void));
-            this.Colorize(k_colorBranch);
         }
 #endif
 

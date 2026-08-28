@@ -19,9 +19,11 @@ namespace Runtime.Dialogues.Nodes {
         protected override void OnSetUp()
         {
             base.OnSetUp();
+
+            this.Colorize(k_colorAction);
+
             AddInput(k_portIn, "In", true, typeof(void));
             AddOutput(k_portOut, "Out", false, typeof(void));
-            this.Colorize(k_colorBranch);
         }
 #endif
 
@@ -32,8 +34,7 @@ namespace Runtime.Dialogues.Nodes {
                 return;
 
             // If movement fails, fallback to teleportation...
-            // TODO - ...should subscribe the "OnDestinationReached" method
-            Teleporter.TryTeleport(player.gameObject, m_TargetPointId);
+            player.Teleport.TryTeleportTo(m_TargetPointId, OnDestinationReached);
         }
 
         protected override DialogueNodeBase OnEvaluate() => GetChildAt(0);

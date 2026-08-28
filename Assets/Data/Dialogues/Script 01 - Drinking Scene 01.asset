@@ -1,0 +1,571 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3761fb9d4b254baa9f9f83c169dc65a7, type: 3}
+  m_Name: Script 01 - Drinking Scene 01
+  m_EditorClassIdentifier: 
+  m_didInit: 1
+  m_selectedLayerIndex: 0
+  m_logLevel: 3
+  m_nodes:
+  - rid: 8622305966675984385
+  - rid: 1000
+  - rid: 1002
+  - rid: 1004
+  - rid: 1006
+  - rid: 1008
+  - rid: 1010
+  - rid: 1012
+  - rid: 1014
+  - rid: 1016
+  - rid: 1017
+  m_links:
+  - rid: 1001
+  - rid: 1003
+  - rid: 1005
+  - rid: 1007
+  - rid: 1009
+  - rid: 1011
+  - rid: 1013
+  - rid: 1015
+  - rid: 1018
+  - rid: 1019
+  m_uid: c437dab7-cd82-44d5-9d0b-69a722d56389
+  m_name: Base Layer
+  m_subGraphs: []
+  m_variables: []
+  <Uid>k__BackingField: script-01-s-01
+  m_exposedVariables: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 1000
+      type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: text
+        styleName: 
+        m_name: ELI
+        m_uid: 2fe28f72-30d1-4d70-9079-098070f41873
+        m_linkAllowance: -1
+        m_position: {x: 180, y: 80}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_speaker: {fileID: 11400000, guid: 645ccaf6ee5860346af7e2d5836ad2e8, type: 2}
+        m_text: Is that a drink waiting to be emptied?
+    - rid: 1001
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: e99b212b-1480-4fb6-8df9-ab278b65a816
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: entry
+        m_targetId: 2fe28f72-30d1-4d70-9079-098070f41873
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 1002
+      type: {class: SetExpressionNode, ns: Runtime.Dialogues.Nodes, asm: Assembly-CSharp}
+      data:
+        permanent: 0
+        colorKey: action
+        styleName: 
+        m_name: 'ELI: Grin'
+        m_uid: 6360adaf-c9a3-4859-94ec-6c35d3e1becb
+        m_linkAllowance: -1
+        m_position: {x: 290, y: 80}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_Identity: {fileID: 11400000, guid: 645ccaf6ee5860346af7e2d5836ad2e8, type: 2}
+        m_Expression: Grin
+    - rid: 1003
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: 59371003-f6b7-48d2-ad9b-ec36f9f263f7
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 2fe28f72-30d1-4d70-9079-098070f41873
+        m_targetId: 6360adaf-c9a3-4859-94ec-6c35d3e1becb
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 1004
+      type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: text
+        styleName: 
+        m_name: ELI
+        m_uid: d8a1a4e2-cd57-40f0-bc1b-dbaf3ff928c9
+        m_linkAllowance: -1
+        m_position: {x: 400, y: 80}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_speaker: {fileID: 11400000, guid: 645ccaf6ee5860346af7e2d5836ad2e8, type: 2}
+        m_text: We should play a game! What better way to loosen up and relax.
+    - rid: 1005
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: abec534c-0450-4228-b65d-16be9be74ac2
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 6360adaf-c9a3-4859-94ec-6c35d3e1becb
+        m_targetId: d8a1a4e2-cd57-40f0-bc1b-dbaf3ff928c9
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 1006
+      type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: text
+        styleName: 
+        m_name: BETH
+        m_uid: 36d5ee9f-b961-4fd2-a3c2-f45204cb85cd
+        m_linkAllowance: -1
+        m_position: {x: 520, y: 80}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_speaker: {fileID: 11400000, guid: 91a1e86a8bc9ac2459896b61de4a9413, type: 2}
+        m_text: "I\u2019ll probably sit this one out. The host must stay responsible."
+    - rid: 1007
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: 55aba763-9d0b-4592-ba84-900c5d868a27
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: d8a1a4e2-cd57-40f0-bc1b-dbaf3ff928c9
+        m_targetId: 36d5ee9f-b961-4fd2-a3c2-f45204cb85cd
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 1008
+      type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: text
+        styleName: 
+        m_name: ELI
+        m_uid: 7f622ca1-a2c5-49ae-9996-9e09eacc3665
+        m_linkAllowance: -1
+        m_position: {x: 630, y: 80}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_speaker: {fileID: 11400000, guid: 645ccaf6ee5860346af7e2d5836ad2e8, type: 2}
+        m_text: If you say so. Alex, come on.
+    - rid: 1009
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: f9cb6a90-930f-4bbb-b790-81d85a0cfeb6
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 36d5ee9f-b961-4fd2-a3c2-f45204cb85cd
+        m_targetId: 7f622ca1-a2c5-49ae-9996-9e09eacc3665
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 1010
+      type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: text
+        styleName: 
+        m_name: ALEX
+        m_uid: 03ed744b-5bdc-4e2a-976e-7042e18f996e
+        m_linkAllowance: -1
+        m_position: {x: 290, y: 210}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_speaker: {fileID: 11400000, guid: aa45acdbacfdb964581125c7dc7c764d, type: 2}
+        m_text: Why should I?
+    - rid: 1011
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: f248c402-35e5-42aa-ac23-34698765aa07
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 7f622ca1-a2c5-49ae-9996-9e09eacc3665
+        m_targetId: 03ed744b-5bdc-4e2a-976e-7042e18f996e
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 1012
+      type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: text
+        styleName: 
+        m_name: ELI
+        m_uid: 580ef41a-6a13-481f-8cc0-5966021fb4fc
+        m_linkAllowance: -1
+        m_position: {x: 400, y: 210}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_speaker: {fileID: 11400000, guid: 645ccaf6ee5860346af7e2d5836ad2e8, type: 2}
+        m_text: Because I said so, and it might help loosen those cogs in your brain
+          and get you inspired to write again. Sam is going to play too, right?
+    - rid: 1013
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: 02636675-3e22-4a01-a932-7586c1e84630
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 03ed744b-5bdc-4e2a-976e-7042e18f996e
+        m_targetId: 580ef41a-6a13-481f-8cc0-5966021fb4fc
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 1014
+      type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: text
+        styleName: 
+        m_name: YOU
+        m_uid: f8f3df19-c47a-4614-bf63-214ba7679a33
+        m_linkAllowance: -1
+        m_position: {x: 520, y: 210}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_speaker: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
+        m_text: Of course.
+    - rid: 1015
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: 13539a00-006d-4cc0-a410-5e2902c8e9d7
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 580ef41a-6a13-481f-8cc0-5966021fb4fc
+        m_targetId: f8f3df19-c47a-4614-bf63-214ba7679a33
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 1016
+      type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: text
+        styleName: 
+        m_name: ALEX
+        m_uid: dfe6b988-c990-4bc4-a444-d0e33e50640a
+        m_linkAllowance: -1
+        m_position: {x: 640, y: 210}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_speaker: {fileID: 11400000, guid: aa45acdbacfdb964581125c7dc7c764d, type: 2}
+        m_text: ...fine then.
+    - rid: 1017
+      type: {class: ExitNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: end
+        styleName: 
+        m_name: Exit
+        m_uid: e8b64272-dc99-497c-9311-e1511a8b7772
+        m_linkAllowance: -1
+        m_position: {x: 750, y: 210}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: End
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+    - rid: 1018
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: e7c99d02-637a-405f-98f8-266956a553f0
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: f8f3df19-c47a-4614-bf63-214ba7679a33
+        m_targetId: dfe6b988-c990-4bc4-a444-d0e33e50640a
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 1019
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: 4df0b908-f3b0-49ea-856e-03df45d16209
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: dfe6b988-c990-4bc4-a444-d0e33e50640a
+        m_targetId: e8b64272-dc99-497c-9311-e1511a8b7772
+        m_sourcePortId: out
+        m_targetPortId: in
+    - rid: 8622305966675984385
+      type: {class: EntryNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 1
+        colorKey: entry
+        styleName: 
+        m_name: Entry
+        m_uid: entry
+        m_linkAllowance: -1
+        m_position: {x: 100, y: 80}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1

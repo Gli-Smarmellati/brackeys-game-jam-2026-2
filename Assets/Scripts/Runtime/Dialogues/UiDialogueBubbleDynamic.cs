@@ -94,7 +94,7 @@ namespace BranchedDialogues.Runtime.UI
             catch {}
         }
 
-        private void Update()
+        /*private void Update()
         {
 #if UNITY_EDITOR
             if (!Application.isPlaying)
@@ -106,7 +106,7 @@ namespace BranchedDialogues.Runtime.UI
 
             var screenPoint = _camera.WorldToScreenPoint(_target.Transform.position + Vector3.up * 2);
             _rect.position = screenPoint;
-        }
+        }*/
 
         protected override void OnDestroy()
         {

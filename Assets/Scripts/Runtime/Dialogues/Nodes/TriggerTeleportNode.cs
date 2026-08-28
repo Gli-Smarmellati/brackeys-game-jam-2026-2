@@ -1,4 +1,5 @@
 using BranchedDialogues.Runtime.Core;
+using Runtime.Core;
 using Runtime.Teleport;
 using TotalGraph.Runtime.Attributes;
 using TotalGraph.Runtime.Utility;
@@ -22,9 +23,11 @@ namespace Runtime.Dialogues.Nodes {
         protected override void OnSetUp()
         {
             base.OnSetUp();
+
+            this.Colorize(k_colorAction);
+
             AddInput(k_portIn, "In", true, typeof(void));
             AddOutput(k_portOut, "Out", false, typeof(void));
-            this.Colorize(k_colorBranch);
         }
 #endif
 
@@ -32,20 +35,28 @@ namespace Runtime.Dialogues.Nodes {
         {
             if (DialogueManager.TryGetSpeaker(m_Identity, out var speaker))
             {
-                if (m_WaitForTeleportToFinish)
-                {
-                    // TODO - ...should subscribe the "OnDestinationReached" method
-                    Teleporter.TryTeleport(speaker.Transform, m_TeleportPointId);
+                if (!speaker.Transform.TryGetComponent(out Teleportable teleportable)) {
+                    Continue();
                     return;
                 }
 
-                Teleporter.TryTeleport(speaker.Transform, m_TeleportPointId);
+                if (m_WaitForTeleportToFinish)
+                {
+                    teleportable.TryTeleportTo(m_TeleportPointId, OnDestinationReached);
+                    return;
+                }
+
+                teleportable.TryTeleportTo(m_TeleportPointId, OnDestinationReached);
             }
 
             Continue();
         }
 
         protected override DialogueNodeBase OnEvaluate() => GetChildAt(0);
+        #endregion
+
+        #region Event Methods
+        private void OnDestinationReached() => Continue();
         #endregion
     }
 }

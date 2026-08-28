@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using Runtime.Core;
 using Runtime.Inventory;
 using Runtime.UI.Notifications;
@@ -56,8 +57,11 @@ namespace Runtime.UI.Pages
 
             PopulateInventory();
 
-            if (_cards.Count <= 0)
+            if (_cards.Count <= 0 || _cards.Count(c => c && c.gameObject.activeSelf) <= 0)
+            {
+                OnNoCards();
                 return;
+            }
 
             try
             {
@@ -127,12 +131,23 @@ namespace Runtime.UI.Pages
         #endregion
 
         #region Event Methods
+        private void OnNoCards()
+        {
+            m_ItemPreviewImage.sprite = null;
+            m_ItemPreviewImage.enabled = false;
+
+            m_ItemNameText.text = string.Empty;
+            m_ItemDescriptionText.text = string.Empty;
+        }
+
         private void OnCardSelected(UiCard card)
         {
             if (card.Data is not ItemDataSO itemData)
                 return;
 
             m_ItemPreviewImage.sprite = itemData.GetIcon();
+            m_ItemPreviewImage.enabled = m_ItemPreviewImage.sprite;
+
             m_ItemNameText.text = itemData.GetName();
 
             var description = itemData.GetDescription()

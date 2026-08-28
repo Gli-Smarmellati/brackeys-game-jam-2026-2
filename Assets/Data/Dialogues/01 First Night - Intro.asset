@@ -40,13 +40,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: 'BETH: Bye'
         m_uid: b56b1ace-5713-4c2a-8010-f6eb4bf76a8a
         m_linkAllowance: -1
         m_position: {x: 170, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -57,6 +61,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -73,6 +78,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: c1a06974-1137-43b9-91c3-345a94967bf1
         m_virtualizeConnection: 0
@@ -85,14 +91,18 @@ MonoBehaviour:
       type: {class: TriggerTeleportNode, ns: Runtime.Dialogues.Nodes, asm: Assembly-CSharp}
       data:
         permanent: 0
-        colorKey: branch
+        colorKey: action
+        styleName: 
         m_name: 'TP: Beth'
         m_uid: c98d5bf5-d883-483d-89d9-b4cf6c9f2cd0
         m_linkAllowance: -1
         m_position: {x: 280, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -103,6 +113,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -113,11 +124,13 @@ MonoBehaviour:
           m_type: 1
         m_Identity: {fileID: 11400000, guid: 91a1e86a8bc9ac2459896b61de4a9413, type: 2}
         m_TeleportPointId: Intro/Leave/Beth
+        m_WaitForTeleportToFinish: 0
     - rid: 1003
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: 0c398f02-5306-4e0b-bf63-6b0f9a130769
         m_virtualizeConnection: 0
@@ -131,13 +144,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: 'YOU: Thinking'
         m_uid: c0b6cbe6-1bae-4bc1-b86a-534b61c839c4
         m_linkAllowance: -1
         m_position: {x: 400, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -148,6 +165,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -164,6 +182,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: 8faa3c89-aa23-49bc-b213-33c0e36f3d2d
         m_virtualizeConnection: 0
@@ -177,13 +196,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: end
+        styleName: 
         m_name: Exit
         m_uid: d339635d-f822-47c9-a139-7dbb340d15e7
         m_linkAllowance: -1
         m_position: {x: 520, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: End
           m_uid: in
           m_allowMultipleConnections: 1
@@ -197,6 +220,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: 19237d6a-5cd5-41f7-a8ec-63340df65c7f
         m_virtualizeConnection: 0
@@ -210,13 +234,17 @@ MonoBehaviour:
       data:
         permanent: 1
         colorKey: entry
+        styleName: 
         m_name: Entry
         m_uid: entry
         m_linkAllowance: -1
         m_position: {x: 100, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0

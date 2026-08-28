@@ -1,5 +1,6 @@
 using System.Collections;
 using Izinspector.Runtime.PropertyAttributes.Filters;
+using Runtime.Teleport;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.InputSystem;
@@ -52,6 +53,10 @@ namespace Runtime.Player
         private Coroutine _pathfindingCoroutine;
 
         private static readonly int AnimProp_Speed = Animator.StringToHash("Speed");
+        #endregion
+
+        #region Properties
+        public bool AllowManualMovement { get; set; } = true;
         #endregion
 
         #region Behaviour Callbacks
@@ -158,14 +163,13 @@ namespace Runtime.Player
                 return false;
             }
 
-            // TODO - Find destination...
-            if (!m_FallbackToProxyLocation)
+            if (!WaypointRegistry.TryGet(destinationId, out var waypoint) && !m_FallbackToProxyLocation)
             {
                 Debug.LogWarning($"Failed to find destination '{destinationId}'\n", this);
                 return false;
             }
 
-            var pos = Vector3.zero;
+            var pos = waypoint.transform.position;
             _path = new();
             if (!NavMesh.CalculatePath(transform.position, pos, NavMesh.AllAreas, _path))
             {
@@ -293,18 +297,28 @@ namespace Runtime.Player
             }
 
             _movement = Vector3.zero;
-            destinationReachedCallback?.Invoke();
-            OnPathfindingStateChange?.Invoke(PathfindingState.Completed);
 
             _path = null;
             _pathfindingCoroutine = null;
 
             _moveInputAction.Enable();
+
+            destinationReachedCallback?.Invoke();
+            OnPathfindingStateChange?.Invoke(PathfindingState.Completed);
         }
         #endregion
 
         #region Event Methods
-        private void OnMoveInput(InputAction.CallbackContext context) => _moveInput = context.ReadValue<Vector2>();
+        private void OnMoveInput(InputAction.CallbackContext context)
+        {
+            if (!AllowManualMovement)
+            {
+                _moveInput = Vector2.zero;
+                return;
+            }
+
+            _moveInput = context.ReadValue<Vector2>();
+        }
         #endregion
     }
 }

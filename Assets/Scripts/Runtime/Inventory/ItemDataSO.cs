@@ -29,6 +29,8 @@ namespace Runtime.Inventory
         #endregion
 
         #region Properties
+        public ItemType Type => m_ItemType;
+
         public bool IsPermanent => m_IsPermanent;
         #endregion
 

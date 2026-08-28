@@ -18,4 +18,8 @@ MonoBehaviour:
   <Aka>k__BackingField: 
   <Portrait>k__BackingField: {fileID: -3624117586859556491, guid: 72a6f8865a49f35409311cd0e3487591, type: 3}
   m_IdentityKnowledge: {fileID: 0}
-  m_Expressions: []
+  m_Expressions:
+  - m_Name: Scared
+    m_Sprite: {fileID: 6285953814036606171, guid: e47d032ae7b12e646a8f279ff1c7d36e, type: 3}
+  - m_Name: Embarassed
+    m_Sprite: {fileID: 3300117379005693933, guid: 08763435d212cad40b7ee846c8429b94, type: 3}

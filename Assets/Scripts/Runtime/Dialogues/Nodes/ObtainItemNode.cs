@@ -4,7 +4,7 @@ using TotalGraph.Runtime.Attributes;
 using UnityEngine;
 
 namespace Runtime.Dialogues.Nodes {
-    [SearchAs("Discovery/Obtain Item (Note)")]
+    [SearchAs("Discovery/Obtain Item")]
     [System.Serializable]
     public class ObtainItemNode : DiscoveryNodeBase
     {

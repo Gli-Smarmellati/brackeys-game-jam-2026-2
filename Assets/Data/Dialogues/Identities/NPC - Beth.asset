@@ -18,4 +18,6 @@ MonoBehaviour:
   <Aka>k__BackingField: 
   <Portrait>k__BackingField: {fileID: 6755568776375452840, guid: bb7a9e465f2aebc4695b640a795f40ae, type: 3}
   m_IdentityKnowledge: {fileID: 0}
-  m_Expressions: []
+  m_Expressions:
+  - m_Name: Nervous
+    m_Sprite: {fileID: 7683732463617831425, guid: 0b6c5843cd1fbd743ae0f7aff8564506, type: 3}

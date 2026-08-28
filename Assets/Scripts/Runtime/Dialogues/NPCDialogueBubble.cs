@@ -145,7 +145,7 @@ namespace Runtime.Dialogues
 
             if (_timeInRange >= m_BounceDelay)
             {
-                float bounceT = Mathf.PingPong((_timeInRange - m_BounceDelay) * m_BounceSpeed, 1f);
+                float bounceT = Mathf.Sin((_timeInRange - m_BounceDelay) * m_BounceSpeed);
                 float bounceOffset = bounceT * m_BounceHeight;
 
                 transform.localPosition = _initialLocalPosition + new Vector3(0f, bounceOffset, 0f);

@@ -38,12 +38,26 @@ namespace Runtime.Interaction
         private void OnTriggerEnter(Collider other)
         {
             if (other.TryGetComponent(out IInteractable interactable))
+            {
+                Register(interactable);
+                return;
+            }
+
+            interactable = other.GetComponentInParent<IInteractable>();
+            if (interactable != null)
                 Register(interactable);
         }
 
         private void OnTriggerExit(Collider other)
         {
             if (other.TryGetComponent(out IInteractable interactable))
+            {
+                Unregister(interactable);
+                return;
+            }
+
+            interactable = other.GetComponentInParent<IInteractable>();
+            if (interactable != null)
                 Unregister(interactable);
         }
 
