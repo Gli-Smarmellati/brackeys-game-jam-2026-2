@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 8528041613562326801}
   - component: {fileID: 6681156799318970711}
   - component: {fileID: 5436103155749919836}
+  - component: {fileID: 698314756251140729}
   m_Layer: 0
   m_Name: Collectable
   m_TagString: Untagged
@@ -142,6 +143,19 @@ MonoBehaviour:
   onCollected:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &698314756251140729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3673813543816988463}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7f2810d09d5e14f9616995873d61d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hintData: {fileID: 0}
 --- !u!1 &4269526811584956646
 GameObject:
   m_ObjectHideFlags: 0
