@@ -106,6 +106,7 @@ GameObject:
   - component: {fileID: 2649643156491142329}
   - component: {fileID: 6989391293632109403}
   - component: {fileID: 3066896038445253270}
+  - component: {fileID: 6398884482659511444}
   m_Layer: 0
   m_Name: Door
   m_TagString: Untagged
@@ -202,3 +203,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.2, y: 2.186474, z: 1.5098686}
   m_Center: {x: 0.059970252, y: -0.011392832, z: 0.7549343}
+--- !u!208 &6398884482659511444
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4578774560640678498}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.16000001, y: 1.093, z: 0.75500005}
+  m_MoveThreshold: 0.1
+  m_Carve: 0
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0.060000002, y: -0.011000001, z: 0.75500005}
+  m_TimeToStationary: 0.5

@@ -34,8 +34,7 @@ namespace Runtime.Dialogues.Nodes {
                 return;
 
             // If movement fails, fallback to teleportation...
-            // TODO - ...should subscribe the "OnDestinationReached" method
-            Teleporter.TryTeleport(player.gameObject, m_TargetPointId);
+            player.Teleport.TryTeleportTo(m_TargetPointId, OnDestinationReached);
         }
 
         protected override DialogueNodeBase OnEvaluate() => GetChildAt(0);

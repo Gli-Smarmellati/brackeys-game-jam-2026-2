@@ -115,6 +115,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Page - Dialogue Player
       objectReference: {fileID: 0}
+    - target: {fileID: 1911697843692321086, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2060202408276364743, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
       propertyPath: m_SizeDelta.x
       value: 0
