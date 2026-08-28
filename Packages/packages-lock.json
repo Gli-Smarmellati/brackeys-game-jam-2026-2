@@ -1,11 +1,12 @@
 {
   "dependencies": {
     "com.itstheconnection.branched-dialogues": {
-      "version": "file:com.itstheconnection.branched-dialogue",
+      "version": "file:com.itstheconnection.branched-dialogues",
       "depth": 0,
       "source": "embedded",
       "dependencies": {
-        "com.itstheconnection.variables-system": "0.0.1"
+        "com.itstheconnection.variables-system": "0.0.1",
+        "com.itstheconnection.totalgraph": "0.4.2"
       }
     },
     "com.itstheconnection.izinspector": {

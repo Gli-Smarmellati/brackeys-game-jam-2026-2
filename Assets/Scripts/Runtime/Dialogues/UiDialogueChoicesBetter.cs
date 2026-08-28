@@ -38,7 +38,7 @@ namespace BranchedDialogues.Runtime.UI {
             gameObject.SetActive(false);
         }
 
-        private void Update() {
+        /*private void Update() {
             if (!_target.Transform)
                 return;
 
@@ -47,7 +47,7 @@ namespace BranchedDialogues.Runtime.UI {
                 return;
 
             _rect.localPosition = point;
-        }
+        }*/
 
         protected override void OnDestroy() {
             DialogueManager.OnChoiceRequested -= OnChoice;

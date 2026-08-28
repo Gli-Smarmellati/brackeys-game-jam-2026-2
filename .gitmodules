@@ -1,8 +1,8 @@
 [submodule "Assets/Plugins/UI Devices Icons"]
 	path = Assets/Plugins/UI Devices Icons
 	url = https://gitlab.com/untold/ui-devices-icons.git
-[submodule "Packages/com.itstheconnection.branched-dialogue"]
-	path = Packages/com.itstheconnection.branched-dialogue
+[submodule "Packages/com.itstheconnection.branched-dialogues"]
+	path = Packages/com.itstheconnection.branched-dialogues
 	url = https://gitlab.com/untold/branched-dialogue.git
 [submodule "Packages/com.itstheconnection.totalgraph"]
 	path = Packages/com.itstheconnection.totalgraph

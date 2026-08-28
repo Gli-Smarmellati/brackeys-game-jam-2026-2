@@ -106,7 +106,7 @@ Transform:
   m_GameObject: {fileID: 2859042825506987160}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.8098376, y: -0.3054495, z: -0.023862688}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -133,10 +133,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 1
+  m_Radius: 0.3
+  m_Height: 1.8
   m_Direction: 1
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Center: {x: 0, y: 0.9, z: 0}
 --- !u!114 &1334679162685664690
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -247,7 +247,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 1.5}
+  m_AnchoredPosition: {x: 0, y: 2.4}
   m_SizeDelta: {x: 64, y: 64}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &19154577493785028
@@ -302,7 +302,7 @@ MonoBehaviour:
   m_PlayerTransform: {fileID: 0}
   m_NpcInteractable: {fileID: 7113939111304016881}
   m_ScaleAnimDuration: 0.5
-  m_TargetGraphic: {fileID: 0}
+  m_TargetGraphic: {fileID: 8861682540419004619}
   m_DarkenedColor: {r: 0.76280314, g: 0.76280314, b: 0.76280314, a: 1}
   m_BounceDelay: 0.8
   m_BounceSpeed: 0.5
@@ -315,7 +315,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4179413456070003796}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ae80e123679e43b4965c0e97487a3fc9, type: 3}
   m_Name: 
