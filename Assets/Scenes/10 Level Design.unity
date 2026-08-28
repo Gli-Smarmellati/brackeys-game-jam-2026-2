@@ -208,7 +208,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33bab4dd06ad3d045b7db51c12cf3001, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Id: Intro/Eli/Beth
+  m_Id: Intro/Eli/Eli
 --- !u!1 &140944902
 GameObject:
   m_ObjectHideFlags: 0
@@ -253,7 +253,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33bab4dd06ad3d045b7db51c12cf3001, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Id: Intro/Eli/Beth
+  m_Id: Intro/Eli/Alex
 --- !u!1 &159224831
 GameObject:
   m_ObjectHideFlags: 0
@@ -989,6 +989,7 @@ Transform:
   m_Children:
   - {fileID: 1869586509}
   - {fileID: 204759893}
+  - {fileID: 1816699123}
   - {fileID: 62011081}
   - {fileID: 140944903}
   - {fileID: 159224832}
@@ -3882,6 +3883,51 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 2186430941476567602, guid: c51d52a2174d52948b033472d04baa8d, type: 3}
+--- !u!1 &1816699122
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1816699123}
+  - component: {fileID: 1816699124}
+  m_Layer: 0
+  m_Name: Waypoint - Intro/Alex
+  m_TagString: Untagged
+  m_Icon: {fileID: 3443629218296621865, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1816699123
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1816699122}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.32957485, z: -0, w: -0.9441295}
+  m_LocalPosition: {x: 2.5, y: 0, z: -5.43}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 868764636}
+  m_LocalEulerAnglesHint: {x: 0, y: 321.514, z: 0}
+--- !u!114 &1816699124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1816699122}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33bab4dd06ad3d045b7db51c12cf3001, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Id: Intro/Alex
 --- !u!1 &1851371910
 GameObject:
   m_ObjectHideFlags: 0

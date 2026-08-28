@@ -13,7 +13,7 @@ namespace Runtime.Dialogues.Nodes
         {
             base.OnSetUp();
 
-            this.Colorize(k_colorText);
+            this.Colorize(k_colorAction);
 
             AddInput(k_portIn, "In", true, typeof(void));
             AddOutput(k_portOut, "Out", false, typeof(void));

@@ -1,20 +1,18 @@
 {
   "dependencies": {
     "com.itstheconnection.branched-dialogues": {
-      "version": "https://gitlab.com/untold/branched-dialogue.git#experimental/total-graph",
+      "version": "file:com.itstheconnection.branched-dialogue",
       "depth": 0,
-      "source": "git",
+      "source": "embedded",
       "dependencies": {
         "com.itstheconnection.variables-system": "0.0.1"
-      },
-      "hash": "55729238d2e7424bc53b78b9e25b17f417296ea6"
+      }
     },
     "com.itstheconnection.izinspector": {
-      "version": "https://www.gitlab.com/untold/izinspector.git",
+      "version": "file:com.itstheconnection.izinspector",
       "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "5b84c5bd5d867e3005a22d90dd84b73b7ea6124e"
+      "source": "embedded",
+      "dependencies": {}
     },
     "com.itstheconnection.knowledge": {
       "version": "https://www.gitlab.com/untold/knowledge.git",
@@ -31,18 +29,16 @@
       "hash": "fcaf723116606f6af7fd19618668631d6acf3d59"
     },
     "com.itstheconnection.totalgraph": {
-      "version": "https://www.gitlab.com/untold/total-graph.git",
+      "version": "file:com.itstheconnection.totalgraph",
       "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "bd9f2c2c4d6c68038c6f503ad9b0e3251a30f4b4"
+      "source": "embedded",
+      "dependencies": {}
     },
     "com.itstheconnection.variables-system": {
-      "version": "https://www.gitlab.com/untold/variables-system.git",
+      "version": "file:com.itstheconnection.variables-system",
       "depth": 0,
-      "source": "git",
-      "dependencies": {},
-      "hash": "02ddbe95227802fbf67cac580800d1c26b822d88"
+      "source": "embedded",
+      "dependencies": {}
     },
     "com.unity.2d.animation": {
       "version": "10.2.3",

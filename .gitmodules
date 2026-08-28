@@ -1,3 +1,15 @@
 [submodule "Assets/Plugins/UI Devices Icons"]
 	path = Assets/Plugins/UI Devices Icons
 	url = https://gitlab.com/untold/ui-devices-icons.git
+[submodule "Packages/com.itstheconnection.branched-dialogue"]
+	path = Packages/com.itstheconnection.branched-dialogue
+	url = https://gitlab.com/untold/branched-dialogue.git
+[submodule "Packages/com.itstheconnection.totalgraph"]
+	path = Packages/com.itstheconnection.totalgraph
+	url = https://www.gitlab.com/untold/total-graph.git
+[submodule "Packages/com.itstheconnection.variables-system"]
+	path = Packages/com.itstheconnection.variables-system
+	url = https://www.gitlab.com/untold/variables-system.git
+[submodule "Packages/com.itstheconnection.izinspector"]
+	path = Packages/com.itstheconnection.izinspector
+	url = https://www.gitlab.com/untold/izinspector.git

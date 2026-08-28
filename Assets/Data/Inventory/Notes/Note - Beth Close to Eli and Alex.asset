@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21d8e1ea266840a18a9180e035a66cdc, type: 3}
+  m_Name: Note - Beth Close to Eli and Alex
+  m_EditorClassIdentifier: 
+  m_ItemIcon: {fileID: 0}
+  m_ItemName: 
+  m_ItemDescription: '[Beth] mentioned that [Alex would go to great lengths] to find
+    inspiration for his writing, even if it meant affecting the ones around him.
+    She said, "<b>Think of him as a [method writer], except [he seeks the emotions
+    and experiences out of others.]</b>"'
+  m_ItemType: 2
+  m_IsPermanent: 1
