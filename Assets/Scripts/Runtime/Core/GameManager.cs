@@ -14,7 +14,8 @@ namespace Runtime.Core
         Paused,
         Journal,
         Tutorial,
-        GameOver
+        GameOver,
+        Cutscene
     }
 
     [AddComponentMenu("Core/Game Manager")]
@@ -166,6 +167,30 @@ namespace Runtime.Core
             OnGameEnd?.Invoke($"{reason}\n\nThanks for playing!");
             OnGameStateChanged?.Invoke(State);
             Time.timeScale = 0;
+        }
+
+        public void StartCutscene()
+        {
+            if (State != GameState.Playing)
+            {
+                if (LogWarning()) Debug.LogWarning("Couldn't start cutscene\nGame is not running\n", this);
+                return;
+            }
+
+            State = GameState.Cutscene;
+            OnGameStateChanged?.Invoke(State);
+        }
+
+        public void EndCutscene()
+        {
+            if (State != GameState.Cutscene)
+            {
+                if (LogWarning()) Debug.LogWarning("Couldn't end cutscene\nGame is not in a cutscene\n", this);
+                return;
+            }
+
+            State = GameState.Playing;
+            OnGameStateChanged?.Invoke(State);
         }
         #endregion
 
