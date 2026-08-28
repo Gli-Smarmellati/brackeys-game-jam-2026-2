@@ -407,7 +407,7 @@ MonoBehaviour:
         permanent: 0
         colorKey: sub-tree
         styleName: 
-        m_name: Eli & Alex
+        m_name: What Beth said?
         m_uid: 2624ac96-8097-45bd-b2ab-29e5955ed89b
         m_linkAllowance: -1
         m_position: {x: 410, y: 160}
@@ -436,7 +436,7 @@ MonoBehaviour:
           m_fallbackValuePropertyName: 
           m_connectedLinksIds: []
           m_type: 1
-        m_dialogue: {fileID: 11400000, guid: 13ecfcc298f384848858d505b3575719, type: 2}
+        m_dialogue: {fileID: 11400000, guid: 6d9838425d9de024fb573b285ccc752d, type: 2}
     - rid: 1017
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
