@@ -42,13 +42,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: 'BETH: waits'
         m_uid: 35128fda-5379-4a3a-9a7c-50b166dc05ff
         m_linkAllowance: -1
         m_position: {x: 180, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -59,6 +63,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -74,6 +79,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: e0f97d07-68eb-4493-a57e-8be9e4f6a605
         m_virtualizeConnection: 0
@@ -87,13 +93,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: 'BETH: No'
         m_uid: 930359c9-8f9e-440d-9118-f323b8a21e7e
         m_linkAllowance: -1
         m_position: {x: 290, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -104,6 +114,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -119,13 +130,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: 'YOU: Why?'
         m_uid: 151fffdb-c6b5-4e37-9427-0850a3aeae75
         m_linkAllowance: -1
         m_position: {x: 400, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -136,6 +151,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -151,13 +167,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: 'BETH: Silent'
         m_uid: dc628382-4fa5-468a-9f11-4ee5ff1124fa
         m_linkAllowance: -1
         m_position: {x: 510, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -168,6 +188,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -176,13 +197,14 @@ MonoBehaviour:
           m_fallbackValuePropertyName: 
           m_connectedLinksIds: []
           m_type: 1
-        m_speaker: {fileID: 0}
+        m_speaker: {fileID: 11400000, guid: 91a1e86a8bc9ac2459896b61de4a9413, type: 2}
         m_text: .   .   .
     - rid: 1005
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: a7110829-8dd1-41bc-bf74-020c04472d65
         m_virtualizeConnection: 0
@@ -196,6 +218,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: 79c9d47f-9123-40fd-9d89-706be1798d39
         m_virtualizeConnection: 0
@@ -209,6 +232,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: 48393f37-0162-4bab-8d04-633951ed5d41
         m_virtualizeConnection: 0
@@ -222,13 +246,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: end
+        styleName: 
         m_name: Exit
         m_uid: eb810c0c-bba9-43a0-8a4e-bcb6b2027e2c
         m_linkAllowance: -1
         m_position: {x: 640, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: End
           m_uid: in
           m_allowMultipleConnections: 1
@@ -242,6 +270,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: 3e44b764-bd3c-442b-a261-ace8f9652ef5
         m_virtualizeConnection: 0
@@ -255,13 +284,17 @@ MonoBehaviour:
       data:
         permanent: 1
         colorKey: entry
+        styleName: 
         m_name: Entry
         m_uid: entry
         m_linkAllowance: -1
         m_position: {x: 100, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0

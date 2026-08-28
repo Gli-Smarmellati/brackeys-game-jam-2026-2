@@ -52,13 +52,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: 'BETH: Bye'
         m_uid: b56b1ace-5713-4c2a-8010-f6eb4bf76a8a
         m_linkAllowance: -1
         m_position: {x: 170, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -69,6 +73,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -85,6 +90,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: c1a06974-1137-43b9-91c3-345a94967bf1
         m_virtualizeConnection: 0
@@ -98,6 +104,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: 9e2a817e-ca1f-44ff-bef7-b2f9789074e6
         m_virtualizeConnection: 0
@@ -110,14 +117,18 @@ MonoBehaviour:
       type: {class: PlayerGoToDestinationNode, ns: Runtime.Dialogues.Nodes, asm: Assembly-CSharp}
       data:
         permanent: 0
-        colorKey: branch
+        colorKey: action
+        styleName: 
         m_name: 'YOU: Go to Bedroom'
         m_uid: 652e07e4-0267-4518-b7db-df70616965a4
         m_linkAllowance: -1
         m_position: {x: 400, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -128,6 +139,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -142,13 +154,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: 'YOU: !'
         m_uid: c0b6cbe6-1bae-4bc1-b86a-534b61c839c4
         m_linkAllowance: -1
         m_position: {x: 290, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -159,6 +175,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -174,6 +191,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: edb6ce77-bf41-44e7-8640-bd93a726f0f4
         m_virtualizeConnection: 0
@@ -187,13 +205,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: end
+        styleName: 
         m_name: Exit
         m_uid: d339635d-f822-47c9-a139-7dbb340d15e7
         m_linkAllowance: -1
         m_position: {x: 450, y: 190}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: End
           m_uid: in
           m_allowMultipleConnections: 1
@@ -207,13 +229,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: 'YOU: Call police...'
         m_uid: 20727150-1000-48f9-909a-3b57c97c5d8e
         m_linkAllowance: -1
         m_position: {x: 870, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -224,6 +250,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -239,6 +266,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: fa48d738-dc61-4e29-8928-96fbac43ee2d
         m_virtualizeConnection: 0
@@ -252,13 +280,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: ...
         m_uid: 6a4e1db1-3b23-440d-ba2f-84f7c0967d98
         m_linkAllowance: -1
         m_position: {x: 1000, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -269,6 +301,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -284,6 +317,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: 463c2dfa-2468-4d03-89d0-93850e433ca2
         m_virtualizeConnection: 0
@@ -297,6 +331,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: d3b786d3-3ddd-41e8-9d52-199d36cbe8cc
         m_virtualizeConnection: 0
@@ -310,13 +345,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: text
+        styleName: 
         m_name: '911: TODO'
         m_uid: 1a5e67d3-3c37-4435-8fb3-8ee4cb0ea2e6
         m_linkAllowance: -1
         m_position: {x: 330, y: 190}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -327,6 +366,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -342,13 +382,17 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: branch
+        styleName: 
         m_name: '911: Responds'
         m_uid: 36a755f3-70e4-4fd8-89dc-46fb9f1132dc
         m_linkAllowance: -1
         m_position: {x: 210, y: 190}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 0
@@ -359,6 +403,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 1
@@ -379,6 +424,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: b7637544-30dd-4de3-a94d-7d8b1101922e
         m_virtualizeConnection: 0
@@ -392,6 +438,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: e9139bb6-8af6-4587-93b4-d46f447a281a
         m_virtualizeConnection: 0
@@ -404,14 +451,18 @@ MonoBehaviour:
       type: {class: PlayerGoToDestinationNode, ns: Runtime.Dialogues.Nodes, asm: Assembly-CSharp}
       data:
         permanent: 0
-        colorKey: branch
+        colorKey: action
+        styleName: 
         m_name: 'YOU: Go to Phone'
         m_uid: 809d4511-b755-45c9-89f0-c436458d6668
         m_linkAllowance: -1
         m_position: {x: 730, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -422,6 +473,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -435,14 +487,18 @@ MonoBehaviour:
       type: {class: TriggerDoorStateChangeNode, ns: Runtime.Dialogues.Nodes, asm: Assembly-CSharp}
       data:
         permanent: 0
-        colorKey: branch
+        colorKey: action
+        styleName: 
         m_name: 'YOU: Close Bedroom Door'
         m_uid: 3b88ab9d-a1a1-4841-bf7b-d6a50153ddc2
         m_linkAllowance: -1
         m_position: {x: 550, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
@@ -453,6 +509,7 @@ MonoBehaviour:
           m_type: -1
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
@@ -468,6 +525,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: bb1c2b30-0843-4fc1-8fa7-04485e02ec15
         m_virtualizeConnection: 0
@@ -481,6 +539,7 @@ MonoBehaviour:
       data:
         permanent: 0
         colorKey: Default
+        styleName: 
         m_name: 
         m_uid: 641239ea-1721-4456-a4fa-e875863258bd
         m_virtualizeConnection: 0
@@ -494,13 +553,17 @@ MonoBehaviour:
       data:
         permanent: 1
         colorKey: entry
+        styleName: 
         m_name: Entry
         m_uid: entry
         m_linkAllowance: -1
         m_position: {x: 100, y: 80}
+        isReroute: 0
+        rerouteDirection: 
         m_ports:
         - permanent: 0
           colorKey: void
+          styleName: 
           m_name: Out
           m_uid: out
           m_allowMultipleConnections: 0
