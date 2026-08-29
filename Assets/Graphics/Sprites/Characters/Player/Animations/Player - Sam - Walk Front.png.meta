@@ -1,0 +1,424 @@
+fileFormatVersion: 2
+guid: 5637e3024f97e4742b7aa7f3fee0e5fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8493857734830720386
+    second: front walk sprite sheet_0
+  - first:
+      213: 3891928437728829887
+    second: front walk sprite sheet_1
+  - first:
+      213: 8673687080488339396
+    second: front walk sprite sheet_2
+  - first:
+      213: -8124013526433585172
+    second: front walk sprite sheet_3
+  - first:
+      213: -5223197584128805010
+    second: front walk sprite sheet_4
+  - first:
+      213: -1319900918964126982
+    second: front walk sprite sheet_5
+  - first:
+      213: -6379025333138604866
+    second: front walk sprite sheet_6
+  - first:
+      213: 7490941192141137392
+    second: front walk sprite sheet_7
+  - first:
+      213: -4412138678237590397
+    second: front walk sprite sheet_8
+  - first:
+      213: -5548366589877862971
+    second: front walk sprite sheet_9
+  - first:
+      213: -8753309556957760639
+    second: front walk sprite sheet_10
+  - first:
+      213: 4315601806650135922
+    second: front walk sprite sheet_11
+  - first:
+      213: -5001824651909891024
+    second: front walk sprite sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 420
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_0
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 132
+        width: 271
+        height: 790
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 653350e0e9b55d24eb2189781cc5452b
+      internalID: 1610022311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_1
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 118
+        width: 271
+        height: 800
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ece17c44a91d3ba42ab4652faaeb2935
+      internalID: 750992748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_2
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 127
+        width: 271
+        height: 791
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d43a49f96128594db6415f67356e2f5
+      internalID: -106215643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_3
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 135
+        width: 271
+        height: 773
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e98975c5c752b3f49921492f3982c639
+      internalID: -1520960324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_4
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 143
+        width: 270
+        height: 777
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f99180b8eed35f46b159f7113d9fed3
+      internalID: -1806051486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_5
+      rect:
+        serializedVersion: 2
+        x: 3205
+        y: 152
+        width: 270
+        height: 771
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8ea5162e8a032744926ff338160141e
+      internalID: 397730116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_6
+      rect:
+        serializedVersion: 2
+        x: 3728
+        y: 118
+        width: 270
+        height: 800
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5996efc34151ee4d9a340e29f7ee9ba
+      internalID: 1720144505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_7
+      rect:
+        serializedVersion: 2
+        x: 4273
+        y: 127
+        width: 271
+        height: 791
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3741faa9f6e0c604f8a3d49afb01d3cf
+      internalID: -26142124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_8
+      rect:
+        serializedVersion: 2
+        x: 4835
+        y: 135
+        width: 270
+        height: 773
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa19de65abe52694d82afb3bd3d6b915
+      internalID: -1665021611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_9
+      rect:
+        serializedVersion: 2
+        x: 5417
+        y: 140
+        width: 271
+        height: 780
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f54247640c9aa304d85b42b3d568cd81
+      internalID: 19677039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player - Sam - Walk Front_10
+      rect:
+        serializedVersion: 2
+        x: 6011
+        y: 146
+        width: 269
+        height: 777
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 975ec63af6a439646b26c2d882e77c60
+      internalID: 1051219276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2f9a646fbc6d3b341a20de7ce434ab95
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player - Sam - Walk Front_0: 1610022311
+      Player - Sam - Walk Front_1: 750992748
+      Player - Sam - Walk Front_10: 1051219276
+      Player - Sam - Walk Front_11: -1406246787
+      Player - Sam - Walk Front_12: -1303696842
+      Player - Sam - Walk Front_2: -106215643
+      Player - Sam - Walk Front_3: -1520960324
+      Player - Sam - Walk Front_4: -1806051486
+      Player - Sam - Walk Front_5: 397730116
+      Player - Sam - Walk Front_6: 1720144505
+      Player - Sam - Walk Front_7: -26142124
+      Player - Sam - Walk Front_8: -1665021611
+      Player - Sam - Walk Front_9: 19677039
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -895,10 +895,10 @@
                 {
                     "name": "",
                     "id": "052498a8-b408-464c-9098-eea7b9bbf5c2",
-                    "path": "<Gamepad>/buttonSouth",
+                    "path": "*/{Submit}",
                     "interactions": "Press(behavior=1)",
                     "processors": "",
-                    "groups": ";Gamepad",
+                    "groups": ";Gamepad;Touch;Keyboard&Mouse;Joystick;XR",
                     "action": "Cancel",
                     "isComposite": false,
                     "isPartOfComposite": false

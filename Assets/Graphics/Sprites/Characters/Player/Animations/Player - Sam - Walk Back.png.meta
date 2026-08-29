@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 7d0493fc1544b3e4e801685df9625df4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6988045289191644775
+    second: back walk sprite sheet_0
+  - first:
+      213: -9060375042597842578
+    second: back walk sprite sheet_1
+  - first:
+      213: -4535391451936195428
+    second: back walk sprite sheet_2
+  - first:
+      213: -3140311064660742252
+    second: back walk sprite sheet_3
+  - first:
+      213: 2526011351837342656
+    second: back walk sprite sheet_4
+  - first:
+      213: -5696197742914633853
+    second: back walk sprite sheet_5
+  - first:
+      213: -2725861302673128475
+    second: back walk sprite sheet_6
+  - first:
+      213: -6778612689885545807
+    second: back walk sprite sheet_7
+  - first:
+      213: 3864830836328335473
+    second: back walk sprite sheet_8
+  - first:
+      213: -5428937870801813979
+    second: back walk sprite sheet_9
+  - first:
+      213: 5431436599182496103
+    second: back walk sprite sheet_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 420
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: back walk sprite sheet_0
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 141
+        width: 271
+        height: 770
+      alignment: 9
+      pivot: {x: 0.5244289, y: 0.017311294}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e1c909a268af060800000000000000
+      internalID: 6988045289191644775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_1
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 144
+        width: 273
+        height: 767
+      alignment: 9
+      pivot: {x: 0.5207855, y: 0.015423293}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61142617e4134280800000000000000
+      internalID: -9060375042597842578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 123
+        width: 273
+        height: 785
+      alignment: 9
+      pivot: {x: 0.5207855, y: 0.01930614}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9cfff5018d0f01c0800000000000000
+      internalID: -4535391451936195428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_3
+      rect:
+        serializedVersion: 2
+        x: 2123
+        y: 126
+        width: 273
+        height: 795
+      alignment: 9
+      pivot: {x: 0.5381065, y: 0.013456602}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49feaaa89bf5b64d0800000000000000
+      internalID: -3140311064660742252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_4
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 121
+        width: 273
+        height: 800
+      alignment: 9
+      pivot: {x: 0.53464204, y: 0.016497554}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb7edce0f13e0320800000000000000
+      internalID: 2526011351837342656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_5
+      rect:
+        serializedVersion: 2
+        x: 3203
+        y: 131
+        width: 273
+        height: 779
+      alignment: 9
+      pivot: {x: 0.527714, y: 0.018031776}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ff033255a03f0b0800000000000000
+      internalID: -5696197742914633853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_6
+      rect:
+        serializedVersion: 2
+        x: 3726
+        y: 130
+        width: 273
+        height: 781
+      alignment: 9
+      pivot: {x: 0.49653554, y: 0.020476924}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e34f23669bcb2ad0800000000000000
+      internalID: -2725861302673128475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_7
+      rect:
+        serializedVersion: 2
+        x: 4266
+        y: 123
+        width: 273
+        height: 785
+      alignment: 9
+      pivot: {x: 0.5, y: 0.015691906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baba655ca78de1a0800000000000000
+      internalID: -6778612689885545807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_8
+      rect:
+        serializedVersion: 2
+        x: 4833
+        y: 126
+        width: 273
+        height: 795
+      alignment: 9
+      pivot: {x: 0.50346446, y: 0.01940465}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178835c3b23a2a530800000000000000
+      internalID: 3864830836328335473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_9
+      rect:
+        serializedVersion: 2
+        x: 5412
+        y: 121
+        width: 273
+        height: 800
+      alignment: 9
+      pivot: {x: 0.5, y: 0.018861866}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e313f25c988a4b0800000000000000
+      internalID: -5428937870801813979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: back walk sprite sheet_10
+      rect:
+        serializedVersion: 2
+        x: 6008
+        y: 131
+        width: 273
+        height: 779
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0192458}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761145a5fc6506b40800000000000000
+      internalID: 5431436599182496103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0c3f61e16cc14b644afb98dcfde40ace
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      back walk sprite sheet_0: 6988045289191644775
+      back walk sprite sheet_1: -9060375042597842578
+      back walk sprite sheet_10: 5431436599182496103
+      back walk sprite sheet_2: -4535391451936195428
+      back walk sprite sheet_3: -3140311064660742252
+      back walk sprite sheet_4: 2526011351837342656
+      back walk sprite sheet_5: -5696197742914633853
+      back walk sprite sheet_6: -2725861302673128475
+      back walk sprite sheet_7: -6778612689885545807
+      back walk sprite sheet_8: 3864830836328335473
+      back walk sprite sheet_9: -5428937870801813979
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

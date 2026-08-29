@@ -6,7 +6,7 @@ AnimationClip:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Player_Walk
+  m_Name: NPC - Beth - Idle
   serializedVersion: 7
   m_Legacy: 0
   m_Compressed: 0
@@ -21,13 +21,21 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: -1882347247711912902, guid: 49dcde2274f29534b9dadc5715e1740a, type: 3}
+      value: {fileID: 5649720646505120448, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
+    - time: 0.083333336
+      value: {fileID: -7245281456873117036, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
+    - time: 0.16666667
+      value: {fileID: -7620338483820872155, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
+    - time: 0.25
+      value: {fileID: -5849694132865933249, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
+    - time: 0.33333334
+      value: {fileID: 9059232625935496217, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
     attribute: m_Sprite
     path: 
     classID: 212
     script: {fileID: 0}
     flags: 2
-  m_SampleRate: 60
+  m_SampleRate: 12
   m_WrapMode: 0
   m_Bounds:
     m_Center: {x: 0, y: 0, z: 0}
@@ -44,13 +52,17 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
-    - {fileID: -1882347247711912902, guid: 49dcde2274f29534b9dadc5715e1740a, type: 3}
+    - {fileID: 5649720646505120448, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
+    - {fileID: -7245281456873117036, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
+    - {fileID: -7620338483820872155, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
+    - {fileID: -5849694132865933249, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
+    - {fileID: 9059232625935496217, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.016666668
+    m_StopTime: 0.41666666
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0

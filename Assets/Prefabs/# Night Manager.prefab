@@ -46,5 +46,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_timeManager: {fileID: 0}
   m_deathResolver: {fileID: 0}
-  m_nights: []
+  m_nights:
+  - {fileID: 11400000, guid: 405d61bc6d21cfd42b4440e1d537d203, type: 2}
+  - {fileID: 11400000, guid: d1fd787e4474541468242f7dcb813b34, type: 2}
+  - {fileID: 11400000, guid: 99571ef09d1b2a3408e6bd8c571aebb5, type: 2}
+  - {fileID: 11400000, guid: 20a07da1865c7cb44bf060a29befcf32, type: 2}
+  - {fileID: 11400000, guid: 6b6976e2fe6855f4ab971e214875d9f7, type: 2}
   m_beatDelay: 3.5

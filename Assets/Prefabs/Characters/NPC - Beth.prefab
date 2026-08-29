@@ -18,7 +18,7 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 2c8d8081e933a854a944411cd3a67428, type: 2}
     - target: {fileID: 2859042825506987160, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
       propertyPath: m_Name
-      value: NPC - Beth Variant
+      value: NPC - Beth
       objectReference: {fileID: 0}
     - target: {fileID: 4325688697157537122, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
       propertyPath: m_LocalPosition.x
@@ -60,6 +60,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5740806229479022917, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 5649720646505120448, guid: 55a0eb6e5ee04aa4594ea3c92b955431, type: 3}
+    - target: {fileID: 8101232051331872360, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: d5356044ba8dfd84a95583e4d58ac5cf, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

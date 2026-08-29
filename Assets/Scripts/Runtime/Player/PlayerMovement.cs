@@ -48,11 +48,13 @@ namespace Runtime.Player
         private Vector3 _movement;
         private float _targetRelAngle;
         private float _currentRelAngle;
+        private float _animatedAngle;
 
         private NavMeshPath _path;
         private Coroutine _pathfindingCoroutine;
 
         private static readonly int AnimProp_Speed = Animator.StringToHash("Speed");
+        private static readonly int AnimProp_Angle = Animator.StringToHash("Angle");
         #endregion
 
         #region Properties
@@ -114,8 +116,11 @@ namespace Runtime.Player
             if (Mathf.Abs(inputX) > Mathf.Epsilon)
                 m_SpriteRenderer.flipX = inputX < 0;
 
-            if (m_Animator)
-                m_Animator.SetFloat(AnimProp_Speed, _movement.magnitude);
+            if (!m_Animator)
+                return;
+
+            m_Animator.SetFloat(AnimProp_Speed, _movement.magnitude);
+            m_Animator.SetFloat(AnimProp_Angle, _animatedAngle);
         }
 
         private void FixedUpdate()
@@ -124,7 +129,8 @@ namespace Runtime.Player
             _rb.linearVelocity = new Vector3(targetVelocity.x, _rb.linearVelocity.y, targetVelocity.z);
         }
 
-        private void OnDrawGizmos() {
+        private void OnDrawGizmos()
+        {
             if (_path == null)
                 return;
 
@@ -133,7 +139,8 @@ namespace Runtime.Player
             Gizmos.color = Color.white;
 
 #if UNITY_EDITOR
-            for (var i = 0; i < _path.corners.Length; i++) {
+            for (var i = 0; i < _path.corners.Length; i++)
+            {
                 var pathCorner = _path.corners[i];
                 UnityEditor.Handles.Label(pathCorner + Vector3.up * 0.25f, i.ToString());
             }
@@ -221,6 +228,7 @@ namespace Runtime.Player
             {
                 var moveDir = _movement.normalized;
                 var angle = Vector3.SignedAngle(camForward, moveDir, Vector3.up);
+                EvaluateAnimatedAngle(angle);
 
                 var sector = Mathf.RoundToInt(angle / 45f);
                 if (sector > 3) sector -= 8;
@@ -230,11 +238,11 @@ namespace Runtime.Player
                 {
                     case -1:
                     case 3:
-                        _targetRelAngle = 45f;
+                        _targetRelAngle = -45f;
                         break;
                     case 1:
                     case -3:
-                        _targetRelAngle = -45f;
+                        _targetRelAngle = 45f;
                         break;
                     default:
                         _targetRelAngle = 0f;
@@ -243,17 +251,29 @@ namespace Runtime.Player
             }
 
             if (m_Smoothing > 0f)
-            {
                 _currentRelAngle = Mathf.MoveTowardsAngle(_currentRelAngle, _targetRelAngle, m_Smoothing * 180f * Time.deltaTime);
-            }
             else
-            {
                 _currentRelAngle = _targetRelAngle;
-            }
 
             var billboardRot = Quaternion.LookRotation(camForward, Vector3.up);
             var targetRotation = billboardRot * Quaternion.Euler(0f, _currentRelAngle, 0f);
             m_SpriteRenderer.transform.rotation = targetRotation;
+        }
+
+        private void EvaluateAnimatedAngle(float angle)
+        {
+            var absAngle = Mathf.Abs(angle);
+            switch (absAngle) {
+                case < 80f:
+                    _animatedAngle = 180f;
+                    break;
+                case > 100f:
+                    _animatedAngle = 0f;
+                    break;
+                default:
+                    _animatedAngle = 90f;
+                    break;
+            }
         }
 
         private IEnumerator PathfindingCO(System.Action destinationReachedCallback)

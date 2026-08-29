@@ -178,6 +178,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3146554974969377041, guid: 577fcd71977fae14fa112eb1d382d712, type: 3}
   m_PrefabInstance: {fileID: 4215817558583234454}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1565775534639354877 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3403409833873398891, guid: 577fcd71977fae14fa112eb1d382d712, type: 3}
+  m_PrefabInstance: {fileID: 4215817558583234454}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b37d24e9d76907429f5092f728fe862, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &5382051956456322279
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -190,6 +201,10 @@ PrefabInstance:
       propertyPath: m_timeManager
       value: 
       objectReference: {fileID: 4907749464930977851}
+    - target: {fileID: 1506636723989236221, guid: 582feee81d12cb24ca89c8d214387db8, type: 3}
+      propertyPath: m_deathResolver
+      value: 
+      objectReference: {fileID: 1565775534639354877}
     - target: {fileID: 4269199869501295778, guid: 582feee81d12cb24ca89c8d214387db8, type: 3}
       propertyPath: m_Name
       value: '# Night Manager'
