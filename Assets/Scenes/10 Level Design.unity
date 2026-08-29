@@ -1435,6 +1435,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas - HUD
       objectReference: {fileID: 0}
+    - target: {fileID: 3890778704108681836, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4198903058144139731, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
@@ -1460,6 +1464,30 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7345389303071809210, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7659288361013247237, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7659288361013247237, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7659288361013247237, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7659288361013247237, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7659288361013247237, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7659288361013247237, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
@@ -1577,10 +1605,6 @@ PrefabInstance:
       propertyPath: m_Highlight
       value: 
       objectReference: {fileID: 160132330}
-    - target: {fileID: 3550866642688602598, guid: 396422e58f262574f99c49b14bf1b012, type: 3}
-      propertyPath: m_InspectOnce
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4258148733710802117, guid: 396422e58f262574f99c49b14bf1b012, type: 3}
       propertyPath: m_Name
       value: Beth's PC
@@ -3391,10 +3415,6 @@ PrefabInstance:
     - target: {fileID: 4827443805678162862, guid: 397b2538c7b6be745aeb49885a000176, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7050097298219638196, guid: 397b2538c7b6be745aeb49885a000176, type: 3}
-      propertyPath: m_playOnStart
-      value: INTRO
       objectReference: {fileID: 0}
     - target: {fileID: 7050097298219638196, guid: 397b2538c7b6be745aeb49885a000176, type: 3}
       propertyPath: m_cutscenes.Array.size

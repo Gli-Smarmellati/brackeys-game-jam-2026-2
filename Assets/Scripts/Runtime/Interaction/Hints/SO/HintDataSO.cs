@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Runtime.Core;
 using UnityEngine;
 using Runtime.Inventory;
 using Runtime.Flags;
@@ -43,8 +44,9 @@ namespace Runtime.Interaction.Hints
             if (rule.requiredItem != null)
             {
                 hasCondition = true;
-                if (InventoryManager.Instance == null) return false;
-                if (InventoryManager.Instance.HasItem(rule.requiredItem) != rule.mustHaveItem)
+                var inventory = GameManager.Singleton?.GetPlayer()?.Inventory;
+                if (!inventory) return false;
+                if (inventory.ContainsItem(rule.requiredItem) != rule.mustHaveItem)
                     return false;
             }
 

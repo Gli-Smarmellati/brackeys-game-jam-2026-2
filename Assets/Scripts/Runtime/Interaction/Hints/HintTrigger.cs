@@ -6,7 +6,15 @@ namespace Runtime.Interaction.Hints
     {
         [SerializeField] private HintDataSO hintData;
 
-        public void Interact()
+        public void ToggleHint(bool show)
+        {
+            if (show)
+                ShowHint();
+            else
+                HideHint();
+        }
+
+        public void ShowHint()
         {
             if (hintData == null || HintManager.Instance == null) return;
 
@@ -16,5 +24,7 @@ namespace Runtime.Interaction.Hints
                 HintManager.Instance.ShowHint(message);
             }
         }
+
+        public void HideHint() => HintManager.Instance.HideHint();
     }
 }

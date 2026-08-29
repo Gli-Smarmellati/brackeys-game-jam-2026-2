@@ -9,6 +9,7 @@ namespace Runtime.Interaction
     {
         #region Public Variables
         [Header("Settings")]
+        [SerializeField] private ItemDataSO m_ConditionalItem;
         [SerializeField] private ItemDataSO m_Note;
         [SerializeField] private bool m_InspectOnce = true;
 
@@ -25,6 +26,9 @@ namespace Runtime.Interaction
 
         protected override void OnInteract(IInteractor interactor)
         {
+            if (m_ConditionalItem && !interactor.Inventory.ContainsItem(m_ConditionalItem))
+                return;
+
             if (!interactor.Notebook.TakeNote(m_Note))
                 return;
 

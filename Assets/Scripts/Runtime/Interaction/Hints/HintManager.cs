@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 using TMPro;
 
@@ -10,14 +9,15 @@ namespace Runtime.Interaction.Hints
 
         [SerializeField] private TextMeshProUGUI hintTextUI;
         [SerializeField] private GameObject hintPanel;
+        [SerializeField] private Color highlightColor = new(0.23f, 0.47f, 0.73f);
         [SerializeField] private float defaultDisplayDuration = 4f;
-
-        private Coroutine m_HideCoroutine;
 
         private void Awake()
         {
             if (Instance == null) Instance = this;
             else Destroy(gameObject);
+
+            hintPanel.SetActive(false);
         }
 
         public void ShowHint(string message, float duration = -1f)
@@ -25,24 +25,18 @@ namespace Runtime.Interaction.Hints
             if (string.IsNullOrEmpty(message)) return;
 
             if (hintPanel != null) hintPanel.SetActive(true);
-            if (hintTextUI != null) hintTextUI.text = message;
+            if (!hintTextUI)
+                return;
 
-            if (m_HideCoroutine != null) StopCoroutine(m_HideCoroutine);
-
-            float displayTime = duration > 0 ? duration : defaultDisplayDuration;
-            m_HideCoroutine = StartCoroutine(HideAfterDelay(displayTime));
+            hintTextUI.text = message
+                .Replace("[", $"<color=#{ColorUtility.ToHtmlStringRGB(highlightColor)}>")
+                .Replace("]", "</color>");
         }
 
         public void HideHint()
         {
-            if (m_HideCoroutine != null) StopCoroutine(m_HideCoroutine);
-            if (hintPanel != null) hintPanel.SetActive(false);
-        }
-
-        private IEnumerator HideAfterDelay(float delay)
-        {
-            yield return new WaitForSeconds(delay);
-            HideHint();
+            if (hintPanel != null)
+                hintPanel.SetActive(false);
         }
     }
 }

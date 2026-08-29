@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Runtime.Interaction
 {
@@ -11,6 +12,8 @@ namespace Runtime.Interaction
 
         [Header("Settings")]
         [SerializeField] private int m_Priority;
+
+        public UnityEvent<bool> onHighlightChanged;
 
         public event Action<IInteractable> OnVanish;
         #endregion
@@ -44,12 +47,14 @@ namespace Runtime.Interaction
         {
             SetHighlight(true);
             OnFocus();
+            onHighlightChanged?.Invoke(true);
         }
 
         public void Unfocus()
         {
             SetHighlight(false);
             OnUnfocus();
+            onHighlightChanged?.Invoke(false);
         }
         #endregion
 
