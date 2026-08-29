@@ -18,7 +18,7 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 482d7a1f2f49caf4489e6622739feb6d, type: 2}
     - target: {fileID: 2859042825506987160, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
       propertyPath: m_Name
-      value: NPC - Eil
+      value: NPC - Eli
       objectReference: {fileID: 0}
     - target: {fileID: 4325688697157537122, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
       propertyPath: m_LocalPosition.x
@@ -60,6 +60,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5740806229479022917, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 5467363655748901009, guid: ce2c48e5b4971ab429e70fa517292a72, type: 3}
+    - target: {fileID: 8101232051331872360, guid: 23d9bf39528ae154fa1a8c99caf08ad8, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: 891e5508051003d40b43b67beb6377a0, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
