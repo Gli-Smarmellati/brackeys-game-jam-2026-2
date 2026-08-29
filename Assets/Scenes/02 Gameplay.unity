@@ -493,6 +493,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas - Endgame
       objectReference: {fileID: 0}
+    - target: {fileID: 5822534413249064505, guid: d6a2df1a05f2a1146bd8e794a265f2d8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6811809654227239265, guid: d6a2df1a05f2a1146bd8e794a265f2d8, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1049,6 +1053,10 @@ PrefabInstance:
     - target: {fileID: 308015014822404964, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
       propertyPath: m_Name
       value: Canvas - HUD
+      objectReference: {fileID: 0}
+    - target: {fileID: 308015014822404964, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3890778704108681836, guid: e402fbf51c356ec47bdc6fe5190b2823, type: 3}
       propertyPath: m_SizeDelta.y
@@ -1739,6 +1747,10 @@ PrefabInstance:
     - target: {fileID: 2524734577097125891, guid: f840627781608ec4e8d2ce8c24dfa86e, type: 3}
       propertyPath: m_Name
       value: Canvas - Journal
+      objectReference: {fileID: 0}
+    - target: {fileID: 2524734577097125891, guid: f840627781608ec4e8d2ce8c24dfa86e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2657303437036056885, guid: f840627781608ec4e8d2ce8c24dfa86e, type: 3}
       propertyPath: m_AnchorMax.y
@@ -3219,7 +3231,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5607437659431352241, guid: 3e4739c2fc554724d97c5982962c1e6a, type: 3}
       propertyPath: m_WasSpriteAssigned
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5607437659431352241, guid: 3e4739c2fc554724d97c5982962c1e6a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -3540,6 +3552,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas - Loading Screen
       objectReference: {fileID: 0}
+    - target: {fileID: 9065551248366370832, guid: 479239515ebbed44abb4b10279625353, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3571,6 +3587,10 @@ PrefabInstance:
     - target: {fileID: 276452706096291529, guid: 071ed357e30a3864aa5e6436aaa9efdf, type: 3}
       propertyPath: m_Name
       value: Canvas - Pause Menu
+      objectReference: {fileID: 0}
+    - target: {fileID: 276452706096291529, guid: 071ed357e30a3864aa5e6436aaa9efdf, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 452793712343321807, guid: 071ed357e30a3864aa5e6436aaa9efdf, type: 3}
       propertyPath: m_AnchorMax.y
@@ -5369,6 +5389,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas - Dialogues
       objectReference: {fileID: 0}
+    - target: {fileID: 4201571207688790643, guid: db201ddae8f05414583fa4b57b03ad67, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4588520235069083994, guid: db201ddae8f05414583fa4b57b03ad67, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -5711,31 +5735,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2064023178380747946, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.789
+      value: -0.012081391
       objectReference: {fileID: 0}
     - target: {fileID: 2064023178380747946, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.474
+      value: 2.6437252
       objectReference: {fileID: 0}
     - target: {fileID: 2064023178380747946, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -9.16
+      value: 5.044
       objectReference: {fileID: 0}
     - target: {fileID: 2064023178380747946, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.99918175
+      value: -0.053894997
       objectReference: {fileID: 0}
     - target: {fileID: 2064023178380747946, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0.0052836537
       objectReference: {fileID: 0}
     - target: {fileID: 2064023178380747946, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.04044716
+      value: 0.9937685
       objectReference: {fileID: 0}
     - target: {fileID: 2064023178380747946, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0.09742514
       objectReference: {fileID: 0}
     - target: {fileID: 2064023178380747946, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5751,11 +5775,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3804944081784417340, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: field of view
-      value: 90
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 3804944081784417340, guid: 9d167ba48efa7d7409466e56f0cff4e3, type: 3}
       propertyPath: far clip plane
-      value: 100
+      value: 5000
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
