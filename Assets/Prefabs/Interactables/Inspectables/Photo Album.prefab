@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 11400000, guid: 7b21e08c4d71860469b0bbff72b6c71d, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 2991560585063253367}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Photo Album
@@ -129,5 +133,10 @@ PrefabInstance:
 --- !u!4 &1451921296108057532 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2247430623640526231, guid: ef8139a639907494c9c236547358458b, type: 3}
+  m_PrefabInstance: {fileID: 798888137504189995}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2991560585063253367 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2491071169629039452, guid: ef8139a639907494c9c236547358458b, type: 3}
   m_PrefabInstance: {fileID: 798888137504189995}
   m_PrefabAsset: {fileID: 0}

@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 7134380545832469226}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Safe
@@ -134,6 +138,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 488eca6cc84c0214881c762330898e83, type: 3}
+--- !u!1 &7134380545832469226 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3114754817968581004, guid: 488eca6cc84c0214881c762330898e83, type: 3}
+  m_PrefabInstance: {fileID: 5204960844424244070}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7566604837284286942 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2394304548268964536, guid: 488eca6cc84c0214881c762330898e83, type: 3}

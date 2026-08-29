@@ -62,6 +62,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3445371085032455978, guid: e339a272e9b473c46b5cb6b287a1907a, type: 3}
   m_PrefabInstance: {fileID: 281770096582097938}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &6750870818179324944 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6793369241727492098, guid: e339a272e9b473c46b5cb6b287a1907a, type: 3}
+  m_PrefabInstance: {fileID: 281770096582097938}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &395555353613573653
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -74,6 +79,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 11400000, guid: fb792bb263cc3774f8b53c673f1d820a, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 6750870818179324944}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: List of Guests

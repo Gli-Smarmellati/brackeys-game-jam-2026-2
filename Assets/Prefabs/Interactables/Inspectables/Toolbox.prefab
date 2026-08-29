@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 11400000, guid: 361ac20926e018b43b4b2ca299f5dd1a, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 9151298130985826428}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Toolbox
@@ -129,5 +133,10 @@ PrefabInstance:
 --- !u!4 &2900808537811041585 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1069189161354471450, guid: 9085bcde0c8ecf64c8e28a51c448915f, type: 3}
+  m_PrefabInstance: {fileID: 2780752997928310059}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &9151298130985826428 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6370562899207105879, guid: 9085bcde0c8ecf64c8e28a51c448915f, type: 3}
   m_PrefabInstance: {fileID: 2780752997928310059}
   m_PrefabAsset: {fileID: 0}

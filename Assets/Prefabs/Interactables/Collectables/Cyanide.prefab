@@ -62,6 +62,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3914224069426290219, guid: 71523a849436be54a9105a88a6d876eb, type: 3}
   m_PrefabInstance: {fileID: 2076346238308379782}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &4933537109103331694 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6388312346633774568, guid: 71523a849436be54a9105a88a6d876eb, type: 3}
+  m_PrefabInstance: {fileID: 2076346238308379782}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2424383073725441227
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -74,6 +79,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cyanide
       objectReference: {fileID: 0}
+    - target: {fileID: 5436103155749919836, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 4933537109103331694}
     - target: {fileID: 7918739513903764675, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

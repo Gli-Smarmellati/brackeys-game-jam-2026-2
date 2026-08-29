@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 11400000, guid: 2953d4bf31f11b7419ca5be588ff74bb, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 8733807019187394057}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Picture Frame
@@ -129,5 +133,10 @@ PrefabInstance:
 --- !u!4 &3352586725631803752 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8734405883146151658, guid: e3dff4eedbb4d974780aecfdfd9c68ac, type: 3}
+  m_PrefabInstance: {fileID: 6318567880375625602}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8733807019187394057 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3351987878904279435, guid: e3dff4eedbb4d974780aecfdfd9c68ac, type: 3}
   m_PrefabInstance: {fileID: 6318567880375625602}
   m_PrefabAsset: {fileID: 0}
