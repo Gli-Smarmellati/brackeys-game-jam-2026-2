@@ -232,7 +232,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Highlight: {fileID: 1100863048201382742}
-  m_Priority: 0
+  m_Priority: 2
   m_Note: {fileID: 0}
   m_InspectOnce: 1
   onInspected:
