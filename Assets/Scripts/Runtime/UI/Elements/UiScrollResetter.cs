@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -15,11 +16,22 @@ namespace Runtime.UI.Elements
         #region Behaviour Callbacks
         private void OnValidate() => m_ScrollRect ??= GetComponent<ScrollRect>();
 
-        private void OnEnable()
-        {
-            Canvas.ForceUpdateCanvases();
+        private void OnEnable() => StartCoroutine(SnapToTopCO());
+        #endregion
 
-            m_ScrollRect.velocity = Vector2.zero;
+        #region Private Methods
+        private IEnumerator SnapToTopCO()
+        {
+            yield return null;
+            SnapToTop();
+        }
+
+        private void SnapToTop()
+        {
+            if (m_ScrollRect.content)
+                LayoutRebuilder.ForceRebuildLayoutImmediate(m_ScrollRect.content);
+
+            m_ScrollRect.StopMovement();
             m_ScrollRect.verticalNormalizedPosition = 1f;
         }
         #endregion
