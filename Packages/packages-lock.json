@@ -364,13 +364,12 @@
       }
     },
     "me.freedee.text-fx": {
-      "version": "https://github.com/kay-af/TextFx.git#v1.0.3-git",
+      "version": "file:me.freedee.text-fx",
       "depth": 0,
-      "source": "git",
+      "source": "embedded",
       "dependencies": {
         "com.unity.ugui": "2.0.0"
-      },
-      "hash": "30c38d95db16629b31c17ef9d5881ed641198ad5"
+      }
     },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
