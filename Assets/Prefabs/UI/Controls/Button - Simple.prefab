@@ -517,7 +517,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: 400, y: 84}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4586869091150391205
 MonoBehaviour:
@@ -625,11 +625,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UiPressPlayAudio2D
   m_Sfx:
     Guid:
-      Data1: 746282732
-      Data2: 1203372997
-      Data3: -1511154801
-      Data4: 1492335505
-    Path: event:/UI/Onion Button/Click
+      Data1: 1813153477
+      Data2: 1131435973
+      Data3: 1124656807
+      Data4: -1281427388
+    Path: event:/SFX/Click
 --- !u!114 &6897269226065896438
 MonoBehaviour:
   m_ObjectHideFlags: 0

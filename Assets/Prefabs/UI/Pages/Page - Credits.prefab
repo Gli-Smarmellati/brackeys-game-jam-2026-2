@@ -723,7 +723,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 0
@@ -750,6 +750,7 @@ GameObject:
   m_Component:
   - component: {fileID: 9197572876713095362}
   - component: {fileID: 4568864116390656164}
+  - component: {fileID: 8328887571038998312}
   m_Layer: 5
   m_Name: Scroll View
   m_TagString: Untagged
@@ -771,7 +772,6 @@ RectTransform:
   m_Children:
   - {fileID: 1739460288625502162}
   - {fileID: 4998136666646973633}
-  - {fileID: 3656561891573749161}
   m_Father: {fileID: 3602624131291029627}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -809,6 +809,48 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &8328887571038998312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7332691417948930565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebd406e3fc1a4d4ca36d5bd02cb3f6b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 0}
+    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.29803923}
+    m_PressedColor: {r: 1, g: 1, b: 1, a: 0}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 0.29803923}
+    m_DisabledColor: {r: 0, g: 0, b: 0, a: 0}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 6812324305014765712}
+  m_clickReceiverOverride: {fileID: 0}
 --- !u!1 &7674118124088231367
 GameObject:
   m_ObjectHideFlags: 0
@@ -894,6 +936,7 @@ RectTransform:
   - {fileID: 1479128030256482396}
   - {fileID: 421351288506690333}
   - {fileID: 9197572876713095362}
+  - {fileID: 3656561891573749161}
   m_Father: {fileID: 4043767179277506852}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -2914,7 +2957,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1598501819444084568, guid: d69d78c9c64d59546868037516b68260, type: 3}
       propertyPath: m_Value
-      value: 1
+      value: 1.0000001
       objectReference: {fileID: 0}
     - target: {fileID: 2663622684600082078, guid: d69d78c9c64d59546868037516b68260, type: 3}
       propertyPath: m_Pivot.x
@@ -3765,7 +3808,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 9197572876713095362}
+    m_TransformParent: {fileID: 3602624131291029627}
     m_Modifications:
     - target: {fileID: 2699167056607755626, guid: c729f8cf8e06d1b4fa4553caf0c95708, type: 3}
       propertyPath: m_Name

@@ -784,8 +784,8 @@ MonoBehaviour:
   m_QuitButton: {fileID: 3738574245076311327}
   m_MainMenuScene:
     d_sceneAsset: {fileID: 102900000, guid: 07adfad8f60e438459ad599f8d2489d8, type: 3}
-    m_scenePath: Assets/Scenes/01 Main Menu.unity
-    m_sceneName: 01 Main Menu
+    m_scenePath: Assets/Scenes/01 MainMenu.unity
+    m_sceneName: 01 MainMenu
 --- !u!1 &9091533004250106519
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,4 +1,5 @@
 using System.Collections;
+using FMODUnity;
 using SmartUI.Runtime.UI.Components;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -17,6 +18,9 @@ namespace Runtime.UI.Elements {
         [SerializeField] private InputActionAsset m_Inputs;
         [SerializeField] private float m_Sensitivity = 0.01f;
         [SerializeField] private float m_Interval = 0.05f;
+
+        [Space]
+        [SerializeField] private EventReference m_SoundFx;
         #endregion
 
         #region Private Variables
@@ -65,6 +69,8 @@ namespace Runtime.UI.Elements {
             var scroll = input * m_Sensitivity;
             var val = m_Slider.Value + scroll;
             m_Slider.SetValue(val);
+            if (!m_SoundFx.IsNull)
+                RuntimeManager.PlayOneShot(m_SoundFx);
 
             yield return new WaitForSecondsRealtime(0.6f);
             var interval = new WaitForSecondsRealtime(m_Interval);
@@ -78,6 +84,10 @@ namespace Runtime.UI.Elements {
                 scroll = input * m_Sensitivity;
                 val = m_Slider.Value + scroll;
                 m_Slider.SetValue(val);
+
+                if (!m_SoundFx.IsNull)
+                    RuntimeManager.PlayOneShot(m_SoundFx);
+
                 yield return interval;
             }
         }

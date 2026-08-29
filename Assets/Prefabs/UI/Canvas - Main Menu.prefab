@@ -625,6 +625,14 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 22100000, guid: 89b641772a9c209448af4af4e4e384da, type: 2}
+    - target: {fileID: 7023611700039647470, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
+      propertyPath: m_Navigation.m_Mode
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7023611700039647470, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
+      propertyPath: m_Navigation.m_WrapAround
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -750,6 +758,14 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 22100000, guid: 4e159deeb7b87864d9c8df582b48fbb9, type: 2}
+    - target: {fileID: 7023611700039647470, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
+      propertyPath: m_Navigation.m_Mode
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7023611700039647470, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
+      propertyPath: m_Navigation.m_WrapAround
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8834756416189778032, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -879,6 +895,14 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 22100000, guid: 53b04cb3a3e99e9418c47f9a4cdaacb4, type: 2}
+    - target: {fileID: 7023611700039647470, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
+      propertyPath: m_Navigation.m_Mode
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7023611700039647470, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
+      propertyPath: m_Navigation.m_WrapAround
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8834756416189778032, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -1431,6 +1455,14 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 22100000, guid: 4dec1edadae1bce44bb6dfbe4a9c7e20, type: 2}
+    - target: {fileID: 7023611700039647470, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
+      propertyPath: m_Navigation.m_Mode
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7023611700039647470, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
+      propertyPath: m_Navigation.m_WrapAround
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8834756416189778032, guid: 019137c16e4d7ed43a3fd3b00860e484, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -2402,7 +2434,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8612255256553467143, guid: e4b712fe054dec04c8bfbd916fe05b34, type: 3}
       propertyPath: m_Size
-      value: 0.33139002
+      value: 0.33139
       objectReference: {fileID: 0}
     - target: {fileID: 8612255256553467143, guid: e4b712fe054dec04c8bfbd916fe05b34, type: 3}
       propertyPath: m_Value
