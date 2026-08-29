@@ -116,9 +116,9 @@ TextureImporter:
       name: NPC - Alex - Flirty_0
       rect:
         serializedVersion: 2
-        x: 1778
+        x: 1466
         y: 1119
-        width: 2458
+        width: 3140
         height: 3713
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
