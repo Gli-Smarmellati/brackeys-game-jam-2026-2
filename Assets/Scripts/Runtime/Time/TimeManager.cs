@@ -16,7 +16,7 @@ public class TimeManager : MonoBehaviour
     private void Awake()
     {
         ActionsLeft = MaxActions;
-        CurrentDay = 1;
+        CurrentDay = 0;
     }
 
     public void ResetTimeLeft()

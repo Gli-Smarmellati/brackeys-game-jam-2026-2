@@ -49,7 +49,7 @@ namespace Runtime.Teleport
 
         #region Public Methods
         // same shape as PlayerMovement.TryMoveTo so the nodes can just pass a callback
-        public bool TryTeleportTo(string waypointId, System.Action teleportFinishedCallback)
+        public bool TryTeleportTo(string waypointId, System.Action teleportFinishedCallback, bool useRotation = false)
         {
             if (IsTeleporting)
             {
@@ -64,21 +64,36 @@ namespace Runtime.Teleport
                 return false;
             }
 
-            _teleportCoroutine = StartCoroutine(TeleportCO(waypointId, teleportFinishedCallback));
+            _teleportCoroutine = StartCoroutine(TeleportCO(waypointId, useRotation, teleportFinishedCallback));
             return true;
         }
 
-        public void Teleport(string waypointId) => TryTeleportTo(waypointId, null);
+        public void Teleport(string waypointId, bool useRotation = false) => TryTeleportTo(waypointId, null, useRotation);
+
+        public void Instaport(string waypointId, bool useRotation = false)
+        {
+            if (!WaypointRegistry.TryGet(waypointId, out _))
+            {
+                Debug.LogWarning($"No waypoint found with id '{waypointId}'\n", this);
+                OnTeleportStateChange?.Invoke(TeleportState.Failed);
+                return;
+            }
+
+            OnTeleportStateChange?.Invoke(TeleportState.Started);
+
+            Teleporter.TryTeleport(transform, waypointId, useRotation);
+            OnTeleportStateChange?.Invoke(TeleportState.Moved);
+        }
         #endregion
 
         #region Private Methods
-        private IEnumerator TeleportCO(string waypointId, System.Action teleportFinishedCallback)
+        private IEnumerator TeleportCO(string waypointId, bool useRotation, System.Action teleportFinishedCallback)
         {
             OnTeleportStateChange?.Invoke(TeleportState.Started);
 
             yield return Fade(1f, 0f);
 
-            Teleporter.TryTeleport(transform, waypointId);
+            Teleporter.TryTeleport(transform, waypointId, useRotation);
             OnTeleportStateChange?.Invoke(TeleportState.Moved);
 
             yield return Fade(0f, 1f);

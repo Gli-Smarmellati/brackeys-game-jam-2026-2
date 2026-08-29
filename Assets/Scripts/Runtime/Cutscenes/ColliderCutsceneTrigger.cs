@@ -3,14 +3,24 @@ using Runtime.Cutscenes;
 
 public class ColliderCutsceneTrigger : MonoBehaviour
 {
-    [SerializeField] private CutsceneManager m_cutsceneManager;
+    #region Public Variables
+    [SerializeField] private string m_cutsceneId;
+    #endregion
 
+    #region Behaviour Callbacks
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (!other.CompareTag("Player"))
+            return;
+
+        if (!CutsceneManager.Singleton)
         {
-            m_cutsceneManager.PlayCutscene();
-            gameObject.SetActive(false); 
+            Debug.LogWarning("CutsceneManager is not initialized!\n", this);
+            return;
         }
+
+        CutsceneManager.Singleton.PlayCutscene(m_cutsceneId);
+        gameObject.SetActive(false);
     }
+    #endregion
 }

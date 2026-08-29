@@ -8,7 +8,7 @@ namespace Runtime.Teleport
     public static class Teleporter
     {
         #region Public Methods
-        public static bool TryTeleport(Transform target, string waypointId, bool matchRotation = true)
+        public static bool TryTeleport(Transform target, string waypointId, bool matchRotation = false)
         {
             if (!target)
                 return false;
@@ -19,31 +19,26 @@ namespace Runtime.Teleport
                 return false;
             }
 
-            // character controller overwrites position changes, so switch it off for the move
-            var hadController = target.TryGetComponent(out CharacterController controller) && controller.enabled;
-
-            if (hadController)
-                controller.enabled = false;
-
             target.position = waypoint.transform.position;
 
             if (matchRotation)
                 target.rotation = waypoint.transform.rotation;
-
-            if (hadController)
-                controller.enabled = true;
 
             // otherwise they keep whatever speed they had before
             if (target.TryGetComponent(out Rigidbody body))
             {
                 body.linearVelocity = Vector3.zero;
                 body.angularVelocity = Vector3.zero;
+
+                if (matchRotation)
+                    body.MoveRotation(waypoint.transform.rotation);
+                body.MovePosition(waypoint.transform.position);
             }
 
             return true;
         }
 
-        public static bool TryTeleport(GameObject target, string waypointId, bool matchRotation = true) =>
+        public static bool TryTeleport(GameObject target, string waypointId, bool matchRotation = false) =>
             target && TryTeleport(target.transform, waypointId, matchRotation);
         #endregion
     }

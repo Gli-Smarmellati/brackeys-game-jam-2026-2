@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Runtime.Core;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -139,6 +140,9 @@ namespace Runtime.Interaction
         #region Event Methods
         private void OnInteractInput(InputAction.CallbackContext context)
         {
+            if (GameManager.Singleton && GameManager.Singleton.State != GameState.Playing)
+                return;
+
             if (_focused == null || !_focused.CanInteract)
                 return;
 

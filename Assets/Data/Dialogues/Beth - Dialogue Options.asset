@@ -296,7 +296,7 @@ MonoBehaviour:
           m_fallbackValuePropertyName: 
           m_connectedLinksIds: []
           m_type: 1
-        m_dialogue: {fileID: 0}
+        m_dialogue: {fileID: 11400000, guid: e807165c9e6a18b4a9cb264d6ad55ba5, type: 2}
     - rid: 1011
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
