@@ -401,7 +401,11 @@ MonoBehaviour:
   m_SettingsPage: {fileID: 2251352607965028285}
   m_CreditsPage: {fileID: 7611412991124039233}
   m_GamePlayScene:
-    d_sceneAsset: {fileID: 102900000, guid: c90ec1f8bafe4494ab0053adf10521cd, type: 3}
+    d_sceneAsset: {fileID: 102900000, guid: 918625fe69bd03849bffb81c1baffb0f, type: 3}
+    m_scenePath: Assets/Scenes/10 Level Design.unity
+    m_sceneName: 10 Level Design
+  m_subScenes:
+  - d_sceneAsset: {fileID: 102900000, guid: c90ec1f8bafe4494ab0053adf10521cd, type: 3}
     m_scenePath: Assets/Scenes/02 Gameplay.unity
     m_sceneName: 02 Gameplay
 --- !u!1 &8160673264928635253

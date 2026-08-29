@@ -1,3 +1,4 @@
+using System.Linq;
 using Izinspector.Runtime.Types;
 using SmartUI.Runtime.UI;
 using SmartUI.Runtime.UI.Components;
@@ -23,6 +24,7 @@ namespace Runtime.UI
 
         [Header("Settings")]
         [SerializeField] private SceneReference m_GamePlayScene;
+        [SerializeField] private SceneReference[] m_subScenes;
         #endregion
 
         #region Private Variables
@@ -56,7 +58,7 @@ namespace Runtime.UI
         #endregion
 
         #region Event Methods
-        private void OnPlay(UiButton _) => UiLoadingScreen.Singleton.TryLoadScenes(m_GamePlayScene);
+        private void OnPlay(UiButton _) => UiLoadingScreen.Singleton.TryLoadScenes(m_GamePlayScene, sceneIds: m_subScenes.Select(s => s.Path));
 
         private void OnSettings(UiButton _) => m_SettingsPage.Show();
 
