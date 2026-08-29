@@ -62,6 +62,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2548779532351200051, guid: 77201223b389d7f47982ac107054614d, type: 3}
   m_PrefabInstance: {fileID: 332319184486700539}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &6470890726407473877 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6724325444080082734, guid: 77201223b389d7f47982ac107054614d, type: 3}
+  m_PrefabInstance: {fileID: 332319184486700539}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &395555353613573653
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -74,6 +79,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 11400000, guid: 67ce2ac8a74a8874b968551e387a4b5d, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 6470890726407473877}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Bathtub

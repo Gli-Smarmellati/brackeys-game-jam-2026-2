@@ -57,6 +57,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c1dee1a13f102d6438db9fdb6639258a, type: 3}
+--- !u!1 &2889248454216441083 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3310488462604933984, guid: c1dee1a13f102d6438db9fdb6639258a, type: 3}
+  m_PrefabInstance: {fileID: 426042746092013467}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &4856243570032438705 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5083803473426557482, guid: c1dee1a13f102d6438db9fdb6639258a, type: 3}
@@ -74,6 +79,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sleeping pills
       objectReference: {fileID: 0}
+    - target: {fileID: 5436103155749919836, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 2889248454216441083}
     - target: {fileID: 6681156799318970711, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
       propertyPath: m_ItemData
       value: 

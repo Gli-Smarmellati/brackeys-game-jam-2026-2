@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 11400000, guid: 55c70208f44d5ac4eb15473292edb01e, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 6673497000191344163}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Portrait (3-3)
@@ -129,5 +133,10 @@ PrefabInstance:
 --- !u!4 &805993429934352706 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8734405883146151658, guid: 65ad52f8846083d4cbb4b1cd14fb16fb, type: 3}
+  m_PrefabInstance: {fileID: 8221779747773550504}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6673497000191344163 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3351987878904279435, guid: 65ad52f8846083d4cbb4b1cd14fb16fb, type: 3}
   m_PrefabInstance: {fileID: 8221779747773550504}
   m_PrefabAsset: {fileID: 0}

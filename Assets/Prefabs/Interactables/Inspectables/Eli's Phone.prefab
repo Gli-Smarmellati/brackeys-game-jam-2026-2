@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 5704315279226689596}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Eli's Phone
@@ -141,5 +145,10 @@ PrefabInstance:
 --- !u!4 &2713072427554090496 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
+  m_PrefabInstance: {fileID: 7954166970439860173}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &5704315279226689596 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2399059817149081585, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
   m_PrefabInstance: {fileID: 7954166970439860173}
   m_PrefabAsset: {fileID: 0}

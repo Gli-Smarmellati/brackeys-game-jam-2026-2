@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Psychosis pills
       objectReference: {fileID: 0}
+    - target: {fileID: 5436103155749919836, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 4169316317900526119}
     - target: {fileID: 6681156799318970711, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
       propertyPath: m_ItemData
       value: 
@@ -129,5 +133,10 @@ PrefabInstance:
 --- !u!4 &6267308967542138 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2708505025298765673, guid: fb92c915000e84a42afcbb41946a2e20, type: 3}
+  m_PrefabInstance: {fileID: 2702387297851943443}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &4169316317900526119 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2043699594693277748, guid: fb92c915000e84a42afcbb41946a2e20, type: 3}
   m_PrefabInstance: {fileID: 2702387297851943443}
   m_PrefabAsset: {fileID: 0}

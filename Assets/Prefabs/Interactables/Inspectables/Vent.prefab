@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 8812795071722136549}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Vent
@@ -137,5 +141,10 @@ PrefabInstance:
 --- !u!4 &50418643673360148 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5503852769336296480, guid: 8c5884cd3f4f4dc4f89f889843fc3e9f, type: 3}
+  m_PrefabInstance: {fileID: 5535631562032423732}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8812795071722136549 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3936099892386955473, guid: 8c5884cd3f4f4dc4f89f889843fc3e9f, type: 3}
   m_PrefabInstance: {fileID: 5535631562032423732}
   m_PrefabAsset: {fileID: 0}

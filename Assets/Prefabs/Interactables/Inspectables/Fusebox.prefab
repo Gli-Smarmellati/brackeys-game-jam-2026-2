@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 7074819960380789423}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Fusebox
@@ -137,5 +141,10 @@ PrefabInstance:
 --- !u!4 &5086537115812929101 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2996560981428183727, guid: 292c9b3a0d5aa5440a97a1898eba9de7, type: 3}
+  m_PrefabInstance: {fileID: 7999218502479920354}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7074819960380789423 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 949170582704565837, guid: 292c9b3a0d5aa5440a97a1898eba9de7, type: 3}
   m_PrefabInstance: {fileID: 7999218502479920354}
   m_PrefabAsset: {fileID: 0}

@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Note
       value: 
       objectReference: {fileID: 11400000, guid: a41bac8c9bb96a44eaaeeea818f3be8b, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 7955267714053944592}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Envelope
@@ -129,5 +133,10 @@ PrefabInstance:
 --- !u!4 &5175645377149439435 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 148183715753643567, guid: 0affcf04826435549812e1dd08960230, type: 3}
+  m_PrefabInstance: {fileID: 5034428729797690340}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7955267714053944592 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3151160295503525620, guid: 0affcf04826435549812e1dd08960230, type: 3}
   m_PrefabInstance: {fileID: 5034428729797690340}
   m_PrefabAsset: {fileID: 0}

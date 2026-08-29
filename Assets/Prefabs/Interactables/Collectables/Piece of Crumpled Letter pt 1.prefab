@@ -57,6 +57,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 567da4c9b97b1a140ad13147188946a1, type: 3}
+--- !u!1 &7043572581538019128 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8407651037752068603, guid: 567da4c9b97b1a140ad13147188946a1, type: 3}
+  m_PrefabInstance: {fileID: 1518330877366058691}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7650684384028718738 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 9168907775386962001, guid: 567da4c9b97b1a140ad13147188946a1, type: 3}
@@ -74,6 +79,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Piece of Crumpled Letter pt 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5436103155749919836, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
+      propertyPath: m_Highlight
+      value: 
+      objectReference: {fileID: 7043572581538019128}
     - target: {fileID: 6681156799318970711, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
       propertyPath: m_ItemData
       value: 
