@@ -142,19 +142,24 @@ MonoBehaviour:
 
 '
         m_choiceMaker: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
+        m_clearVisitedChoices: 2
         m_choices:
         - <Uid>k__BackingField: not-a-party-person
           <Text>k__BackingField: Not really a party person?
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: studied-together
           <Text>k__BackingField: "I didn\u2019t realise we studied together in college."
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: how-meet
           <Text>k__BackingField: How did you meet Beth?
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: leave
           <Text>k__BackingField: <i>Leave the conversation</i>
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 1
     - rid: 1003
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:

@@ -143,19 +143,24 @@ MonoBehaviour:
 
 '
         m_choiceMaker: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
+        m_clearVisitedChoices: 2
         m_choices:
         - <Uid>k__BackingField: florist-business
           <Text>k__BackingField: "You\u2019ve been helping Beth\u2019s business?"
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: how-meet
           <Text>k__BackingField: How exactly did you meet Beth?
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: know-me
           <Text>k__BackingField: What has Beth told you about me?
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: leave
           <Text>k__BackingField: <i>Leave the conversation</i>
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 1
     - rid: 1003
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:

@@ -117,22 +117,28 @@ MonoBehaviour:
         m_speaker: {fileID: 11400000, guid: 91a1e86a8bc9ac2459896b61de4a9413, type: 2}
         m_prompt: Hey Sam, what's up?
         m_choiceMaker: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
+        m_clearVisitedChoices: 2
         m_choices:
         - <Uid>k__BackingField: florist-business
           <Text>k__BackingField: How is the florist business?
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: write
           <Text>k__BackingField: Do you still write?
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: eli-and-alex
           <Text>k__BackingField: You seem close with Eli and Alex
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: sorry
           <Text>k__BackingField: "Look, about me leaving\u2026"
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: leave
           <Text>k__BackingField: <i>Leave the conversation</i>
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 1
     - rid: 1003
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
