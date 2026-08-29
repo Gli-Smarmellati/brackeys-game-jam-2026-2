@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7844786736466018091}
   - component: {fileID: 1191526411877552551}
   - component: {fileID: 8541765946952098498}
+  - component: {fileID: 1156547988411551550}
   m_Layer: 5
   m_Name: Canvas - Dialogues
   m_TagString: Untagged
@@ -103,6 +104,21 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &1156547988411551550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4201571207688790643}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45f10f11c3274b8088680d2db12416c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Mode: 1
+  m_BusName: 
+  m_Snapshot: 1
 --- !u!1001 &8463092653356657606
 PrefabInstance:
   m_ObjectHideFlags: 0
