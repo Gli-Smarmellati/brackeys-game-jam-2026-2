@@ -433,11 +433,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UiPressPlayAudio2D
   m_Sfx:
     Guid:
-      Data1: 746282732
-      Data2: 1203372997
-      Data3: -1511154801
-      Data4: 1492335505
-    Path: event:/UI/Onion Button/Click
+      Data1: 1813153477
+      Data2: 1131435973
+      Data3: 1124656807
+      Data4: -1281427388
+    Path: event:/SFX/Click
 --- !u!114 &758761953022863851
 MonoBehaviour:
   m_ObjectHideFlags: 0

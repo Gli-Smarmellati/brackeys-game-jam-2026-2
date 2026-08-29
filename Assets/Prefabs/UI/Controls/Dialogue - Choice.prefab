@@ -602,6 +602,7 @@ GameObject:
   - component: {fileID: 1642929122909303040}
   - component: {fileID: 4600017452487694845}
   - component: {fileID: 4054987747125538022}
+  - component: {fileID: 8679481518052512353}
   m_Layer: 5
   m_Name: Dialogue - Choice
   m_TagString: Untagged
@@ -703,6 +704,26 @@ MonoBehaviour:
   m_ProgressBar: {fileID: 8191677854761724282}
   m_text: {fileID: 3465094295641766497}
   m_ProgressBarSpeed: 4
+  m_HighlightColor: {r: 0.23, g: 0.47, b: 0.73, a: 1}
   onChosen:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &8679481518052512353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5834593221793533139}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e214416137b66944491bd9f7c1d49ec5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Sfx:
+    Guid:
+      Data1: 1813153477
+      Data2: 1131435973
+      Data3: 1124656807
+      Data4: -1281427388
+    Path: event:/SFX/Click

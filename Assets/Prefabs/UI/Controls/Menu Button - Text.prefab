@@ -79,7 +79,7 @@ MonoBehaviour:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
     m_PressedTrigger: Pressed
-    m_SelectedTrigger: Selected
+    m_SelectedTrigger: Highlighted
     m_DisabledTrigger: Disabled
   m_Interactable: 1
   m_TargetGraphic: {fileID: 8834756416189778032}
@@ -120,11 +120,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UiPressPlayAudio2D
   m_Sfx:
     Guid:
-      Data1: 746282732
-      Data2: 1203372997
-      Data3: -1511154801
-      Data4: 1492335505
-    Path: event:/UI/Onion Button/Click
+      Data1: 1813153477
+      Data2: 1131435973
+      Data3: 1124656807
+      Data4: -1281427388
+    Path: event:/SFX/Click
 --- !u!114 &8873046989698241231
 MonoBehaviour:
   m_ObjectHideFlags: 0

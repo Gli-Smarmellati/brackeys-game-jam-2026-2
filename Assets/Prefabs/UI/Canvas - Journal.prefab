@@ -173,6 +173,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1883524316926518636}
   - component: {fileID: 2875517950564845228}
+  - component: {fileID: 5710484854726012159}
   m_Layer: 5
   m_Name: Page - Journal
   m_TagString: Untagged
@@ -220,6 +221,21 @@ MonoBehaviour:
   m_targetTab: 
   m_navBar: {fileID: 0}
   m_CloseButton: {fileID: 8830846714643639385}
+--- !u!114 &5710484854726012159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1416113281429786504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8830636753948018fefae3e1b62057c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Mode: 1
+  m_BusName: 
+  m_Snapshot: 1
 --- !u!1 &1798575582376654103
 GameObject:
   m_ObjectHideFlags: 0
