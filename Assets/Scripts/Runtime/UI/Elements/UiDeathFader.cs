@@ -78,7 +78,7 @@ namespace Runtime.UI.Elements
         #endregion
 
         #region Private Methods
-        private IEnumerator CutsceneCO(DeathDefinitionSO deathCause, NightDefinitionSO nextNight, bool isLastNight)
+        private IEnumerator CutsceneCO(DeathDefinitionSO deathCause, NightDefinitionSO nextNight, bool isLastNight, System.Action transitionEndedCallback)
         {
             m_NarrationText.text = deathCause.OutroText;
             m_NarrationGroup.alpha = 1;
@@ -95,6 +95,7 @@ namespace Runtime.UI.Elements
             if (isLastNight)
             {
                 GameManager.Singleton?.LoseGame("You were unable to resolve your killing before the fifth night, there are no more attempts left for you...");
+                transitionEndedCallback?.Invoke();
                 yield break;
             }
 
@@ -124,6 +125,8 @@ namespace Runtime.UI.Elements
             yield return new WaitUntil(() => _continue);
             m_continuePrompt.SetActive(false);
 
+            transitionEndedCallback?.Invoke();
+
             yield return FadeCO(m_FaderGroup, 0f);
         }
 
@@ -144,12 +147,12 @@ namespace Runtime.UI.Elements
         #endregion
 
         #region Event Methods
-        private void OnChangeNight(DeathDefinitionSO deathCause, NightDefinitionSO nextNight, bool isLastNight)
+        private void OnChangeNight(DeathDefinitionSO deathCause, NightDefinitionSO nextNight, bool isLastNight, System.Action transitionEndedCallback)
         {
             if (_cutsceneCoroutine != null)
                 StopCoroutine(_cutsceneCoroutine);
 
-            _cutsceneCoroutine = StartCoroutine(CutsceneCO(deathCause, nextNight, isLastNight));
+            _cutsceneCoroutine = StartCoroutine(CutsceneCO(deathCause, nextNight, isLastNight, transitionEndedCallback));
         }
         #endregion
     }
