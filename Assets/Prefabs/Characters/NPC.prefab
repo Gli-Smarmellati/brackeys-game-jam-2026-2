@@ -34,7 +34,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: -47.9}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1153584527001521481
@@ -192,6 +192,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Highlight: {fileID: 4179413456070003796}
   m_Priority: 1
+  onHighlightChanged:
+    m_PersistentCalls:
+      m_Calls: []
   m_Host: {fileID: 1334679162685664690}
   m_Interlocutor: {fileID: 2533513249519318024}
   onDialogueStarted:
@@ -364,7 +367,7 @@ Transform:
   m_GameObject: {fileID: 8101232051331872359}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0.023862688}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
