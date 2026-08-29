@@ -65,7 +65,8 @@ namespace Runtime.Doors
             if (m_Blocker)
                 m_Blocker.enabled = !open;
 
-            m_Animator.SetBool(AnimProp_IsOpen, open);
+            if (m_Animator)
+                m_Animator.SetBool(AnimProp_IsOpen, open);
         }
         #endregion
     }

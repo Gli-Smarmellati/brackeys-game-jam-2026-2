@@ -23,20 +23,21 @@ namespace Runtime.Cutscenes
 
             Debug.Log("DialogueStep: started\n", this);
 
-            var isDialogueOngoing = DialogueManager.TryBeginDialogue(m_dialogue, m_host);
-            if (!isDialogueOngoing)
+            bool isDialogueOngoing = true;
+            void OnDialogueEnding(DialogueHost host, DialogueSO dialogue) => isDialogueOngoing = false;
+            DialogueManager.OnDialogueEnding += OnDialogueEnding;
+
+            if (!DialogueManager.TryBeginDialogue(m_dialogue, m_host))
             {
+                DialogueManager.OnDialogueEnding -= OnDialogueEnding;
                 Debug.LogWarning("DialogueStep: Failed to begin dialogue\n", this);
                 yield break;
             }
 
-            DialogueManager.OnDialogueEnding += (host, dialogue) =>
-            {
-                isDialogueOngoing = false;
-            };
-
             while (isDialogueOngoing)
                 yield return null;
+
+            DialogueManager.OnDialogueEnding -= OnDialogueEnding;
 
             Debug.Log("DialogueStep: ended\n", this);
         }
