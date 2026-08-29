@@ -16,6 +16,7 @@ namespace Runtime.Nights
         [Header("Settings")]
         [SerializeField] private NightDefinitionSO[] m_nights;
         [SerializeField] private float m_beatDelay = 3.5f;
+        [SerializeField] private string m_respawnCutsceneId = "RESPAWN";
 
         public event NightEventHandler OnChangeNight;
         #endregion
@@ -68,7 +69,15 @@ namespace Runtime.Nights
 
         private void OnNightTransitionEnded()
         {
-            CutsceneManager.Singleton.PlayCutscene($"INTRO-{m_timeManager.CurrentDay}");
+            string introId = $"INTRO-{m_timeManager.CurrentDay}";
+
+            if (m_timeManager.CurrentDay <= 1)
+            {
+                CutsceneManager.Singleton.PlayCutscene(introId);
+                return;
+            }
+
+            CutsceneManager.Singleton.PlayCutscene(m_respawnCutsceneId, () => CutsceneManager.Singleton.PlayCutscene(introId));
         }
         #endregion
     }
