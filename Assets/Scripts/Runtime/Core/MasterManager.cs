@@ -11,6 +11,7 @@ namespace Runtime.Core
         [field: SerializeField] public TimeManager Time { get; private set; }
         [field: SerializeField] public ActionManager Actions { get; private set; }
         [field: SerializeField] public DeathResolver Deaths { get; private set; }
+        [field: SerializeField] public NightManager Nights { get; private set; }
         #endregion
 
         #region Private Variables
@@ -25,6 +26,7 @@ namespace Runtime.Core
             Time = GetComponentInChildren<TimeManager>();
             Actions = GetComponentInChildren<ActionManager>();
             Deaths = GetComponentInChildren<DeathResolver>();
+            Nights = GetComponentInChildren<NightManager>();
         }
         #endregion
 
