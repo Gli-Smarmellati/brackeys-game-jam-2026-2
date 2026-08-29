@@ -41,11 +41,14 @@ namespace Runtime.UI
             m_CreditsButton.onClickedEvent.AddListener(OnCredits);
             m_QuitButton.onClickedEvent.AddListener(OnQuit);
 
-            m_SettingsPage.Hide();
-            m_CreditsPage.Hide();
-
             m_SettingsPage.OnStateChanged += OnAnyPageStateChange;
             m_CreditsPage.OnStateChanged += OnAnyPageStateChange;
+        }
+
+        private void Start()
+        {
+            m_SettingsPage.Hide(false);
+            m_CreditsPage.Hide(false);
 
             EventSystem.current.SetSelectedGameObject(m_PlayButton.gameObject);
         }
