@@ -54,6 +54,7 @@ namespace Runtime.Cutscenes
         #region Private Methods
         private IEnumerator CutsceneSequence(Cutscene cutscene, System.Action cutsceneEndCallback = null)
         {
+            Debug.Log("Starting cutscene...\n", this);
             GameManager.Singleton?.StartCutscene();
 
             cutscene.gameObject.SetActive(true);
@@ -68,6 +69,7 @@ namespace Runtime.Cutscenes
 
             GameManager.Singleton?.EndCutscene();
             cutsceneEndCallback?.Invoke();
+            Debug.Log("...cutscene ending\n", this);
         }
         #endregion
     }

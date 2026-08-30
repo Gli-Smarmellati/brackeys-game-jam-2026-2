@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8015973290707131782}
   - component: {fileID: 5752863049823191598}
   - component: {fileID: 2460539081611725997}
-  - component: {fileID: -7026789974620954433}
+  - component: {fileID: 8560013666154044981}
   m_Layer: 0
   m_Name: SM_AspirinPills
   m_TagString: Untagged
@@ -62,8 +62,6 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -88,14 +86,12 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &-7026789974620954433
-MeshCollider:
+--- !u!65 &8560013666154044981
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -112,7 +108,6 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -2124927450121316394, guid: 04e6fdf0e57b6314d8fe260a1f055aae, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 0.02456045, y: 0.024560455, z: 0.038703028}
+  m_Center: {x: -0.00009680446, y: -0.00005906263, z: -0.00022942579}
