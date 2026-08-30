@@ -1,4 +1,5 @@
 using System.Collections;
+using Runtime.Audio;
 using Runtime.Core;
 using Runtime.Nights;
 using SmartUI.Runtime.UI.Components;
@@ -87,6 +88,7 @@ namespace Runtime.UI.Elements
             m_NarrationGroup.alpha = 1;
             // _textFxController.
 
+            DynamicMusicSceneController.Singleton.StopCurrentMusic(MasterManager.Singleton.Time.CurrentDay + 1);
             m_FaderGroup.blocksRaycasts = true;
             yield return FadeCO(m_FaderGroup, 1f);
 
@@ -129,6 +131,7 @@ namespace Runtime.UI.Elements
             yield return new WaitUntil(() => _continue);
             m_continuePrompt.SetActive(false);
 
+            DynamicMusicSceneController.Singleton.PlayProperMusic(MasterManager.Singleton.Time.CurrentDay);
             GameManager.Singleton?.EndCutscene();
             transitionEndedCallback?.Invoke();
 

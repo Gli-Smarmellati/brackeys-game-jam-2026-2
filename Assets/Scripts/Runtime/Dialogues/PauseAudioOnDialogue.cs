@@ -28,13 +28,13 @@ namespace Runtime.Dialogues
         private void OnEnable()
         {
             DialogueManager.OnDialogueStarting += OnDialogueStarting;
-            DialogueManager.OnDialogueEnding += OnDialogueEndinge;
+            DialogueManager.OnDialogueEnding += OnDialogueEnding;
         }
 
         private void OnDisable()
         {
             DialogueManager.OnDialogueStarting -= OnDialogueStarting;
-            DialogueManager.OnDialogueEnding -= OnDialogueEndinge;
+            DialogueManager.OnDialogueEnding -= OnDialogueEnding;
         }
         #endregion
 
@@ -47,7 +47,7 @@ namespace Runtime.Dialogues
         #region Event Methods
         private void OnDialogueStarting(DialogueHost host, DialogueSO instance) => AudioManager.Singleton?.SetSnapshot(m_Snapshot);
 
-        private void OnDialogueEndinge(DialogueHost host, DialogueSO instance) => AudioManager.Singleton?.SetSnapshot(Snapshot.None);
+        private void OnDialogueEnding(DialogueHost host, DialogueSO instance) => AudioManager.Singleton?.SetSnapshot(Snapshot.None);
         #endregion
     }
 }

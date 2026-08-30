@@ -7,14 +7,24 @@ namespace Runtime.Audio
     {
         #region Public Variables
         [SerializeField] private SoundTrack m_Track;
+        [SerializeField] private bool m_StopOnDestroy;
         #endregion
 
         #region Behaviour Callbacks
         private void Start() => ManageAudio();
+
+        private void OnDestroy()
+        {
+            if (!m_StopOnDestroy)
+                return;
+
+            MusicManager.Singleton?.RequestSoundtrack(SoundTrack.None);
+        }
         #endregion
-        
+
         #region Private Methods
-        private void ManageAudio() {
+        private void ManageAudio()
+        {
             if (MusicManager.Singleton)
                 MusicManager.Singleton.RequestSoundtrack(m_Track);
             else

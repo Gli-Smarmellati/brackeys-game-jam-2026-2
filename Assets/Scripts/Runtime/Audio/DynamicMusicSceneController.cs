@@ -1,14 +1,14 @@
-using System.Collections;
+using System;
 using System.Collections.Generic;
-using Runtime.Core;
+using Izinspector.Runtime.Types;
 using UnityEngine;
 
 namespace Runtime.Audio {
     [AddComponentMenu("Audio/Dynamic Music Scene Controller")]
-    public class DynamicMusicSceneController : MonoBehaviour
+    public class DynamicMusicSceneController : SingletonBehaviour<DynamicMusicSceneController>
     {
         #region Types
-        [System.Serializable]
+        [Serializable]
         private sealed class DailyTrack
         {
             [field: SerializeField] public int Day { get; set; }
@@ -17,47 +17,40 @@ namespace Runtime.Audio {
         #endregion
 
         #region Public Variables
+        [SerializeField] private bool m_AutoStart;
+
+        [Space]
         [SerializeField] private SoundTrack m_DefaultTrack;
         [SerializeField] private List<DailyTrack> m_DailyTracks = new();
         #endregion
 
-        #region Behaviour Callbacks
-        private IEnumerator Start()
+        #region Private Variables
+        private bool _willChangeTrack;
+        #endregion
+
+        #region Public Methods
+        public void StopCurrentMusic(int nextDay)
         {
-            PlayTrack(m_DefaultTrack);
-
-            yield return null;
-
-            while (!MasterManager.Singleton)
-                yield return null;
-
-            MasterManager.Singleton.Time.OnDayChanged += OnDayChanged;
-        }
-
-        private void OnDestroy() {
-            if (!MasterManager.Singleton)
+            var track = m_DailyTracks.FindLast(t => t.Day == nextDay);
+            if (track == null)
                 return;
 
-            MasterManager.Singleton.Time.OnDayChanged -= OnDayChanged;
+            MusicManager.Singleton?.RequestSoundtrack(SoundTrack.None);
+            _willChangeTrack = true;
         }
-        #endregion
 
-        #region Private Methods
-        private void PlayTrack(SoundTrack track)
+        public void PlayProperMusic(int day)
         {
-            if (MusicManager.Singleton)
-                MusicManager.Singleton.RequestSoundtrack(track);
-            else
-                Debug.LogWarning($"Couldn't start soundtrack '{track}'\n'{nameof(MusicManager)}' instance was not set\n", this);
-        }
-        #endregion
+            if (!_willChangeTrack)
+                return;
 
-        #region Event Methods
-        private void OnDayChanged(int totalDays, int currentDay, string actionDetail)
-        {
-            var track = m_DailyTracks.FindLast(t => t.Day <= currentDay);
+            _willChangeTrack = false;
+
+            var track = m_DailyTracks.FindLast(t => t.Day <= day);
             if (track != null)
-                PlayTrack(track.Track);
+                MusicManager.Singleton?.RequestSoundtrack(track.Track);
+            else if (LogWarning())
+                Debug.LogWarning($"No soundtrack found for day {day}\n", this);
         }
         #endregion
     }
