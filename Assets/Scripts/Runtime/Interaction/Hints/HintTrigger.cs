@@ -25,6 +25,11 @@ namespace Runtime.Interaction.Hints
             }
         }
 
-        public void HideHint() => HintManager.Instance.HideHint();
+        public void HideHint()
+        {
+            if (hintData == null || HintManager.Instance == null) return;
+
+            HintManager.Instance.HideHint();
+        }
     }
 }

@@ -11,7 +11,7 @@ PrefabInstance:
     - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Note
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 11400000, guid: a3cb62ac00727174fa4e9c535b2d3eb0, type: 2}
     - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Highlight
       value: 

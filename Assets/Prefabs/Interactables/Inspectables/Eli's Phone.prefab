@@ -11,11 +11,15 @@ PrefabInstance:
     - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Note
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 11400000, guid: cd5fe22717f17b945890460a894ed1c0, type: 2}
     - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Highlight
       value: 
       objectReference: {fileID: 6849040810097538122}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_ConditionalItem
+      value: 
+      objectReference: {fileID: 11400000, guid: c83e9c06cfb820541942f91c791ec137, type: 2}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Eli's Phone
@@ -61,9 +65,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7330009531661253035, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
+      propertyPath: hintData
+      value: 
+      objectReference: {fileID: 11400000, guid: 2beac173e555f9349b592491fcf86f34, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -94,11 +98,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
       propertyPath: m_LocalPosition.x
@@ -140,6 +148,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -176,15 +188,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: c7d15d0143c10ff4ea358ebbb12b74cd, type: 2}
     - target: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.0795
+      value: 2.0795
       objectReference: {fileID: 0}
     - target: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.6269144
+      value: 2.626914
       objectReference: {fileID: 0}
     - target: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1.0795
+      value: 2.0795
       objectReference: {fileID: 0}
     - target: {fileID: 5459528543752081869, guid: fe223d00220b2dc4eac95a7eafde5b46, type: 3}
       propertyPath: m_LocalPosition.x

@@ -10,12 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 21d8e1ea266840a18a9180e035a66cdc, type: 3}
-  m_Name: Picture Frame
+  m_Name: Evidence - Beth's Journal Pt 1
   m_EditorClassIdentifier: 
-  m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
-  m_ItemName: Picture Frame
-  m_ItemDescription: "[Beth]\u2019s graduation photos. \nShe\u2019s smiling widely
-    alongside [Eli] and [Alex]. \n<i>I wasn\u2019t able to make it to her graduation.
-    I still remember [how guilty I felt].</i>"
+  m_ItemIcon: {fileID: 21300000, guid: 7ef4ade5a6309264b816e27a9380892f, type: 3}
+  m_ItemName: Beth's Journal (1/4)
+  m_ItemDescription: 'This is [Beth]''s journal. It looks like the last page''s been
+    [torn].
+
+    <i>Maybe I can find the missing pieces somewhere...</i>'
   m_ItemType: 4
   m_IsPermanent: 1

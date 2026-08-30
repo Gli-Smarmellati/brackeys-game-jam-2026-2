@@ -19,3 +19,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8668cff9c344fcc448078e51c9370b08, type: 2}
   - {fileID: 11400000, guid: 8ce503ffeb1c14a439a9199f2c4278e9, type: 2}
   - {fileID: 11400000, guid: 2a2fc9dcce406c14dbff0de46cd24699, type: 2}
+  m_KeepItems: 1

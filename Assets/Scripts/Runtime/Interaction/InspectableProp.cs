@@ -11,6 +11,7 @@ namespace Runtime.Interaction
         #region Public Variables
         [Header("Settings")]
         [SerializeField] private ItemDataSO m_ConditionalItem;
+        [SerializeField] private bool m_invertCondition;
         [SerializeField] private ItemDataSO m_Note;
         [SerializeField] private bool m_InspectOnce = true;
 
@@ -28,7 +29,13 @@ namespace Runtime.Interaction
 
         protected override void OnInteract(IInteractor interactor)
         {
-            if (m_ConditionalItem && !interactor.Inventory.ContainsItem(m_ConditionalItem))
+            if (!m_Note)
+            {
+                Debug.LogWarning($"'{name}' has no Note assigned, is that intended?\n", this);
+                return;
+            }
+
+            if (m_ConditionalItem && (!interactor.Inventory.ContainsItem(m_ConditionalItem) ^ m_invertCondition))
                 return;
 
             if (!interactor.Notebook.TakeNote(m_Note))

@@ -26,8 +26,7 @@ namespace Runtime.Interaction
         #region Overrides
         protected override void OnInteract(IInteractor interactor)
         {
-            InventoryHolder inventory = interactor.Inventory;
-
+            var inventory = interactor.Inventory;
             if (inventory.ContainsItem(m_ItemObject.GetItemData()))
                 return;
 
@@ -41,6 +40,7 @@ namespace Runtime.Interaction
             masterManager.Time.SpendActions(1);
 
             m_ItemObject.Collect(inventory);
+            gameObject.SetActive(false);
         }
         #endregion
     }

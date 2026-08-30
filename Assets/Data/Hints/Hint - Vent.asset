@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1a481df975a8b4b4f98ce391aa8db031, type: 3}
-  m_Name: Vent_HintData
+  m_Name: Hint - Vent
   m_EditorClassIdentifier: 
   rules:
   - hintMessage: "The [vent] is sealed shut. \nIf only I had a [tool] that could

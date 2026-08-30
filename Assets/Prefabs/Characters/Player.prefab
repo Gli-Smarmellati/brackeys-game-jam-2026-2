@@ -169,8 +169,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d10d174b81644dabce54deb4a2853af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_AutoCrafters:
-  - {fileID: 11400000, guid: 781e53b3421b88d488ce5f01f748540c, type: 2}
+  m_AutoCrafters: []
   m_Items:
   - {fileID: 11400000, guid: 71ee0962dff61df449e20b07d1b76b31, type: 2}
   m_ItemObtainedNotification: '{0} was added to your inventory'
@@ -187,8 +186,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Inventory: {fileID: 1976387336987574608}
-  m_StartingNotes:
-  - {fileID: 11400000, guid: bd5da1f8dbf40194a9bdab6786b15634, type: 2}
+  m_StartingNotes: []
 --- !u!114 &809864170979266971
 MonoBehaviour:
   m_ObjectHideFlags: 0

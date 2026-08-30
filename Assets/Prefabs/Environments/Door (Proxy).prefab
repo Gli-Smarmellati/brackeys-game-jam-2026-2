@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5359076397341164725}
   - component: {fileID: 2478339662948175393}
   - component: {fileID: 6501547620527067651}
+  - component: {fileID: 3938967558293235091}
   m_Layer: 2
   m_Name: Door (Proxy)
   m_TagString: Untagged
@@ -71,6 +72,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Highlight: {fileID: 0}
   m_Priority: 0
+  onHighlightChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 3938967558293235091}
+        m_TargetAssemblyTypeName: Runtime.Interaction.Hints.HintTrigger, Assembly-CSharp
+        m_MethodName: ToggleHint
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_Door: {fileID: 5359076397341164725}
 --- !u!95 &6501547620527067651
 Animator:
@@ -94,6 +110,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3938967558293235091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1629489663787817221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7f2810d09d5e14f9616995873d61d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hintData: {fileID: 0}
 --- !u!1 &4578774560640678498
 GameObject:
   m_ObjectHideFlags: 0
