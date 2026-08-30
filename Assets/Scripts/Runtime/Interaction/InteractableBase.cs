@@ -1,4 +1,6 @@
 using System;
+using Runtime.Core;
+using Runtime.UI;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -18,13 +20,27 @@ namespace Runtime.Interaction
         public event Action<IInteractable> OnVanish;
         #endregion
 
+        #region Private Variables
+        private bool _wasActive;
+        #endregion
+
         #region Behaviour Callbacks
-        protected virtual void Awake() => SetHighlight(false);
+        protected virtual void Awake()
+        {
+            GameManager.OnGameStateChanged += OnGameStateChanged;
+            SetHighlight(false);
+            _wasActive = enabled;
+        }
 
         protected virtual void OnDisable()
         {
             Unfocus();
             OnVanish?.Invoke(this);
+        }
+
+        private void OnDestroy()
+        {
+            GameManager.OnGameStateChanged -= OnGameStateChanged;
         }
         #endregion
 
@@ -69,6 +85,22 @@ namespace Runtime.Interaction
         {
             if (m_Highlight)
                 m_Highlight.SetActive(value);
+        }
+        #endregion
+
+        #region Event Methods
+        private void OnGameStateChanged(GameState state, TutorialInfoSO tutorial)
+        {
+            switch (state)
+            {
+                case GameState.Playing:
+                    enabled = _wasActive;
+                    break;
+                default:
+                    _wasActive = enabled;
+                    enabled = false;
+                    break;
+            }
         }
         #endregion
     }

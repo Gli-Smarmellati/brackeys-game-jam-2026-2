@@ -37,9 +37,15 @@ namespace Runtime.Inventory
         /// <returns><b>True</b> if the note was successfully added, <b>false</b> otherwise.</returns>
         public bool TakeNote(ItemDataSO item)
         {
+            if (!item)
+            {
+                Debug.LogError($"Couldn't take note: item is not assigned\n", this);
+                return false;
+            }
+
             if (!item.IsOfType(ItemType.Note))
             {
-                Debug.LogWarning($"Couldn't take note: item is not of type {ItemType.Note}", this);
+                Debug.LogWarning($"Couldn't take note: item is not of type {ItemType.Note}\n", this);
                 return false;
             }
 

@@ -600,7 +600,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 28
+  m_SortingOrder: 2
   m_TargetDisplay: 0
 --- !u!114 &7773382749078622716
 MonoBehaviour:
@@ -2184,7 +2184,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 672164103974859453, guid: 1b0e08da1c8b2a340951ab15ac949a29, type: 3}
       propertyPath: m_Value
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 673590836000440788, guid: 1b0e08da1c8b2a340951ab15ac949a29, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2962,7 +2962,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1704266975302980211, guid: 6ae59bb37b36cc546afe4eaff9e5bdcb, type: 3}
       propertyPath: m_Value
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1705693501400703258, guid: 6ae59bb37b36cc546afe4eaff9e5bdcb, type: 3}
       propertyPath: m_AnchorMax.y

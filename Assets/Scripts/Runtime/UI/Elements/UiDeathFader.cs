@@ -49,6 +49,7 @@ namespace Runtime.UI.Elements
                 _continue = true;
             };
             m_FaderGroup.alpha = 0f;
+            m_FaderGroup.blocksRaycasts = false;
         }
 
         protected override void Start()
@@ -84,6 +85,7 @@ namespace Runtime.UI.Elements
             m_NarrationGroup.alpha = 1;
             // _textFxController.
 
+            m_FaderGroup.blocksRaycasts = true;
             yield return FadeCO(m_FaderGroup, 1f);
 
             // CONTINUE...
@@ -128,6 +130,7 @@ namespace Runtime.UI.Elements
             transitionEndedCallback?.Invoke();
 
             yield return FadeCO(m_FaderGroup, 0f);
+            m_FaderGroup.blocksRaycasts = false;
         }
 
         private IEnumerator FadeCO(CanvasGroup target, float alpha)
