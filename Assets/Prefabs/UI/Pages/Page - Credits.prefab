@@ -2973,6 +2973,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -16.2
       objectReference: {fileID: 0}
+    - target: {fileID: 1425703693388062824, guid: d69d78c9c64d59546868037516b68260, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 250
+      objectReference: {fileID: 0}
+    - target: {fileID: 1425703693388062824, guid: d69d78c9c64d59546868037516b68260, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -45
+      objectReference: {fileID: 0}
     - target: {fileID: 1598501819444084568, guid: d69d78c9c64d59546868037516b68260, type: 3}
       propertyPath: m_Size
       value: 0.33139
