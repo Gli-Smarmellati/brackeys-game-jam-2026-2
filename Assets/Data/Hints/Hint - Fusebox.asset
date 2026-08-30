@@ -13,10 +13,16 @@ MonoBehaviour:
   m_Name: Hint - Fusebox
   m_EditorClassIdentifier: 
   rules:
-  - hintMessage: "The [fusebox] has a standard keyhole. \nA traditional [key] should
-      be able to do the trick if I want to mess with it."
+  - hintMessage: I can use the [key] to open the [fusebox] and sabotage it, maybe
+      the killer won't get me in the dark...
     requiredItem: {fileID: 11400000, guid: 8dee14923669431478095b6fd15ff18f, type: 2}
-    mustHaveItem: 0
+    mustHaveItem: 1
     requiredFlag: {fileID: 0}
     expectedFlagState: 0
-  fallbackHintMessage: 
+  - hintMessage: "The [fusebox] has a standard keyhole. \nA traditional [key] should
+      be able to do the trick if I want to mess with it."
+    requiredItem: {fileID: 11400000, guid: c20413f3ff7afda408b20214c89d1f7c, type: 2}
+    mustHaveItem: 1
+    requiredFlag: {fileID: 0}
+    expectedFlagState: 0
+  fallbackHintMessage: This is the apartments [fusebox], better not touch it.

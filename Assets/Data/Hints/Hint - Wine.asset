@@ -16,7 +16,7 @@ MonoBehaviour:
   - hintMessage: Maybe I can give [Eli] some wine to get her [high] and lead her
       to tell me her phone's [password]?
     requiredItem: {fileID: 11400000, guid: c20413f3ff7afda408b20214c89d1f7c, type: 2}
-    mustHaveItem: 0
+    mustHaveItem: 1
     requiredFlag: {fileID: 0}
     expectedFlagState: 0
   fallbackHintMessage: I'm not a fan of wine, but...

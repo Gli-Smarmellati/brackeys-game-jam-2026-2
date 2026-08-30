@@ -25,7 +25,7 @@ namespace Runtime.Interaction
         #region Overrides
         protected override void OnInteract(IInteractor interactor)
         {
-            if (!interactor.Inventory.ContainsItem(m_ConditionalItem))
+            if (m_ConditionalItem && !interactor.Inventory.ContainsItem(m_ConditionalItem))
                 return;
 
             var inventory = interactor.Inventory;

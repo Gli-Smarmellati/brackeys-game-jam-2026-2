@@ -17,6 +17,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8947572681384453859}
     - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_ConditionalItem
+      value: 
+      objectReference: {fileID: 11400000, guid: 8dee14923669431478095b6fd15ff18f, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: onInspected.m_PersistentCalls.m_Calls.Array.size
       value: 0
       objectReference: {fileID: 0}

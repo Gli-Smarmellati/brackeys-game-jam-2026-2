@@ -244,7 +244,7 @@ namespace Runtime.Core
             if (State == GameState.Playing)
                 OpenJournal();
             else if (State == GameState.Journal)
-                ResumeGame();
+                CloseJournal();
         }
         #endregion
     }

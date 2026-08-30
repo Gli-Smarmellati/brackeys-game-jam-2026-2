@@ -45,6 +45,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_surviveSceneChanges: 0
-  <Severity>k__BackingField: 7
+  <Severity>k__BackingField: -1
   m_cutscenes: []
-  m_playOnStart: 
+  m_playOnStart: INTRO-0

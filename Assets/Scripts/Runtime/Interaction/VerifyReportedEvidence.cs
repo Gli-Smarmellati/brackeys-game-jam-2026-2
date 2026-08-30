@@ -37,7 +37,7 @@ namespace Runtime.Interaction
         #region Overrides
         protected override void OnInteract(IInteractor interactor)
         {
-            if (!interactor.Inventory.ContainsItem(m_ConditionItem))
+            if (m_ConditionItem && !interactor.Inventory.ContainsItem(m_ConditionItem))
                 return;
 
             foreach (var item in m_WinningEvidence)

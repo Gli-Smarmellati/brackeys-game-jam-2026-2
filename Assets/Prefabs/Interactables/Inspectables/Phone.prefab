@@ -86,6 +86,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   m_DialogueHost: {fileID: 3577514047703389384}
+  m_ConditionItem: {fileID: 11400000, guid: c20413f3ff7afda408b20214c89d1f7c, type: 2}
   m_WinningDialogue: {fileID: 11400000, guid: cf9f1c789c9bbbc478878a3e60fc09aa, type: 2}
   m_NotEnoughDialouge: {fileID: 11400000, guid: 58da9132356c84642ac3dee75cfb30a8, type: 2}
   m_WinningEvidence:
@@ -117,7 +118,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f7f2810d09d5e14f9616995873d61d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hintData: {fileID: 11400000, guid: 569dca5a516adcd4582c7b9592cc2041, type: 2}
+  hintData: {fileID: 11400000, guid: 2aa5fa425138fc243a0167b2d6d2d51e, type: 2}
 --- !u!114 &3577514047703389384
 MonoBehaviour:
   m_ObjectHideFlags: 0

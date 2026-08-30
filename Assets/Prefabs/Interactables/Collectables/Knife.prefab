@@ -124,6 +124,10 @@ PrefabInstance:
       propertyPath: m_Highlight
       value: 
       objectReference: {fileID: 2403871728736762358}
+    - target: {fileID: 5436103155749919836, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
+      propertyPath: m_ConditionalItem
+      value: 
+      objectReference: {fileID: 11400000, guid: c20413f3ff7afda408b20214c89d1f7c, type: 2}
     - target: {fileID: 6681156799318970711, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
       propertyPath: m_ItemData
       value: 
