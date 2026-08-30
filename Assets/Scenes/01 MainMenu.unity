@@ -589,6 +589,20 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2577203832812370996, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
+      propertyPath: m_text
+      value: 'Player Controller - NPCs
+
+        Interaction System
+
+        Time
+        & Dependancy System  - Props
+
+        Action System
+
+        UI - Dialogue
+        System - Audio'
+      objectReference: {fileID: 0}
     - target: {fileID: 2605282779336911271, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1329,6 +1343,18 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7132329847085003587, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
+      propertyPath: m_text
+      value: 'Daniela
+
+        Zombi
+
+        Donags
+
+        Kyle
+
+        Paolo'
+      objectReference: {fileID: 0}
     - target: {fileID: 7262469800653976075, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
       propertyPath: m_Name
       value: Canvas - Main Menu
@@ -1534,7 +1560,13 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 6361560100387618922, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
+    - {fileID: 1006713343826168294, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
+    - {fileID: 2393424678784119969, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
+    - {fileID: 5832592825599091502, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
+    - {fileID: 6616269710102907435, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
+    - {fileID: 1069480357104946585, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5603f5ac6d3819f43965c380417ad60e, type: 3}
