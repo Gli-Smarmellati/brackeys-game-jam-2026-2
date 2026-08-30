@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Note - Stabbed to Death
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 0}
-  m_ItemName: 
+  m_ItemName: Stabbed to Death
   m_ItemDescription: I have been [Stabbed] to death, but somehow I'm alive again...
   m_ItemType: 2
   m_IsPermanent: 1

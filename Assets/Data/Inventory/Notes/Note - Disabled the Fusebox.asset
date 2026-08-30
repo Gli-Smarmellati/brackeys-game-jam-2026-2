@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Note - Disabled the Fusebox
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 0}
-  m_ItemName: 
+  m_ItemName: Disabled the Fusebox
   m_ItemDescription: I have [disabled the fusebox], let's see if the killer can still
     get me...
   m_ItemType: 2

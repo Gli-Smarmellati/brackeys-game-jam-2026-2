@@ -51,18 +51,11 @@ namespace Runtime.Inventory
             return string.CompareOrdinal(m_ItemName, other.m_ItemName);
         }
 
-        public bool Equals(ItemDataSO other)
-        {
-            if (!other)
-                return false;
-
-            return string.Equals(m_ItemName, other.m_ItemName, StringComparison.Ordinal);
-        }
+        public bool Equals(ItemDataSO other) => ReferenceEquals(this, other);
 
         public override bool Equals(object obj) => Equals(obj as ItemDataSO);
 
-        // ReSharper disable NonReadonlyMemberInGetHashCode
-        public override int GetHashCode() => m_ItemName != null ? m_ItemName.GetHashCode() : 0;
+        public override int GetHashCode() => GetInstanceID();
         #endregion
 
         #region Public Methods

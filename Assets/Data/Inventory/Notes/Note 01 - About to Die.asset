@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Note 01 - About to Die
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: 863487ba0af13df4fb96bf883cd5c6f9, type: 3}
-  m_ItemName: Note
+  m_ItemName: About to Die
   m_ItemDescription: Somebody is trying to kill me, I'll be dead when the midnight
     comes!
   m_ItemType: 2
