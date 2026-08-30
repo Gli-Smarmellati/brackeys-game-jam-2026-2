@@ -171,9 +171,9 @@ namespace Runtime.Core
 
         public void StartCutscene()
         {
-            if (State != GameState.Playing)
+            if (State != GameState.Playing && State != GameState.Cutscene)
             {
-                if (LogWarning()) Debug.LogWarning("Couldn't start cutscene\nGame is not running\n", this);
+                if (LogWarning()) Debug.LogWarning("Couldn't start cutscene\nGame is not running nor it's in a cutscene\n", this);
                 return;
             }
 

@@ -81,6 +81,8 @@ namespace Runtime.UI.Elements
         #region Private Methods
         private IEnumerator CutsceneCO(DeathDefinitionSO deathCause, NightDefinitionSO nextNight, bool isLastNight, System.Action transitionEndedCallback)
         {
+            GameManager.Singleton.StartCutscene();
+
             m_NarrationText.text = deathCause.OutroText;
             m_NarrationGroup.alpha = 1;
             // _textFxController.
@@ -127,6 +129,7 @@ namespace Runtime.UI.Elements
             yield return new WaitUntil(() => _continue);
             m_continuePrompt.SetActive(false);
 
+            GameManager.Singleton?.EndCutscene();
             transitionEndedCallback?.Invoke();
 
             yield return FadeCO(m_FaderGroup, 0f);

@@ -1,6 +1,7 @@
 using BranchedDialogues.Runtime.Components;
 using BranchedDialogues.Runtime.Core;
 using Runtime.Core;
+using Runtime.Cutscenes;
 using Runtime.Inventory;
 using Runtime.Teleport;
 using Runtime.UI;
@@ -67,19 +68,8 @@ namespace Runtime.Player
                 case GameState.Playing:
                     Movement.AllowManualMovement = !DialogueManager.TryGetOngoingDialogue(out _);
                     break;
-                case GameState.Paused:
-                    Movement.AllowManualMovement = false;
-                    break;
-                case GameState.Journal:
-                    Movement.AllowManualMovement = false;
-                    break;
-                case GameState.Tutorial:
-                    Movement.AllowManualMovement = false;
-                    break;
-                case GameState.GameOver:
-                    Movement.AllowManualMovement = false;
-                    break;
                 default:
+                    Movement.AllowManualMovement = false;
                     return;
             }
         }
