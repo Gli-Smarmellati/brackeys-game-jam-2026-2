@@ -1,3 +1,4 @@
+using Runtime.Core;
 using UnityEngine;
 
 namespace Runtime.Inventory
@@ -8,6 +9,10 @@ namespace Runtime.Inventory
         #region Public Variables
         [Header("Settings")]
         [SerializeField] private ItemDataSO m_ItemData;
+        #endregion
+
+        #region Private Variables
+        private MasterManager masterManager;
         #endregion
 
         #region Public Methods
@@ -22,8 +27,15 @@ namespace Runtime.Inventory
                 return;
             }
 
+            masterManager.GetComponent<TimeManager>().SpendActions(1);
+
             Destroy(gameObject);
         }
         #endregion
+
+        private void Start()
+        {
+            masterManager = GameObject.FindGameObjectWithTag("MasterManager").GetComponent<MasterManager>();
+        }
     }
 }
