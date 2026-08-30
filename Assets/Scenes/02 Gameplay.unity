@@ -4419,11 +4419,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7050097298219638196, guid: 397b2538c7b6be745aeb49885a000176, type: 3}
       propertyPath: m_playOnStart
-      value: 
+      value: INTRO-0
       objectReference: {fileID: 0}
     - target: {fileID: 7050097298219638196, guid: 397b2538c7b6be745aeb49885a000176, type: 3}
       propertyPath: m_cutscenes.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7050097298219638196, guid: 397b2538c7b6be745aeb49885a000176, type: 3}
       propertyPath: 'm_cutscenes.Array.data[0]'
@@ -4440,7 +4440,7 @@ PrefabInstance:
     - target: {fileID: 7050097298219638196, guid: 397b2538c7b6be745aeb49885a000176, type: 3}
       propertyPath: 'm_cutscenes.Array.data[3]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 394638060}
     - target: {fileID: 7050097298219638196, guid: 397b2538c7b6be745aeb49885a000176, type: 3}
       propertyPath: 'm_cutscenes.Array.data[4]'
       value: 
