@@ -4,7 +4,6 @@ using SmartUI.Runtime.UI.Components;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
-using UnityEngine.UIElements;
 
 namespace Runtime.UI.Elements {
     [AddComponentMenu("UI/Elements/Slider Gamepad Helper (UI)")]
@@ -16,8 +15,8 @@ namespace Runtime.UI.Elements {
 
         [Header("Settings")]
         [SerializeField] private InputActionAsset m_Inputs;
-        [SerializeField] private float m_Sensitivity = 0.01f;
-        [SerializeField] private float m_Interval = 0.05f;
+        [SerializeField] private float m_Sensitivity = 0.05f;
+        [SerializeField] private float m_Interval = 0.1f;
 
         [Space]
         [SerializeField] private EventReference m_SoundFx;
@@ -48,9 +47,10 @@ namespace Runtime.UI.Elements {
         }
 
         protected override void OnDisable() {
+            base.OnDisable();
+
             _sliderValueAction.started -= OnSliderValue;
             _sliderValueAction.canceled -= OnSliderValue;
-            _sliderValueAction.Disable();
 
             StopAllCoroutines();
         }
@@ -65,12 +65,7 @@ namespace Runtime.UI.Elements {
             if (sel != m_Slider.gameObject)
                 yield break;
 
-            var input = _sliderValueAction.ReadValue<float>();
-            var scroll = input * m_Sensitivity;
-            var val = m_Slider.Value + scroll;
-            m_Slider.SetValue(val);
-            if (!m_SoundFx.IsNull)
-                RuntimeManager.PlayOneShot(m_SoundFx);
+            Step();
 
             yield return new WaitForSecondsRealtime(0.6f);
             var interval = new WaitForSecondsRealtime(m_Interval);
@@ -80,16 +75,23 @@ namespace Runtime.UI.Elements {
                 if (sel != m_Slider.gameObject)
                     yield break;
 
-                input = _sliderValueAction.ReadValue<float>();
-                scroll = input * m_Sensitivity;
-                val = m_Slider.Value + scroll;
-                m_Slider.SetValue(val);
-
-                if (!m_SoundFx.IsNull)
-                    RuntimeManager.PlayOneShot(m_SoundFx);
+                Step();
 
                 yield return interval;
             }
+        }
+
+        private void Step() {
+            float previous = m_Slider.Value;
+            float scroll = _sliderValueAction.ReadValue<float>() * m_Sensitivity;
+
+            m_Slider.SetValue(previous + scroll);
+
+            if (Mathf.Approximately(previous, m_Slider.Value))
+                return;
+
+            if (!m_SoundFx.IsNull)
+                RuntimeManager.PlayOneShot(m_SoundFx);
         }
         #endregion
 

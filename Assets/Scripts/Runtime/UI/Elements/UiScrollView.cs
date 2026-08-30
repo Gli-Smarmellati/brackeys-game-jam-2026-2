@@ -47,7 +47,6 @@ namespace Runtime.UI.Elements {
             if (_module.move != null && _module.move.action != null)
                 _module.move.action.performed += OnMoveInput;
 
-            Debug.Log($"Module: {_module.actionsAsset.name}\n", this);
             _scrollViewAction ??= _module.actionsAsset?.FindActionMap("UI")?.FindAction("ScrollView");
             if (_scrollViewAction == null)
                 return;
@@ -69,7 +68,7 @@ namespace Runtime.UI.Elements {
             if (contentHeight <= 0f)
                 return;
 
-            var normalizedDelta = _scrollInput / contentHeight;
+            var normalizedDelta = _scrollInput / contentHeight * Time.unscaledDeltaTime * 60f;
             _scrollRect.verticalNormalizedPosition = Mathf.Clamp01(_scrollRect.verticalNormalizedPosition + normalizedDelta * _scrollRect.scrollSensitivity);
         }
 

@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 8873046989698241231}
   - component: {fileID: 7475255861575831125}
   - component: {fileID: 2067659485426982224}
+  - component: {fileID: 7397928965549656078}
   m_Layer: 5
   m_Name: Menu Button - Text
   m_TagString: Untagged
@@ -180,6 +181,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7397928965549656078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5790295931457103274}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39f6ca3f95760fc4eb9ebdada1427d84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Selectable: {fileID: 7023611700039647470}
 --- !u!1 &7084939854771987998
 GameObject:
   m_ObjectHideFlags: 0
