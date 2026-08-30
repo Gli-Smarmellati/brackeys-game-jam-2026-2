@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6290764462501741086}
   - component: {fileID: 4321667173066634848}
   - component: {fileID: 3255458533634150464}
-  - component: {fileID: 3486726608281767546}
+  - component: {fileID: 282800946718776672}
   m_Layer: 0
   m_Name: SM_Knife
   m_TagString: Untagged
@@ -66,6 +66,9 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: c3282391635e1424a8da11064d63c1cf, type: 2}
+  - {fileID: 2100000, guid: c3282391635e1424a8da11064d63c1cf, type: 2}
+  - {fileID: 2100000, guid: 20e28f4fb52a2c449993d3d6369f0ac2, type: 2}
+  - {fileID: 2100000, guid: 20e28f4fb52a2c449993d3d6369f0ac2, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -87,8 +90,8 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3486726608281767546
-MeshCollider:
+--- !u!65 &282800946718776672
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -105,7 +108,6 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 6839793318100180886, guid: 32e068e8cdf49dd4d9b23855600f6d29, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 0.045964807, y: 0.21541835, z: 0.023045715}
+  m_Center: {x: -0.0030438146, y: -0.0012621284, z: 0.00021045608}

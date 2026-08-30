@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3761fb9d4b254baa9f9f83c169dc65a7, type: 3}
-  m_Name: 01 First Night - Intro
+  m_Name: 03 Any Night - Intro
   m_EditorClassIdentifier: 
   m_didInit: 1
   m_selectedLayerIndex: 0
@@ -30,7 +30,7 @@ MonoBehaviour:
   m_name: Base Layer
   m_subGraphs: []
   m_variables: []
-  <Uid>k__BackingField: night-01-intro
+  <Uid>k__BackingField: night-any-intro
   m_exposedVariables: []
   references:
     version: 2
@@ -175,8 +175,7 @@ MonoBehaviour:
           m_connectedLinksIds: []
           m_type: 1
         m_speaker: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
-        m_text: <i>What the f* just happened?\nThe stabbing... it felt real. I need
-          to figure out what's going on.</i>
+        m_text: <i>I got to find more evidence!</i>
     - rid: 1005
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
