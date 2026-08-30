@@ -13,7 +13,8 @@ namespace Runtime.Audio
         [InspectorName("No Music")] None = -1,
         [InspectorName("Menu OST")] OST_MENU = 0,
         [InspectorName("Main OST")] OST_01 = 1,
-        [InspectorName("Main OST Variant")] OST_01_ALT = 2,
+        [InspectorName("Main OST Hard")] OST_01_HARD = 2,
+        [InspectorName("Main OST Soft")] OST_01_SOFT = 3,
     }
     
     [System.Serializable]

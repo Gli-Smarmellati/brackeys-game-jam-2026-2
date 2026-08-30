@@ -5380,8 +5380,10 @@ MonoBehaviour:
   m_surviveSceneChanges: 0
   <Severity>k__BackingField: 7
   m_AutoStart: 0
-  m_DefaultTrack: 1
+  m_DefaultTrack: 3
   m_DailyTracks:
+  - <Day>k__BackingField: 1
+    <Track>k__BackingField: 1
   - <Day>k__BackingField: 3
     <Track>k__BackingField: 2
 --- !u!1 &1276632219

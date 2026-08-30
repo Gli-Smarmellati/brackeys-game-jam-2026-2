@@ -34,6 +34,7 @@ namespace BranchedDialogues.Runtime.UI {
             _camera = canvas.worldCamera ?? Camera.main;
 
             DialogueManager.OnChoiceRequested += OnChoice;
+            DialogueManager.OnChoiceDismiss += OnChoiceDismiss;
 
             gameObject.SetActive(false);
         }
@@ -51,6 +52,7 @@ namespace BranchedDialogues.Runtime.UI {
 
         protected override void OnDestroy() {
             DialogueManager.OnChoiceRequested -= OnChoice;
+            DialogueManager.OnChoiceDismiss -= OnChoiceDismiss;
         }
         #endregion
 
@@ -71,6 +73,8 @@ namespace BranchedDialogues.Runtime.UI {
             EventSystem.current.SetSelectedGameObject(m_choices[0].gameObject);
             gameObject.SetActive(true);
         }
+
+        private void OnChoiceDismiss(ISpeaker speaker) => OnProceed();
 
         private void OnProceed() {
             _target = null;

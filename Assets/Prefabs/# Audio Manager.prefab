@@ -63,6 +63,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_surviveSceneChanges: 0
   <Severity>k__BackingField: 7
+  m_AllowRestarting: 0
   m_MusicTracks:
   - <EventReference>k__BackingField:
       Guid:
@@ -88,3 +89,11 @@ MonoBehaviour:
         Data4: -1693038849
       Path: event:/Soundtracks/OST Gui Normal
     <MusicStatement>k__BackingField: 2
+  - <EventReference>k__BackingField:
+      Guid:
+        Data1: -964141177
+        Data2: 1226605612
+        Data3: -311715922
+        Data4: -1166883433
+      Path: event:/Soundtracks/OST Soft
+    <MusicStatement>k__BackingField: 3

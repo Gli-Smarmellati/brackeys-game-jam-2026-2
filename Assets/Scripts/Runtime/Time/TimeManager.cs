@@ -1,3 +1,4 @@
+using BranchedDialogues.Runtime.Core;
 using Izinspector.Runtime.PropertyAttributes.Filters;
 using UnityEngine;
 
@@ -51,6 +52,25 @@ public class TimeManager : MonoBehaviour
         }
     }
 
+    public void SpendActionsSilent(int actionsSpent)
+    {
+        var prevActions = ActionsLeft;
+        ActionsLeft -= actionsSpent;
+        OnActionsConsumed?.Invoke(prevActions, ActionsLeft);
+
+        if (ActionsLeft <= 0)
+            ActionsLeft = 0;
+
+        DialogueManager.OnDialogueStateChanged -= OnDialogueStateChanged;
+        DialogueManager.OnDialogueStateChanged += OnDialogueStateChanged;
+    }
+
+    public void RecoverSilentActions()
+    {
+        if (ActionsLeft <= 0)
+            OnActionsDepleted?.Invoke();
+    }
+
     public void AdvanceDay()
     {
         CurrentDay++;
@@ -61,6 +81,16 @@ public class TimeManager : MonoBehaviour
         actionManager.OnNewDay();
     }
 
+    private void OnDialogueStateChanged(bool entering)
+    {
+        if (entering)
+            return;
+
+        DialogueManager.OnDialogueStateChanged -= OnDialogueStateChanged;
+        RecoverSilentActions();
+    }
+
     [Button("Spend Action")]
     private void ConsumeAction_Internal() => SpendActions(1);
+
 }
