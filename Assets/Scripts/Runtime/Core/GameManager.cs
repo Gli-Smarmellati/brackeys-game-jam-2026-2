@@ -35,6 +35,8 @@ namespace Runtime.Core
         #region Private Variables
         private InputAction _pauseAction;
         private InputAction _openJournalAction;
+
+        private int _cutsceneDepth;
         #endregion
 
         #region Properties
@@ -196,6 +198,11 @@ namespace Runtime.Core
                 return;
             }
 
+            _cutsceneDepth++;
+
+            if (State == GameState.Cutscene)
+                return;
+
             State = GameState.Cutscene;
             if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
             OnGameStateChanged?.Invoke(State);
@@ -208,6 +215,11 @@ namespace Runtime.Core
                 if (LogWarning()) Debug.LogWarning("Couldn't end cutscene\nGame is not in a cutscene\n", this);
                 return;
             }
+
+            _cutsceneDepth = Mathf.Max(0, _cutsceneDepth - 1);
+
+            if (_cutsceneDepth > 0)
+                return;
 
             State = GameState.Playing;
             if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
