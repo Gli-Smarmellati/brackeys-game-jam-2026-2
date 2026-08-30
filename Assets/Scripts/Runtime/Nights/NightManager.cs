@@ -22,7 +22,7 @@ namespace Runtime.Nights
         #endregion
 
         #region Behaviour Callbacks
-        private void Start() => SolveNightChange();
+        // private void Start() => SolveNightChange();
 
         private void OnEnable()
         {
