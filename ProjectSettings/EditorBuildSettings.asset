@@ -17,6 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/10 Level Design.unity
     guid: 918625fe69bd03849bffb81c1baffb0f
+  - enabled: 1
+    path: Assets/Scenes/20 Winning Scene.unity
+    guid: 55f37a7cb7fbf4b4a97832bb3c5c6ea8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
