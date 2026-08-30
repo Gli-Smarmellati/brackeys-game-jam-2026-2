@@ -1,3 +1,4 @@
+using Runtime.Core;
 using Runtime.Inventory;
 using UnityEngine;
 using UnityEngine.Events;
@@ -19,6 +20,7 @@ namespace Runtime.Interaction
 
         #region Private Variables
         private bool _inspected;
+        private MasterManager _masterManager;
         #endregion
 
         #region Overrides
@@ -32,9 +34,16 @@ namespace Runtime.Interaction
             if (!interactor.Notebook.TakeNote(m_Note))
                 return;
 
+            _masterManager.GetComponent<TimeManager>().SpendActions(1);
+
             _inspected = true;
             onInspected?.Invoke();
         }
         #endregion
+
+        private void Start()
+        {
+            _masterManager = GameObject.FindGameObjectWithTag("MasterManager").GetComponent<MasterManager>();
+        }
     }
 }

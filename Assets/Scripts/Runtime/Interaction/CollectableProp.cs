@@ -1,3 +1,4 @@
+using Runtime.Core;
 using Runtime.Inventory;
 using UnityEngine;
 using UnityEngine.Events;
@@ -16,8 +17,14 @@ namespace Runtime.Interaction
         public UnityEvent onCollected;
         #endregion
 
+        private MasterManager masterManager;
+
         #region Behaviour Callbacks
         private void OnValidate() => m_ItemObject ??= GetComponent<ItemObject>();
+        private void Start()
+        {
+            masterManager = GameObject.FindGameObjectWithTag("MasterManager").GetComponent<MasterManager>();
+        }
         #endregion
 
         #region Overrides
@@ -29,6 +36,8 @@ namespace Runtime.Interaction
                 return;
 
             onCollected?.Invoke();
+
+            masterManager.GetComponent<TimeManager>().SpendActions(1);
 
             m_ItemObject.Collect(inventory);
         }
