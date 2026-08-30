@@ -13,6 +13,9 @@ namespace Runtime.Cutscenes
         [Header("Settings")]
         [SerializeField] private List<Cutscene> m_cutscenes = new();
         [SerializeField] private string m_playOnStart;
+#if UNITY_EDITOR
+        public bool skipCutscenes;
+#endif
         #endregion
 
         #region Behaviour Callbacks
@@ -42,6 +45,14 @@ namespace Runtime.Cutscenes
 
         public void PlayCutscene(string id, System.Action cutsceneEndCallback)
         {
+#if UNITY_EDITOR
+            if (skipCutscenes)
+            {
+                Debug.Log("Skipping cutscene\n", this);
+                return;
+            }
+#endif
+
             var cutscene = m_cutscenes.Find(c => c.name == id);
             if (!cutscene)
             {
