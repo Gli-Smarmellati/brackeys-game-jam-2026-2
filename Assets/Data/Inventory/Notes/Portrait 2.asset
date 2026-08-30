@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Portrait 2
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
-  m_ItemName: Wine
+  m_ItemName: Portrait of a Beach
   m_ItemDescription: A [portrait] of a beach.
   m_ItemType: 2
   m_IsPermanent: 1

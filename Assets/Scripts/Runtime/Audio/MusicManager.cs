@@ -11,7 +11,9 @@ namespace Runtime.Audio
     public enum SoundTrack
     {
         [InspectorName("No Music")] None = -1,
-        [InspectorName("Main OST")] OST_01 = 0,
+        [InspectorName("Menu OST")] OST_MENU = 0,
+        [InspectorName("Main OST")] OST_01 = 1,
+        [InspectorName("Main OST Variant")] OST_01_ALT = 2,
     }
     
     [System.Serializable]
@@ -27,7 +29,12 @@ namespace Runtime.Audio
     {
         #region Public Variables
         [Header("Music Tracks")]
+        [SerializeField] private bool m_AllowRestarting;
         [SerializeField] private List<MusicTrack> m_MusicTracks;
+        #endregion
+
+        #region Private Variables
+        private SoundTrack _currentSoundTrack = SoundTrack.None;
         #endregion
 
         #region Public Methods
@@ -37,6 +44,9 @@ namespace Runtime.Audio
         #region Private Methods
         private void ChangeSoundtrack(SoundTrack soundTrack)
         {
+            if (soundTrack == _currentSoundTrack && !m_AllowRestarting)
+                return;
+
             foreach (var music in m_MusicTracks)
             {
                 if (music.MusicStatement == soundTrack)
@@ -47,6 +57,8 @@ namespace Runtime.Audio
 
                 StopPlayback(ref music.MusicInstance);
             }
+
+            _currentSoundTrack = soundTrack;
         }
 
         private static bool IsPlaying(ref EventInstance instance)

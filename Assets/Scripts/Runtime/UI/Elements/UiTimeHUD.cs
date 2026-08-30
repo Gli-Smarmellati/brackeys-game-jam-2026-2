@@ -18,6 +18,7 @@ namespace Runtime.UI.Elements
 
         [Header("Settings")]
         [SerializeField, Range(0, 24f)] private float m_StartingTime = 21.5f;
+        [SerializeField] private bool m_CountdownMode = true;
         #endregion
 
         #region Private Variables
@@ -74,9 +75,7 @@ namespace Runtime.UI.Elements
         private void RefreshTimeText()
         {
             var time = System.DateTime.MinValue.Add(System.TimeSpan.FromHours(_currentTime));
-            m_TimeText.text = $"{time:hh:mm tt} - {AddOrdinal(_currentDay)} Day";
-
-            Debug.Log("Time Updated: " + m_TimeText.text);
+            m_TimeText.text = $"{time:hh:mm tt} - {(m_CountdownMode ? RemainingDays(_currentDay) : AddOrdinal(_currentDay) + " Day")}";
         }
 
         public static string AddOrdinal(int num)
@@ -103,6 +102,8 @@ namespace Runtime.UI.Elements
                     return num + "th";
             }
         }
+
+        public static string RemainingDays(int num) => num > 1 ? $"{num} Days Left" : $"{num} Day Left";
         #endregion
 
         #region Event Methods
@@ -114,10 +115,10 @@ namespace Runtime.UI.Elements
             RefreshTimeText();
         }
 
-        private void OnDayChanged(int prevDay, int currentDay, string actionDetail)
+        private void OnDayChanged(int totalDays, int currentDay, string actionDetail)
         {
             _currentTime = m_StartingTime;
-            _currentDay  = currentDay;
+            _currentDay = m_CountdownMode ? (totalDays - currentDay) : currentDay;
             RefreshTimeText();
         }
         #endregion

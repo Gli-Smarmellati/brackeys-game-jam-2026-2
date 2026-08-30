@@ -12,7 +12,7 @@ namespace Runtime.UI.Pages
     {
         #region Public Variables
         [Header("References")]
-        [SerializeField] private UiButton m_RetryButton;
+        // [SerializeField] private UiButton m_RetryButton;
         [SerializeField] private UiButton m_MenuButton;
 
         [Space]
@@ -27,7 +27,7 @@ namespace Runtime.UI.Pages
         {
             base.Awake();
 
-            m_RetryButton.OnClicked += OnRetry;
+            // m_RetryButton.OnClicked += OnRetry;
             m_MenuButton.OnClicked += OnBackToMenu;
 
             GameManager.OnGameEnd += OnGameLost;
@@ -43,7 +43,7 @@ namespace Runtime.UI.Pages
         #endregion
 
         #region Event Methods
-        private void OnRetry(UiButton caller) => UiLoadingScreen.Singleton.TryLoadScenes(gameObject.scene.name);
+        // private void OnRetry(UiButton caller) => UiLoadingScreen.Singleton.TryLoadScenes(gameObject.scene.name);
 
         private void OnBackToMenu(UiButton caller) => UiLoadingScreen.Singleton.TryLoadScenes(m_MainMenuScene);
 

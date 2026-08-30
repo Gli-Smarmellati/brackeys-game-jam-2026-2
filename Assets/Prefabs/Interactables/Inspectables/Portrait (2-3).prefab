@@ -28,14 +28,6 @@ PrefabInstance:
       propertyPath: m_Highlight
       value: 
       objectReference: {fileID: 8428800692481555222}
-    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
-      propertyPath: m_ConditionalItem
-      value: 
-      objectReference: {fileID: 11400000, guid: 324bb580029342e4690e68f01beaf569, type: 2}
-    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
-      propertyPath: m_invertCondition
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Portrait (2-3)

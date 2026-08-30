@@ -2,6 +2,7 @@ using Izinspector.Runtime.PropertyAttributes.Filters;
 using UnityEngine;
 
 public delegate void ActionConsumptionEventHandler(int prevActions, int currentActions, string actionDetail = null);
+public delegate void DayChangeEventHandler(int totalDays, int currentDay, string actionDetail = null);
 
 public class TimeManager : MonoBehaviour
 {
@@ -15,7 +16,7 @@ public class TimeManager : MonoBehaviour
     // NightManager hooks this to run the death + loop - Donags
     public event System.Action OnActionsDepleted;
     public event ActionConsumptionEventHandler OnActionsConsumed;
-    public event ActionConsumptionEventHandler OnDayChanged;
+    public event DayChangeEventHandler OnDayChanged;
 
     private void Awake()
     {
@@ -26,7 +27,7 @@ public class TimeManager : MonoBehaviour
     private void Start()
     {
         OnActionsConsumed?.Invoke(ActionsLeft, ActionsLeft);
-        OnDayChanged?.Invoke(CurrentDay, CurrentDay);
+        OnDayChanged?.Invoke(MaxDays, CurrentDay);
     }
 
     public void ResetTimeLeft()
@@ -52,9 +53,8 @@ public class TimeManager : MonoBehaviour
 
     public void AdvanceDay()
     {
-        var prevDay = CurrentDay;
         CurrentDay++;
-        OnDayChanged?.Invoke(prevDay, CurrentDay);
+        OnDayChanged?.Invoke(MaxDays, CurrentDay);
         Debug.Log("TimeManager starting new day, new CurrentDay: " + CurrentDay);
 
         ResetTimeLeft();
