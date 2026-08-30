@@ -11,6 +11,7 @@ namespace Runtime.Interaction
     {
         #region Public Variables
         [Header("References")]
+        [SerializeField] private ItemDataSO m_ConditionalItem;
         [SerializeField] private ItemObject m_ItemObject;
 
         [Space]
@@ -24,6 +25,9 @@ namespace Runtime.Interaction
         #region Overrides
         protected override void OnInteract(IInteractor interactor)
         {
+            if (!interactor.Inventory.ContainsItem(m_ConditionalItem))
+                return;
+
             var inventory = interactor.Inventory;
             if (inventory.ContainsItem(m_ItemObject.GetItemData()))
                 return;

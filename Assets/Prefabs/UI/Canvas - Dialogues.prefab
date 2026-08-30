@@ -127,6 +127,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 4156990192278512114}
     m_Modifications:
+    - target: {fileID: 50059729810605663, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 50059729810605663, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 50059729810605663, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 50059729810605663, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 50059729810605663, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 50059729810605663, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1078387155006852083, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
       propertyPath: m_Name
       value: Page - Dialogue Player
@@ -203,6 +227,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3123243266700704644, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4773147789642538956, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4826649233683336499, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -273,6 +305,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5395104797004577436, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5434929755289434835, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5434929755289434835, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5614539622364391977, guid: 5c90fc3b58c617d41a8a02e53168a384, type: 3}

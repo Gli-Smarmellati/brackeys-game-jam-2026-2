@@ -1760,7 +1760,7 @@ MonoBehaviour:
           m_connectedLinksIds: []
           m_type: 1
         m_speaker: {fileID: 11400000, guid: aa45acdbacfdb964581125c7dc7c764d, type: 2}
-        m_text: Not [for now], maybe if I feel sicker I'l take one...
+        m_text: '[Not for now], maybe if I feel sicker I''l take one...'
     - rid: 1065
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:

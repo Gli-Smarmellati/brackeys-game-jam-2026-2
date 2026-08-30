@@ -99,19 +99,21 @@ namespace Runtime.Core
             }
 
             State = GameState.Paused;
+            if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
             OnGameStateChanged?.Invoke(State);
             Time.timeScale = 0;
         }
 
         public void ResumeGame()
         {
-            if (State == GameState.Playing)
+            if (State != GameState.Paused)
             {
                 if (LogWarning()) Debug.LogWarning("Couldn't resume the game\nGame is not paused\n", this);
                 return;
             }
 
             State = GameState.Playing;
+            if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
             OnGameStateChanged?.Invoke(State);
             Time.timeScale = 1;
         }
@@ -125,6 +127,20 @@ namespace Runtime.Core
             }
 
             State = GameState.Journal;
+            if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
+            OnGameStateChanged?.Invoke(State);
+        }
+
+        public void CloseJournal()
+        {
+            if (State != GameState.Journal)
+            {
+                if (LogWarning()) Debug.LogWarning("Couldn't close journal\nGame is not in journal mode\n", this);
+                return;
+            }
+
+            State = GameState.Playing;
+            if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
             OnGameStateChanged?.Invoke(State);
         }
 
@@ -137,6 +153,7 @@ namespace Runtime.Core
             }
 
             State = GameState.Tutorial;
+            if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
             OnGameStateChanged?.Invoke(State, tutorial);
             Time.timeScale = 0;
         }
@@ -151,6 +168,7 @@ namespace Runtime.Core
 
             State = GameState.GameOver;
             OnGameEnd?.Invoke($"{reason}\n\nDo you wish to try again?");
+            if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
             OnGameStateChanged?.Invoke(State);
             Time.timeScale = 0;
         }
@@ -165,6 +183,7 @@ namespace Runtime.Core
 
             State = GameState.GameOver;
             OnGameEnd?.Invoke($"{reason}\n\nThanks for playing!");
+            if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
             OnGameStateChanged?.Invoke(State);
             Time.timeScale = 0;
         }
@@ -178,6 +197,7 @@ namespace Runtime.Core
             }
 
             State = GameState.Cutscene;
+            if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
             OnGameStateChanged?.Invoke(State);
         }
 
@@ -190,6 +210,7 @@ namespace Runtime.Core
             }
 
             State = GameState.Playing;
+            if (LogInfo()) Debug.Log($"GameManager changed to {State}\n");
             OnGameStateChanged?.Invoke(State);
         }
         #endregion

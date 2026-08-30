@@ -14,6 +14,9 @@ namespace Runtime.Interaction
         [SerializeField] private DialogueHost m_DialogueHost;
 
         [Header("Settings")]
+        [SerializeField] private ItemDataSO m_ConditionItem;
+
+        [Space]
         [SerializeField] private DialogueSO m_WinningDialogue;
         [SerializeField] private DialogueSO m_NotEnoughDialouge;
 
@@ -34,6 +37,9 @@ namespace Runtime.Interaction
         #region Overrides
         protected override void OnInteract(IInteractor interactor)
         {
+            if (!interactor.Inventory.ContainsItem(m_ConditionItem))
+                return;
+
             foreach (var item in m_WinningEvidence)
             {
                 if (!interactor.Inventory.ContainsItem(item))

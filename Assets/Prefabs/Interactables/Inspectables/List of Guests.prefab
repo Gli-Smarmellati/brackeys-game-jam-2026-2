@@ -82,6 +82,10 @@ PrefabInstance:
       propertyPath: m_ConditionalItem
       value: 
       objectReference: {fileID: 11400000, guid: fb792bb263cc3774f8b53c673f1d820a, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_invertCondition
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: List of Guests

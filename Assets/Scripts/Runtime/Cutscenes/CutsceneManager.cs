@@ -40,7 +40,7 @@ namespace Runtime.Cutscenes
         #region Public Methods
         public void PlayCutscene(string id) => PlayCutscene(id, null);
 
-        public void PlayCutscene(string id, System.Action cutsceneEndCallback = null)
+        public void PlayCutscene(string id, System.Action cutsceneEndCallback)
         {
             var cutscene = m_cutscenes.Find(c => c.name == id);
             if (!cutscene)
@@ -56,6 +56,12 @@ namespace Runtime.Cutscenes
         #region Private Methods
         private IEnumerator CutsceneSequence(Cutscene cutscene, System.Action cutsceneEndCallback = null)
         {
+            while (!GameManager.Singleton)
+            {
+                Debug.Log("CutsceneManger is waiting for GameManager to initialize...\n", this);
+                yield return null;
+            }
+
             Debug.Log("Starting cutscene...\n", this);
             GameManager.Singleton?.StartCutscene();
 

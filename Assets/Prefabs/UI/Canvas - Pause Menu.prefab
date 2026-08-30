@@ -842,14 +842,6 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -2
       objectReference: {fileID: 0}
-    - target: {fileID: 9109031292250981013, guid: b4ab803ee197131479a2644d4234493b, type: 3}
-      propertyPath: m_MainMenuScene.m_sceneName
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 9109031292250981013, guid: b4ab803ee197131479a2644d4234493b, type: 3}
-      propertyPath: m_MainMenuScene.m_scenePath
-      value: 
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

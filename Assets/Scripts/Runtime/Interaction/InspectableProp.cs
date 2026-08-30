@@ -38,7 +38,10 @@ namespace Runtime.Interaction
                 return;
 
             if (!interactor.Notebook.TakeNote(m_Note))
-                return;
+            {
+                if (!interactor.Inventory.TryAddItem(m_Note))
+                    return;
+            }
 
             MasterManager.Singleton.Time.SpendActions(1);
 

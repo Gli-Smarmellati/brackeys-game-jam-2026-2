@@ -41,7 +41,7 @@ namespace Runtime.UI {
             if (isVisible)
                 return;
 
-            GameManager.Singleton.ResumeGame();
+            GameManager.Singleton.CloseJournal();
         }
         #endregion
     }

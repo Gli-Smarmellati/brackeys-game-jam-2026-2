@@ -4,6 +4,7 @@ using SmartUI.Runtime.UI;
 using SmartUI.Runtime.UI.Components;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.SceneManagement;
 
 namespace Runtime.UI.Pages
 {
@@ -46,7 +47,15 @@ namespace Runtime.UI.Pages
 
         private void OnBackToMenu(UiButton caller) => UiLoadingScreen.Singleton?.TryLoadScenes(m_MainMenuScene);
 
-        private void OnRestart(UiButton caller) => UiLoadingScreen.Singleton?.TryLoadScenes(GameManager.Singleton.gameObject.scene.path);
+        private void OnRestart(UiButton caller)
+        {
+            var subScenes = new string[SceneManager.sceneCount];
+            for (var i = 0; i < subScenes.Length; i++)
+                subScenes[i] = SceneManager.GetSceneAt(i).path;
+
+            Debug.Log($"Loading:\n- {string.Join("\n- ", subScenes)}\n", this);
+            UiLoadingScreen.Singleton?.TryLoadScenes(subScenes[0], null, false, subScenes[1..]);
+        }
 
         private void OnQuit(UiButton caller)
         {

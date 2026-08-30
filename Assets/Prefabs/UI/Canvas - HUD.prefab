@@ -362,6 +362,7 @@ GameObject:
   - component: {fileID: 377661909390063080}
   - component: {fileID: 437967375627431803}
   - component: {fileID: 2128359077198996233}
+  - component: {fileID: 4810157600144159955}
   m_Layer: 5
   m_Name: Panel - Time
   m_TagString: Untagged
@@ -453,6 +454,18 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!225 &4810157600144159955
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1986776218335602288}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
 --- !u!1 &1994238285528466526
 GameObject:
   m_ObjectHideFlags: 0
@@ -1238,8 +1251,8 @@ CanvasGroup:
   m_GameObject: {fileID: 6953113744675871582}
   m_Enabled: 1
   m_Alpha: 1
-  m_Interactable: 1
-  m_BlocksRaycasts: 1
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
   m_IgnoreParentGroups: 0
 --- !u!114 &7762207115176992948
 MonoBehaviour:
