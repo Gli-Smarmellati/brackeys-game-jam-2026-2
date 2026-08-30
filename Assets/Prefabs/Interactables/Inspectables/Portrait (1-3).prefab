@@ -16,6 +16,14 @@ PrefabInstance:
       propertyPath: m_Highlight
       value: 
       objectReference: {fileID: 5360752646304256789}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_ConditionalItem
+      value: 
+      objectReference: {fileID: 11400000, guid: f807259f9f937fa449f7dbc15e34bcd9, type: 2}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_invertCondition
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Portrait (1-3)
@@ -60,6 +68,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7330009531661253035, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: hintData
+      value: 
+      objectReference: {fileID: 11400000, guid: deed11f770d0af54884b97e3e3de0955, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:

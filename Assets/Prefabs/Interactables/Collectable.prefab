@@ -85,7 +85,19 @@ MonoBehaviour:
   m_Priority: 0
   onHighlightChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 698314756251140729}
+        m_TargetAssemblyTypeName: Runtime.Interaction.Hints.HintTrigger, Assembly-CSharp
+        m_MethodName: ToggleHint
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_ItemObject: {fileID: 6681156799318970711}
   onCollected:
     m_PersistentCalls:
@@ -97,7 +109,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3673813543816988463}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6f7f2810d09d5e14f9616995873d61d4, type: 3}
   m_Name: 

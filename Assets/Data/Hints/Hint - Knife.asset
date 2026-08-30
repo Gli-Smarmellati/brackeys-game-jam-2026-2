@@ -10,14 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1a481df975a8b4b4f98ce391aa8db031, type: 3}
-  m_Name: BethPC_HintData
+  m_Name: Hint - Knife
   m_EditorClassIdentifier: 
   rules:
-  - hintMessage: I think I could try inserting [Beht's florist business name]...
-    requiredItem: {fileID: 11400000, guid: 4a04bcd92c373c14f89113779f8f858b, type: 2}
+  - hintMessage: Maybe if I take the [knife], the killer won't be able to stab me
+      with it...
+    requiredItem: {fileID: 11400000, guid: c20413f3ff7afda408b20214c89d1f7c, type: 2}
     mustHaveItem: 1
     requiredFlag: {fileID: 0}
     expectedFlagState: 0
-  fallbackHintMessage: "[Beth]\u2019s PC. \nShe used to always talk about how it
-    was an exclusive custom build. It was her prized possession during college. \nI
-    need a [password] to get in, maybe I could figure it out by [talking to Beth]?"
+  fallbackHintMessage: Wow, this [knife] it's pretty big.

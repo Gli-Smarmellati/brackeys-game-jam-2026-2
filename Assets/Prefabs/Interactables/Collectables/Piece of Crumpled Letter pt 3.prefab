@@ -75,6 +75,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 698314756251140729, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
+      propertyPath: hintData
+      value: 
+      objectReference: {fileID: 11400000, guid: 2b488902412d99c4b8dd39b43763139b, type: 2}
     - target: {fileID: 3673813543816988463, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
       propertyPath: m_Name
       value: Piece of Crumpled Letter pt 3

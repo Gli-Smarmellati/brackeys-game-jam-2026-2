@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a481df975a8b4b4f98ce391aa8db031, type: 3}
+  m_Name: Hint - Beth's PC
+  m_EditorClassIdentifier: 
+  rules:
+  - hintMessage: I think I could try inserting [Beht's florist business name]...
+    requiredItem: {fileID: 11400000, guid: 4a04bcd92c373c14f89113779f8f858b, type: 2}
+    mustHaveItem: 1
+    requiredFlag: {fileID: 0}
+    expectedFlagState: 0
+  fallbackHintMessage: "[Beth]\u2019s PC. \nShe used to always talk about how it
+    was an exclusive custom build. It was her prized possession during college. \nI
+    need a [password] to get in, maybe I could figure it out by [talking to Beth]?"

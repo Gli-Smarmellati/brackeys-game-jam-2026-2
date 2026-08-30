@@ -1269,6 +1269,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 6f501ed6953641f49ba0549c848f7106, type: 2}
     - target: {fileID: -72895911543625661, guid: 4b3f4ffa9e9342f489a83202efd25ee6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -72895911543625661, guid: 4b3f4ffa9e9342f489a83202efd25ee6, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -3998,6 +4002,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Door (Proxy) (Bathroom)
       objectReference: {fileID: 0}
+    - target: {fileID: 2478339662948175393, guid: 564a9dc1173544c40b4a1d972eb74ae3, type: 3}
+      propertyPath: m_ConditionalItem
+      value: 
+      objectReference: {fileID: 11400000, guid: 8bff5c11725ec684594b5938800d2f35, type: 2}
     - target: {fileID: 3411594226243504955, guid: 564a9dc1173544c40b4a1d972eb74ae3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.10478798
@@ -4038,6 +4046,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3938967558293235091, guid: 564a9dc1173544c40b4a1d972eb74ae3, type: 3}
+      propertyPath: hintData
+      value: 
+      objectReference: {fileID: 11400000, guid: fb83fd943aac2cd4cb5f2e4d64e3ab24, type: 2}
     - target: {fileID: 5359076397341164725, guid: 564a9dc1173544c40b4a1d972eb74ae3, type: 3}
       propertyPath: m_Id
       value: Bathroom

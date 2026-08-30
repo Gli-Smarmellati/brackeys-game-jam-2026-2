@@ -1,4 +1,5 @@
 using Runtime.Doors;
+using Runtime.Inventory;
 using UnityEngine;
 
 namespace Runtime.Interaction
@@ -9,6 +10,7 @@ namespace Runtime.Interaction
     {
         #region Public Variables
         [Header("References")]
+        [SerializeField] private ItemDataSO m_ConditionalItem;
         [SerializeField] private Door m_Door;
         #endregion
 
@@ -17,7 +19,13 @@ namespace Runtime.Interaction
         #endregion
 
         #region Overrides
-        protected override void OnInteract(IInteractor interactor) => m_Door.Toggle();
+        protected override void OnInteract(IInteractor interactor)
+        {
+            if (!interactor.Inventory.ContainsItem(m_ConditionalItem))
+                return;
+
+            m_Door.Toggle();
+        }
         #endregion
     }
 }
