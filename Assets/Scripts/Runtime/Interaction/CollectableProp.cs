@@ -21,10 +21,6 @@ namespace Runtime.Interaction
 
         #region Behaviour Callbacks
         private void OnValidate() => m_ItemObject ??= GetComponent<ItemObject>();
-        private void Start()
-        {
-            masterManager = GameObject.FindGameObjectWithTag("MasterManager").GetComponent<MasterManager>();
-        }
         #endregion
 
         #region Overrides
@@ -37,7 +33,12 @@ namespace Runtime.Interaction
 
             onCollected?.Invoke();
 
-            masterManager.GetComponent<TimeManager>().SpendActions(1);
+            if (masterManager == null)
+            {
+                masterManager = GameObject.FindGameObjectWithTag("MasterManager").GetComponent<MasterManager>();
+            }
+
+            masterManager.Time.SpendActions(1);
 
             m_ItemObject.Collect(inventory);
         }

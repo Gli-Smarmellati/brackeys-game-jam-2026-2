@@ -34,16 +34,16 @@ namespace Runtime.Interaction
             if (!interactor.Notebook.TakeNote(m_Note))
                 return;
 
-            _masterManager.GetComponent<TimeManager>().SpendActions(1);
+            if (_masterManager == null)
+            {
+                _masterManager = GameObject.FindGameObjectWithTag("MasterManager").GetComponent<MasterManager>();
+            }
+
+            _masterManager.Time.SpendActions(1);
 
             _inspected = true;
             onInspected?.Invoke();
         }
         #endregion
-
-        private void Start()
-        {
-            _masterManager = GameObject.FindGameObjectWithTag("MasterManager").GetComponent<MasterManager>();
-        }
     }
 }

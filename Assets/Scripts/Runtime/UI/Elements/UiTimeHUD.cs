@@ -67,6 +67,8 @@ namespace Runtime.UI.Elements
         {
             var time = System.DateTime.MinValue.Add(System.TimeSpan.FromHours(_currentTime));
             m_TimeText.text = $"{time:hh:mm tt} - {AddOrdinal(_currentDay)} Day";
+
+            Debug.Log("Time Updated: " + m_TimeText.text);
         }
 
         public static string AddOrdinal(int num)

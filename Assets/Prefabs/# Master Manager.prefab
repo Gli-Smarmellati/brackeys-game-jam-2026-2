@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: -8993589410133761648}
   m_Layer: 0
   m_Name: '# Master Manager'
-  m_TagString: Untagged
+  m_TagString: MasterManager
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -53,6 +53,7 @@ MonoBehaviour:
   <Time>k__BackingField: {fileID: 4907749464930977851}
   <Actions>k__BackingField: {fileID: 2842919462951603251}
   <Deaths>k__BackingField: {fileID: 1565775534639354877}
+  <Nights>k__BackingField: {fileID: 6798260203925650714}
 --- !u!1001 &2004756730583390221
 PrefabInstance:
   m_ObjectHideFlags: 0
