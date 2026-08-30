@@ -69,15 +69,14 @@ namespace Runtime.Nights
 
         private void OnNightTransitionEnded()
         {
-            string introId = $"INTRO-{m_timeManager.CurrentDay}";
-
             if (m_timeManager.CurrentDay <= 1)
             {
+                var introId = $"INTRO-{m_timeManager.CurrentDay}";
                 CutsceneManager.Singleton.PlayCutscene(introId);
                 return;
             }
 
-            CutsceneManager.Singleton.PlayCutscene(m_respawnCutsceneId, () => CutsceneManager.Singleton.PlayCutscene(introId));
+            CutsceneManager.Singleton.PlayCutscene(m_respawnCutsceneId);
         }
         #endregion
     }

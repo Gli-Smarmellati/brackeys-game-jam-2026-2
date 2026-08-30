@@ -19,4 +19,4 @@ MonoBehaviour:
     mustHaveItem: 0
     requiredFlag: {fileID: 0}
     expectedFlagState: 0
-  fallbackHintMessage: 
+  fallbackHintMessage: I should use the [screwdriver] to open the vent and look inside...
