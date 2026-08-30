@@ -20,6 +20,7 @@ namespace Runtime.UI.Pages
 
         [Header("Settings")]
         [SerializeField] private SceneReference m_MainMenuScene;
+        [SerializeField] private bool m_StartVisible;
         #endregion
 
         #region Behaviour Callbacks
@@ -32,7 +33,8 @@ namespace Runtime.UI.Pages
 
             GameManager.OnGameEnd += OnGameLost;
 
-            gameObject.SetActive(false);
+            if (!m_StartVisible)
+                gameObject.SetActive(false);
         }
 
         protected override void OnDestroy()

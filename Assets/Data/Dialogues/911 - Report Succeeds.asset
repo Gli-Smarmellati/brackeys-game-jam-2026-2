@@ -23,8 +23,8 @@ MonoBehaviour:
   - rid: 1005
   - rid: 1006
   - rid: 1007
-  - rid: 1008
   - rid: 1009
+  - rid: 1008
   m_links:
   - rid: 1001
   - rid: 1003
@@ -302,8 +302,8 @@ MonoBehaviour:
         permanent: 0
         colorKey: end
         styleName: 
-        m_name: Exit
-        m_uid: 9488c5eb-fa72-45d5-8740-bc53d23cc54a
+        m_name: Win
+        m_uid: 034767a3-73a0-4c86-b767-34fbde8ce18e
         m_linkAllowance: -1
         m_position: {x: 1010, y: 80}
         isReroute: 0
@@ -312,7 +312,7 @@ MonoBehaviour:
         - permanent: 0
           colorKey: void
           styleName: 
-          m_name: End
+          m_name: In
           m_uid: in
           m_allowMultipleConnections: 1
           m_supportedTypes:
@@ -434,11 +434,11 @@ MonoBehaviour:
         colorKey: Default
         styleName: 
         m_name: 
-        m_uid: 3ed28ef9-6df1-4053-bd61-5a42ff363122
+        m_uid: 1c982090-fe79-457c-a607-383c55cfe39f
         m_virtualizeConnection: 0
         m_virtualConnectionLocalPosition: {x: 0, y: 0}
         m_sourceId: b303eade-154c-4074-bf99-eb7bb4474c91
-        m_targetId: 9488c5eb-fa72-45d5-8740-bc53d23cc54a
+        m_targetId: 034767a3-73a0-4c86-b767-34fbde8ce18e
         m_sourcePortId: out
         m_targetPortId: in
     - rid: 8622306000125821017

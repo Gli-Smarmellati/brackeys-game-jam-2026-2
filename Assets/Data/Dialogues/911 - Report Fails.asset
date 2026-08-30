@@ -296,13 +296,13 @@ MonoBehaviour:
         m_speaker: {fileID: 11400000, guid: 21f5f5bb95339aa4bb7070c662fa05eb, type: 2}
         m_text: '- Hungs up -'
     - rid: 1008
-      type: {class: WinNode, ns: Runtime.Dialogues.Nodes, asm: Assembly-CSharp}
+      type: {class: ExitNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
         permanent: 0
         colorKey: end
         styleName: 
-        m_name: Win
-        m_uid: 899afd26-3f0e-4f2a-a5bb-c5f14c419c11
+        m_name: Exit
+        m_uid: 144ef430-b353-4c3b-91c4-10913ce2af79
         m_linkAllowance: -1
         m_position: {x: 1010, y: 80}
         isReroute: 0
@@ -311,7 +311,7 @@ MonoBehaviour:
         - permanent: 0
           colorKey: void
           styleName: 
-          m_name: In
+          m_name: End
           m_uid: in
           m_allowMultipleConnections: 1
           m_supportedTypes:
@@ -319,11 +319,6 @@ MonoBehaviour:
           m_fallbackValuePropertyName: 
           m_connectedLinksIds: []
           m_type: -1
-        m_Scene:
-          d_sceneAsset: {fileID: 102900000, guid: 55f37a7cb7fbf4b4a97832bb3c5c6ea8, type: 3}
-          m_scenePath: Assets/Scenes/20 Winning Scene.unity
-          m_sceneName: 20 Winning Scene
-        m_Expression: 
     - rid: 1009
       type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
@@ -438,11 +433,11 @@ MonoBehaviour:
         colorKey: Default
         styleName: 
         m_name: 
-        m_uid: 9cfbd995-e3da-4582-8061-292f3a260ea8
+        m_uid: dd1aeda4-0a7a-488e-bbd0-97591eb5f77c
         m_virtualizeConnection: 0
         m_virtualConnectionLocalPosition: {x: 0, y: 0}
         m_sourceId: b303eade-154c-4074-bf99-eb7bb4474c91
-        m_targetId: 899afd26-3f0e-4f2a-a5bb-c5f14c419c11
+        m_targetId: 144ef430-b353-4c3b-91c4-10913ce2af79
         m_sourcePortId: out
         m_targetPortId: in
     - rid: 8622306000125821017
