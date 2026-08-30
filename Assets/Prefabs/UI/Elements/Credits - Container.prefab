@@ -226,9 +226,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'First Role
+  m_text: 'Player Controller - NPCs
 
-    Second Role'
+    Interaction System
+
+    Time & Night System
+    - Dependencies  - Props
+
+    Action & Time System - Dependencies
+
+    UI - Dialogue
+    System - Audio'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a55f5b8c373466a44b47c5a9178685a2, type: 2}
   m_sharedMaterial: {fileID: -4591644943444769675, guid: a55f5b8c373466a44b47c5a9178685a2, type: 2}
