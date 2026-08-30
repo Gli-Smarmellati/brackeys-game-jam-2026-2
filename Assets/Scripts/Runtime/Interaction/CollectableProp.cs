@@ -17,8 +17,6 @@ namespace Runtime.Interaction
         public UnityEvent onCollected;
         #endregion
 
-        private MasterManager masterManager;
-
         #region Behaviour Callbacks
         private void OnValidate() => m_ItemObject ??= GetComponent<ItemObject>();
         #endregion
@@ -32,12 +30,7 @@ namespace Runtime.Interaction
 
             onCollected?.Invoke();
 
-            if (masterManager == null)
-            {
-                masterManager = GameObject.FindGameObjectWithTag("MasterManager").GetComponent<MasterManager>();
-            }
-
-            masterManager.Time.SpendActions(1);
+            MasterManager.Singleton.Time.SpendActions(1);
 
             m_ItemObject.Collect(inventory);
             gameObject.SetActive(false);

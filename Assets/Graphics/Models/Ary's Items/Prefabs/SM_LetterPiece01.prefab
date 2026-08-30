@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 9168907775386962001}
   - component: {fileID: 7613266319961291391}
   - component: {fileID: 2162025874201661378}
-  - component: {fileID: 3700705519931738627}
+  - component: {fileID: 2552811439604042776}
   m_Layer: 0
   m_Name: SM_LetterPiece01
   m_TagString: Untagged
@@ -62,8 +62,6 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -85,14 +83,12 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3700705519931738627
-MeshCollider:
+--- !u!65 &2552811439604042776
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -109,7 +105,6 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 8020579112155664987, guid: 04e6fdf0e57b6314d8fe260a1f055aae, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 0.16732556, y: 0.017751213, z: 0.14798295}
+  m_Center: {x: -0.006734442, y: -0.0006420547, z: -0.03043681}

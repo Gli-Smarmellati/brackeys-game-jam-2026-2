@@ -37,6 +37,7 @@ MonoBehaviour:
   - rid: 1034
   - rid: 1036
   - rid: 1029
+  - rid: 1041
   m_links:
   - rid: 1001
   - rid: 1010
@@ -51,7 +52,6 @@ MonoBehaviour:
   - rid: 1030
   - rid: 1031
   - rid: 1004
-  - rid: 1032
   - rid: 1033
   - rid: 1021
   - rid: 1035
@@ -59,6 +59,8 @@ MonoBehaviour:
   - rid: 1038
   - rid: 1039
   - rid: 1040
+  - rid: 1032
+  - rid: 1042
   m_uid: a426251b-e663-4c81-baf7-b31b6e5e1ea8
   m_name: Base Layer
   m_subGraphs: []
@@ -77,7 +79,7 @@ MonoBehaviour:
         m_name: 'BETH: Bye'
         m_uid: b56b1ace-5713-4c2a-8010-f6eb4bf76a8a
         m_linkAllowance: -1
-        m_position: {x: 50, y: 80}
+        m_position: {x: -70, y: 80}
         isReroute: 0
         rerouteDirection: 
         m_ports:
@@ -129,7 +131,7 @@ MonoBehaviour:
         m_name: 'TP: Beth'
         m_uid: dd94be6f-3698-41f0-a4fd-8d906908e576
         m_linkAllowance: -1
-        m_position: {x: 160, y: 80}
+        m_position: {x: 40, y: 80}
         isReroute: 0
         rerouteDirection: 
         m_ports:
@@ -284,10 +286,12 @@ MonoBehaviour:
         m_speaker: {fileID: 11400000, guid: 21f5f5bb95339aa4bb7070c662fa05eb, type: 2}
         m_prompt: ...and being drunk is not an excuse either.
         m_choiceMaker: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
+        m_clearVisitedChoices: 2
         m_choices:
         - <Uid>k__BackingField: truth
           <Text>k__BackingField: I'm not lying!
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
     - rid: 1007
       type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
@@ -480,10 +484,12 @@ MonoBehaviour:
         m_speaker: {fileID: 11400000, guid: 21f5f5bb95339aa4bb7070c662fa05eb, type: 2}
         m_prompt: '- 911 what''s the emergency? -'
         m_choiceMaker: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
+        m_clearVisitedChoices: 2
         m_choices:
         - <Uid>k__BackingField: been-killed
           <Text>k__BackingField: I'v been murdered!
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
     - rid: 1014
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
@@ -756,13 +762,16 @@ MonoBehaviour:
         m_speaker: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
         m_prompt: .   .   .
         m_choiceMaker: {fileID: 11400000, guid: 4fa0fb47b60756c4b9a43d5750163e62, type: 2}
+        m_clearVisitedChoices: 2
         m_choices:
         - <Uid>k__BackingField: adequate
           <Text>k__BackingField: Adequate?
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
         - <Uid>k__BackingField: how
           <Text>k__BackingField: How?
           <Visible>k__BackingField: 1
+          m_ignoreVisitedStatus: 0
     - rid: 1025
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
@@ -947,11 +956,11 @@ MonoBehaviour:
         colorKey: Default
         styleName: 
         m_name: 
-        m_uid: 84b98279-fbdf-4cb1-9952-da2786fd11ed
+        m_uid: db4fbd4b-db52-4516-ba0d-d507b1ad20b1
         m_virtualizeConnection: 0
         m_virtualConnectionLocalPosition: {x: 0, y: 0}
         m_sourceId: dd94be6f-3698-41f0-a4fd-8d906908e576
-        m_targetId: a15d54fe-1b80-407f-9a65-689b756c46ce
+        m_targetId: 7714ba91-348c-4638-a368-19aede34c350
         m_sourcePortId: out
         m_targetPortId: in
     - rid: 1033
@@ -1114,6 +1123,56 @@ MonoBehaviour:
         m_targetId: 3028259e-8fc1-4b1c-983d-10b0dfd514ed
         m_sourcePortId: out
         m_targetPortId: in
+    - rid: 1041
+      type: {class: DiscoverNoteNode, ns: Runtime.Dialogues.Nodes, asm: Assembly-CSharp}
+      data:
+        permanent: 0
+        colorKey: action
+        styleName: 
+        m_name: 'NOTE: Stabbed'
+        m_uid: 7714ba91-348c-4638-a368-19aede34c350
+        m_linkAllowance: -1
+        m_position: {x: 160, y: 80}
+        isReroute: 0
+        rerouteDirection: 
+        m_ports:
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: In
+          m_uid: in
+          m_allowMultipleConnections: 1
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: -1
+        - permanent: 0
+          colorKey: void
+          styleName: 
+          m_name: Out
+          m_uid: out
+          m_allowMultipleConnections: 0
+          m_supportedTypes:
+          - System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+          m_fallbackValuePropertyName: 
+          m_connectedLinksIds: []
+          m_type: 1
+        m_note: {fileID: 11400000, guid: c20413f3ff7afda408b20214c89d1f7c, type: 2}
+    - rid: 1042
+      type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        styleName: 
+        m_name: 
+        m_uid: c4db0155-6449-4fca-ad2d-a4736cb46d35
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 7714ba91-348c-4638-a368-19aede34c350
+        m_targetId: a15d54fe-1b80-407f-9a65-689b756c46ce
+        m_sourcePortId: out
+        m_targetPortId: in
     - rid: 8622305937505386496
       type: {class: EntryNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
@@ -1123,7 +1182,7 @@ MonoBehaviour:
         m_name: Entry
         m_uid: entry
         m_linkAllowance: -1
-        m_position: {x: -20, y: 80}
+        m_position: {x: -140, y: 80}
         isReroute: 0
         rerouteDirection: 
         m_ports:

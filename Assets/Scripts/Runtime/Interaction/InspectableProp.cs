@@ -21,7 +21,6 @@ namespace Runtime.Interaction
 
         #region Private Variables
         private bool _inspected;
-        private MasterManager _masterManager;
         #endregion
 
         #region Overrides
@@ -41,12 +40,7 @@ namespace Runtime.Interaction
             if (!interactor.Notebook.TakeNote(m_Note))
                 return;
 
-            if (_masterManager == null)
-            {
-                _masterManager = GameObject.FindGameObjectWithTag("MasterManager").GetComponent<MasterManager>();
-            }
-
-            _masterManager.Time.SpendActions(1);
+            MasterManager.Singleton.Time.SpendActions(1);
 
             _inspected = true;
             onInspected?.Invoke();
