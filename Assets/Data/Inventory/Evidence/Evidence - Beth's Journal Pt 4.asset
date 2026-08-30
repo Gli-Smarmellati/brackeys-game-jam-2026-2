@@ -14,9 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: 7ef4ade5a6309264b816e27a9380892f, type: 3}
   m_ItemName: Beth's Journal (4/4)
-  m_ItemDescription: 'A [torn letter].
-
-    <i>Looks like it''s part of a [longer
-    message], maybe it''s part of [Beth]''s journal...</i>'
+  m_ItemDescription: "<b>I don\u2019t want to do something I\u2019ll regret.</b>\r\nShe\u2019s
+    gone. Without a word. She left. No goodbye. Just gone. I\u2019m confused. The
+    one thing she always did best was communicate. But now, she had the gall to make
+    me feel like I was good at writing, that my future was close by, only to leave
+    me, alone, in this classroom again. \r\n\r\nThose hopes are gone now. Our desire
+    to fulfill our creative dreams. Gone. I guess it meant nothing to her. Leaving
+    without saying anything. \r\n\r\nI think I\u2019ll stop journaling for a while.
+    I\u2019m just\u2026. going to go. The more I write, the more I think of Sam,
+    and the more upset I get. I don\u2019t want to do something I\u2019ll regret.\r\n\r\nBeth"
   m_ItemType: 4
   m_IsPermanent: 1

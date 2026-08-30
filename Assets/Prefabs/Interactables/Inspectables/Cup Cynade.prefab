@@ -14,7 +14,7 @@ PrefabInstance:
       objectReference: {fileID: 6864548331919031122}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
-      value: Cup Variant
+      value: Cup Cynade
       objectReference: {fileID: 0}
     - target: {fileID: 5953027034628065463, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_LocalPosition.x

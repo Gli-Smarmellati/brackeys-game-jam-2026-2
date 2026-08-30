@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Globalization;
 using Runtime.Core;
 using Runtime.UI.Feedbacks;
@@ -39,15 +40,13 @@ namespace Runtime.UI.Elements
             if (!Application.isPlaying)
                 return;
 
-            if (!MasterManager.Singleton)
-                return;
-
-            MasterManager.Singleton.Time.OnActionsConsumed += OnActionsConsumed;
-            MasterManager.Singleton.Time.OnDayChanged += OnDayChanged;
+            StartCoroutine(WaitAndSubToMasterManagerCO());
         }
 
         protected override void OnDisable()
         {
+            StopAllCoroutines();
+
             if (!Application.isPlaying)
                 return;
 
@@ -63,6 +62,15 @@ namespace Runtime.UI.Elements
         #endregion
 
         #region Private Methods
+        private IEnumerator WaitAndSubToMasterManagerCO()
+        {
+            while (!MasterManager.Singleton)
+                yield return null;
+
+            MasterManager.Singleton.Time.OnActionsConsumed += OnActionsConsumed;
+            MasterManager.Singleton.Time.OnDayChanged += OnDayChanged;
+        }
+
         private void RefreshTimeText()
         {
             var time = System.DateTime.MinValue.Add(System.TimeSpan.FromHours(_currentTime));

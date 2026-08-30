@@ -14,9 +14,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: 7ef4ade5a6309264b816e27a9380892f, type: 3}
   m_ItemName: Beth's Journal (3/4)
-  m_ItemDescription: 'A [torn letter].
-
-    <i>Looks like it''s part of a [longer
-    message], maybe it''s part of [Beth]''s journal...</i>'
+  m_ItemDescription: "<b>If I wait, I\u2019ll be fine.</b>\r\nSam\u2019s been dropping
+    in and out of classes. It\u2019s been worrying me, because I see her less and
+    less. She\u2019s becoming distant, we don\u2019t hang out as often as we used
+    to. She says she has family to see, which I can't relate to, work to do, which
+    sounded like an excuse, but I was very understanding of these. Now, I can\u2019t
+    help but feel a little selfish. \r\n\r\nI\u2019ve been finding it hard to sleep.
+    The anxiousness grows by day. My writing books have more scribbles than actual
+    words. \r\n\r\nMaybe I\u2019m clinging on so tightly because Sam is my first
+    best friend. Maybe this feeling might go away, I should just be patient. I can
+    wait, it\u2019s ok. She\u2019ll come back, and we\u2019ll hang out like we used
+    to. Laugh at the dumbest things, smile at the smallest moments. If I wait, I\u2019ll
+    be fine.\r\n\r\nBeth"
   m_ItemType: 4
   m_IsPermanent: 1

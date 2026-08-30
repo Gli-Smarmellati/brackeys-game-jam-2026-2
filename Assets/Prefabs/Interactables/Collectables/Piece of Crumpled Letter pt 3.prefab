@@ -79,6 +79,10 @@ PrefabInstance:
       value: Piece of Crumpled Letter pt 3
       objectReference: {fileID: 0}
     - target: {fileID: 5436103155749919836, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
+      propertyPath: m_Priority
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5436103155749919836, guid: 341c36b75107e5e4e8b58f396d5976e2, type: 3}
       propertyPath: m_Highlight
       value: 
       objectReference: {fileID: 2869325853218110300}

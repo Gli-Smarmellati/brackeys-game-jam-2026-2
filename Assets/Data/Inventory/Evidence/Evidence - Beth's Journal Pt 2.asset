@@ -14,9 +14,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: 7ef4ade5a6309264b816e27a9380892f, type: 3}
   m_ItemName: Beth's Journal (2/4)
-  m_ItemDescription: 'A [torn letter].
-
-    <i>Looks like it''s part of a [longer
-    message], maybe it''s part of [Beth]''s journal...</i>'
+  m_ItemDescription: "<b>Will this darkness dim the one source of light it has grown
+    close to?</b>\r\nIt\u2019s really hard not to spiral. Every time I write, I think
+    it sucks. Sam always supports me, and I don\u2019t know why. How did I end up
+    with such a kind friend like her? \r\n\r\nAs our friendship grew, I became so
+    comfortable with her, that I just started telling her all of my future plans.
+    The \r\nultimate dream: to have a flower shop by the sea while being a freelance
+    poet. Any fear of judgement I had for this was immediately brushed off by Sam.
+    She seemed ecstatic about my idea. As for her, I could really see the talent
+    she had at art, but she had already made her own fail safe plan if the art gigs
+    didn\u2019t work out. To just work at an office, and have something that was
+    stable enough to pay her bills and passion projects. \r\n\r\nI listened to her
+    plan, but I really thought she was underscoring her own talents. She would make
+    it so far. Me on the other hand, I could attempt at having a fulfilling dream,
+    but I\u2019m scared my own insecurities will get in the way. If I told her all
+    this, would Sam consider me a burden?\r\n\r\nI don\u2019t know, I think I should
+    stop journaling, otherwise I\u2019ll keep spiraling. \r\n\r\nHere\u2019s a poem
+    I\u2019m working on \u2026If I\u2019m too honest with my words, will Sam see
+    right through me?\r\n\r\nDarkness creeps along the crevices of the universe,\r\nits
+    silence, a wave that wraps around my soul.\r\nWho am I to question purpose, or
+    what it is I am,\r\nwhen predestined events will intervene any dream or aspiration.\r\nWill
+    this darkness dim the one source of light it has grown close to? \r\n\r\nBeth "
   m_ItemType: 4
   m_IsPermanent: 1

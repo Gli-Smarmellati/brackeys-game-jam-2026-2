@@ -14,9 +14,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: 7ef4ade5a6309264b816e27a9380892f, type: 3}
   m_ItemName: Beth's Journal (1/4)
-  m_ItemDescription: 'This is [Beth]''s journal. It looks like the last page''s been
-    [torn].
-
-    <i>Maybe I can find the missing pieces somewhere...</i>'
+  m_ItemDescription: "<b>The day I met Sam</b>\r\nThat day didn\u2019t seem that
+    different from the others. It was raining heavily outside. I had fallen asleep
+    in the classroom, resting my head on my arms as I stared outside. Watching the
+    raindrops race each other down the window. \r\n\r\nBeing alone was normal, and
+    I didn\u2019t know if it was the weather, the boring class, or seeing everyone
+    else laughing and having fun as I sat by myself, that made it feel extra gloomy.
+    That\u2019s when I heard someone enter the room, and their footsteps were getting
+    closer. I assumed it was a teacher so I didn\u2019t care, but then they said:
+    \u201CIs it ok if I chill in here? I don\u2019t want to interrupt your alone
+    time.\u201D\r\n\r\nI thought to myself, what a weird thing to ask. It\u2019s
+    not like I owned the room. I shouldn\u2019t have even been there after hours.
+    But I looked at this person, this girl, and said sure.\r\n\r\nThen it became
+    a routine. I would rest in the room after class, and she would come and sit.
+    Initially she would just sit around. Maybe she was trying to take in the quiet
+    ambience. We didn\u2019t talk to each other during the first few days. But all
+    of a sudden, she started sitting next to me, and took interest in my writing
+    book. The book that\u2019s filled with incomplete story ideas, random names,
+    attempts at dark poetry, you know, that kind of thing. \r\n\r\nThat\u2019s when
+    I found out we were both studying creative production. She was majoring in art,
+    while I was in writing. I think it was from then that we became closer friends.
+    We started hanging out outside of that classroom, would meet up for lunch, and
+    complain about how rough the creative industries were. As I\u2019m writing this,
+    I\u2019m about to meet with her to check out a cafe that\u2019s recently opened.
+    \r\n\r\nMy tangent has gone on for long enough. This was a depiction of one of
+    my sad days, which had turned into the day I met Sam.\r\n\r\nBeth"
   m_ItemType: 4
   m_IsPermanent: 1

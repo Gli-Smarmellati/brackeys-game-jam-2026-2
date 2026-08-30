@@ -186,7 +186,7 @@ PrefabInstance:
       objectReference: {fileID: 6202936994752252234}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
-      value: Alchool Bottle Variant
+      value: Alchool Bottle
       objectReference: {fileID: 0}
     - target: {fileID: 5953027034628065463, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_LocalPosition.x
