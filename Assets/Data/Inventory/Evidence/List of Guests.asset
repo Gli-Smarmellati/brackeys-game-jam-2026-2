@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21d8e1ea266840a18a9180e035a66cdc, type: 3}
   m_Name: List of Guests
   m_EditorClassIdentifier: 
-  m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
+  m_ItemIcon: {fileID: 21300000, guid: 7ef4ade5a6309264b816e27a9380892f, type: 3}
   m_ItemName: List of Guests
   m_ItemDescription: "A written [list of the guests] attending [Beth]\u2019s housewarming
     party. \n[Times of departure] are listed next to each name.\nThe only ones who

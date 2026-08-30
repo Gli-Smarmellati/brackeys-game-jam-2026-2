@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21d8e1ea266840a18a9180e035a66cdc, type: 3}
   m_Name: Gun
   m_EditorClassIdentifier: 
-  m_ItemIcon: {fileID: 21300000, guid: d31e9e3dd079c1c4f832ae0e7af988de, type: 3}
+  m_ItemIcon: {fileID: 21300000, guid: d2ddb62bc516bd7418b7d3b1cd1d50b5, type: 3}
   m_ItemName: Gun
   m_ItemDescription: "A [revolver] that is [fully loaded]. The wood coating on the
     handle is [worn out]. \n<i> Holding onto this will ensure I don\u2019t end up
