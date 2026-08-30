@@ -9,6 +9,7 @@ namespace Runtime.Inventory
         #region Public Variables
         [SerializeField] private List<ItemDataSO> m_ComposedItems = new();
         [SerializeField] private List<ItemDataSO> m_RequiredItems = new();
+        [SerializeField] private bool m_KeepItems;
         #endregion
 
         #region Public Methods
@@ -20,8 +21,11 @@ namespace Runtime.Inventory
                     return false;
             }
 
-            foreach (var item in m_RequiredItems)
-                inventory.TryTakeItem(item);
+            if (!m_KeepItems)
+            {
+                foreach (var item in m_RequiredItems)
+                    inventory.TryTakeItem(item);
+            }
 
             foreach (var item in m_ComposedItems)
                 inventory.TryAddItem(item);

@@ -38,6 +38,8 @@ namespace Runtime.Cutscenes
         #endregion
 
         #region Public Methods
+        public void PlayCutscene(string id) => PlayCutscene(id, null);
+
         public void PlayCutscene(string id, System.Action cutsceneEndCallback = null)
         {
             var cutscene = m_cutscenes.Find(c => c.name == id);

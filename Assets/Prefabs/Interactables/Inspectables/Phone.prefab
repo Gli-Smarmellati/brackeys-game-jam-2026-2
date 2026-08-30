@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4258148733710802117
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6332111600944256674}
+  - component: {fileID: 1005855200994584379}
+  - component: {fileID: 3475614633997298262}
+  - component: {fileID: 6972741737055872958}
+  - component: {fileID: 3577514047703389384}
+  m_Layer: 0
+  m_Name: Phone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6332111600944256674
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4258148733710802117}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -3.1592226, y: 0.81169, z: 7.8339677}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1005855200994584379
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4258148733710802117}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.2, y: 0.2, z: 0.2}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &3475614633997298262
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4258148733710802117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a064f0fc435c4537902a320f3990e7a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Highlight: {fileID: 0}
+  m_Priority: 2
+  onHighlightChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6972741737055872958}
+        m_TargetAssemblyTypeName: Runtime.Interaction.Hints.HintTrigger, Assembly-CSharp
+        m_MethodName: ToggleHint
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_DialogueHost: {fileID: 3577514047703389384}
+  m_WinningDialogue: {fileID: 11400000, guid: cf9f1c789c9bbbc478878a3e60fc09aa, type: 2}
+  m_NotEnoughDialouge: {fileID: 11400000, guid: 58da9132356c84642ac3dee75cfb30a8, type: 2}
+  m_WinningEvidence:
+  - {fileID: 11400000, guid: 8f9868c626442294f8ee39655c3c562d, type: 2}
+  - {fileID: 11400000, guid: a41bac8c9bb96a44eaaeeea818f3be8b, type: 2}
+  - {fileID: 11400000, guid: 963d94daf6f5c5a4f8da7f1d68259e72, type: 2}
+  - {fileID: 11400000, guid: fb792bb263cc3774f8b53c673f1d820a, type: 2}
+  - {fileID: 11400000, guid: 82f467a4c0d3de641bcdcf0ad100c1d2, type: 2}
+  - {fileID: 11400000, guid: 2ca8656bd0e241940996f991d2d8fd03, type: 2}
+  - {fileID: 11400000, guid: 6ec8fc279ceb5ec4fa4e40cac222b08e, type: 2}
+  - {fileID: 11400000, guid: af73920889fa29647b6bb6e6adfce59d, type: 2}
+  - {fileID: 11400000, guid: 290699efb0a09a643a2b20edf17985c3, type: 2}
+  - {fileID: 11400000, guid: a07e708d6f7c205459fec9cac03922fe, type: 2}
+  - {fileID: 11400000, guid: 690ad21cacfce894486d5a43bb46d804, type: 2}
+  - {fileID: 11400000, guid: 690ad21cacfce894486d5a43bb46d804, type: 2}
+  - {fileID: 11400000, guid: 70479d92c96b7ef438c92ee2e082ef56, type: 2}
+  - {fileID: 11400000, guid: 8668cff9c344fcc448078e51c9370b08, type: 2}
+  - {fileID: 11400000, guid: 8ce503ffeb1c14a439a9199f2c4278e9, type: 2}
+  - {fileID: 11400000, guid: 2a2fc9dcce406c14dbff0de46cd24699, type: 2}
+--- !u!114 &6972741737055872958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4258148733710802117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7f2810d09d5e14f9616995873d61d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hintData: {fileID: 11400000, guid: 569dca5a516adcd4582c7b9592cc2041, type: 2}
+--- !u!114 &3577514047703389384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4258148733710802117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c188339f899d4f7dabbb77b6e4ce08ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

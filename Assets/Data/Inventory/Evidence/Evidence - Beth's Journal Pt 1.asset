@@ -10,10 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 21d8e1ea266840a18a9180e035a66cdc, type: 3}
-  m_Name: Eli's Phone Chats
+  m_Name: Evidence - Beth's Journal Pt 1
   m_EditorClassIdentifier: 
   m_ItemIcon: {fileID: 21300000, guid: 7ef4ade5a6309264b816e27a9380892f, type: 3}
-  m_ItemName: Eli's Phone Chat
-  m_ItemDescription: <i>We ran out of time - this is [evidence] for Eli's guilt</i>
+  m_ItemName: Beth's Journal (1/4)
+  m_ItemDescription: 'This is [Beth]''s journal. It looks like the last page''s been
+    [torn].
+
+    <i>Maybe I can find the missing pieces somewhere...</i>'
   m_ItemType: 4
   m_IsPermanent: 1
