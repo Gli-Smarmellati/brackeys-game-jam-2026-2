@@ -15,6 +15,7 @@ namespace Runtime.Interaction
         [SerializeField] private ItemObject m_ItemObject;
 
         [Space]
+        [SerializeField] private bool m_DontConsumeAction;
         public UnityEvent onCollected;
         #endregion
 
@@ -34,7 +35,8 @@ namespace Runtime.Interaction
 
             onCollected?.Invoke();
 
-            MasterManager.Singleton.Time.SpendActions(1);
+            if (!m_DontConsumeAction)
+                MasterManager.Singleton.Time.SpendActions(1);
 
             m_ItemObject.Collect(inventory);
         }

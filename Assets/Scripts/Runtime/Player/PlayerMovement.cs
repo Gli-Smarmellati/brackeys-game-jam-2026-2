@@ -1,6 +1,8 @@
 using System.Collections;
 using Izinspector.Runtime.PropertyAttributes.Filters;
+using Runtime.Cameras;
 using Runtime.Teleport;
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.InputSystem;
@@ -43,6 +45,9 @@ namespace Runtime.Player
         private Camera _camera;
 
         private InputAction _moveInputAction;
+
+        private Vector3 _lastMovement;
+        private float _blendTime;
 
         private Vector2 _moveInput;
         private Vector3 _movement;
@@ -91,6 +96,8 @@ namespace Runtime.Player
 
         private void OnEnable()
         {
+            RoomCameraManager.OnCameraChanging += OnCameraChanging;
+
             _moveInputAction.started += OnMoveInput;
             _moveInputAction.performed += OnMoveInput;
             _moveInputAction.canceled += OnMoveInput;
@@ -109,7 +116,11 @@ namespace Runtime.Player
             var inputZ = _moveInput.y;
 
             if (_pathfindingCoroutine == null && _path == null)
-                _movement = MovementBasedOnCamera(inputX, inputZ);
+            {
+                _blendTime = Mathf.Clamp01(_blendTime - Time.deltaTime);
+                var movement = MovementBasedOnCamera(inputX, inputZ);
+                _movement = Vector3.Lerp(movement, _lastMovement, _blendTime);
+            }
 
             HandleSpriteBillboard();
 
@@ -149,6 +160,8 @@ namespace Runtime.Player
 
         private void OnDisable()
         {
+            RoomCameraManager.OnCameraChanging -= OnCameraChanging;
+
             _moveInputAction.started -= OnMoveInput;
             _moveInputAction.performed -= OnMoveInput;
             _moveInputAction.canceled -= OnMoveInput;
@@ -263,7 +276,8 @@ namespace Runtime.Player
         private void EvaluateAnimatedAngle(float angle)
         {
             var absAngle = Mathf.Abs(angle);
-            switch (absAngle) {
+            switch (absAngle)
+            {
                 case < 80f:
                     _animatedAngle = 180f;
                     break;
@@ -329,6 +343,12 @@ namespace Runtime.Player
         #endregion
 
         #region Event Methods
+        private void OnCameraChanging(CinemachineCamera _)
+        {
+            _lastMovement = _movement;
+            _blendTime = 1f;
+        }
+
         private void OnMoveInput(InputAction.CallbackContext context)
         {
             if (!AllowManualMovement)

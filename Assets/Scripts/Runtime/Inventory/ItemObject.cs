@@ -12,9 +12,21 @@ namespace Runtime.Inventory
         #endregion
 
         #region Behaviour Callbacks
-        private void Start() => MasterManager.Singleton.Time.OnDayChanged += OnDayChanged;
+        private void Start()
+        {
+            if (!MasterManager.Singleton)
+                return;
 
-        private void OnDestroy() => MasterManager.Singleton.Time.OnDayChanged -= OnDayChanged;
+            MasterManager.Singleton.Time.OnDayChanged += OnDayChanged;
+        }
+
+        private void OnDestroy()
+        {
+            if (!MasterManager.Singleton)
+                return;
+
+            MasterManager.Singleton.Time.OnDayChanged -= OnDayChanged;
+        }
         #endregion
 
         #region Public Methods

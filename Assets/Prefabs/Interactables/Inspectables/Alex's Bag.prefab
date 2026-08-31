@@ -11,7 +11,7 @@ PrefabInstance:
     - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Note
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 11400000, guid: d738a3a6e9f24d04288d2d8d368ae21e, type: 2}
     - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Priority
       value: 2
@@ -24,6 +24,10 @@ PrefabInstance:
       propertyPath: m_InspectOnce
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_ConditionalItem
+      value: 
+      objectReference: {fileID: 11400000, guid: c20413f3ff7afda408b20214c89d1f7c, type: 2}
     - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: onInspected.m_PersistentCalls.m_Calls.Array.size
       value: 0

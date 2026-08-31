@@ -10,11 +10,15 @@ namespace Runtime.Cameras
         private static CinemachineMixingCamera _mixer;
         #endregion
 
+        public static event System.Action<CinemachineCamera> OnCameraChanging;
+
         #region Public Methods
         public static void SetActiveCamera(CinemachineCamera camera)
         {
             if (!camera)
                 return;
+
+            OnCameraChanging?.Invoke(camera);
 
             if (!_mixer)
                 _mixer = camera.GetComponentInParent<CinemachineMixingCamera>();

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a481df975a8b4b4f98ce391aa8db031, type: 3}
+  m_Name: Hint - Envelope
+  m_EditorClassIdentifier: 
+  rules: []
+  fallbackHintMessage: An [envelope] adorned with a seal that is [addressed to Beth].
+    This is the same letter [I gave to Beth] years ago [before I left]. Why does
+    [Alex have it]?

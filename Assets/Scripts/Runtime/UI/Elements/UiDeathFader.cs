@@ -131,6 +131,8 @@ namespace Runtime.UI.Elements
             yield return new WaitUntil(() => _continue);
             m_continuePrompt.SetActive(false);
 
+            deathCause.GiveNoteToPlayer();
+
             DynamicMusicSceneController.Singleton.PlayProperMusic(MasterManager.Singleton.Time.CurrentDay);
             GameManager.Singleton?.EndCutscene();
             transitionEndedCallback?.Invoke();

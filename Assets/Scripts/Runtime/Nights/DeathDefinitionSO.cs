@@ -1,3 +1,5 @@
+using Runtime.Core;
+using Runtime.Inventory;
 using UnityEngine;
 
 namespace Runtime.Nights
@@ -16,6 +18,9 @@ namespace Runtime.Nights
 
         [Header("Conditions")]
         [SerializeField] private DeathCondition[] m_conditions;
+
+        [Header("Notes")]
+        [SerializeField] public ItemDataSO m_noteForPlayer;
         #endregion
 
         #region Public Methods
@@ -32,6 +37,17 @@ namespace Runtime.Nights
             }
 
             return true;
+        }
+
+        public void GiveNoteToPlayer() {
+            if (!GameManager.Singleton)
+                return;
+
+            var inventory = GameManager.Singleton.GetPlayer()?.Inventory;
+            if (!inventory)
+                return;
+
+            inventory.TryAddItem(m_noteForPlayer);
         }
         #endregion
     }

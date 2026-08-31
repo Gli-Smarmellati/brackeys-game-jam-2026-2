@@ -21,3 +21,4 @@ MonoBehaviour:
     onto the floor, blood pooling out of your wound. \r\nYou\u2019re unable to move
     as you bleed out.  "
   m_conditions: []
+  m_noteForPlayer: {fileID: 11400000, guid: c20413f3ff7afda408b20214c89d1f7c, type: 2}
