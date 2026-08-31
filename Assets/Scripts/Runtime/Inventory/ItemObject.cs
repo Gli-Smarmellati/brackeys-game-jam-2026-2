@@ -11,6 +11,12 @@ namespace Runtime.Inventory
         [SerializeField] private ItemDataSO m_ItemData;
         #endregion
 
+        #region Behaviour Callbacks
+        private void Start() => MasterManager.Singleton.Time.OnDayChanged += OnDayChanged;
+
+        private void OnDestroy() => MasterManager.Singleton.Time.OnDayChanged -= OnDayChanged;
+        #endregion
+
         #region Public Methods
         public ItemDataSO GetItemData() => m_ItemData;
 
@@ -23,7 +29,18 @@ namespace Runtime.Inventory
                 return;
             }
 
-            Destroy(gameObject);
+            gameObject.SetActive(false);
+            // Destroy(gameObject);
+        }
+        #endregion
+
+        #region Event Methods
+        private void OnDayChanged(int totalDays, int currentDay, string actionDetail)
+        {
+            if (!m_ItemData.IsOfType(ItemType.Tool))
+                return;
+
+            gameObject.SetActive(true);
         }
         #endregion
     }

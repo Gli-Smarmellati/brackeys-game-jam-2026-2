@@ -37,7 +37,6 @@ namespace Runtime.Interaction
             MasterManager.Singleton.Time.SpendActions(1);
 
             m_ItemObject.Collect(inventory);
-            gameObject.SetActive(false);
         }
         #endregion
     }
