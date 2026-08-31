@@ -9,13 +9,13 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
-      propertyPath: m_Note
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Highlight
       value: 
       objectReference: {fileID: 2211376025951100968}
+    - target: {fileID: 3763457990973779955, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
+      propertyPath: m_ConditionalItem
+      value: 
+      objectReference: {fileID: 11400000, guid: 17bb37b9e7f1cfa4888bdcb5a0b35ef4, type: 2}
     - target: {fileID: 4497601559055074000, guid: 97b559f674efe7e4a84b7c1d1529dd0f, type: 3}
       propertyPath: m_Name
       value: Vent
