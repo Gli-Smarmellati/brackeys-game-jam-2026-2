@@ -822,7 +822,7 @@ MonoBehaviour:
           m_connectedLinksIds: []
           m_type: 1
         m_speaker: {fileID: 11400000, guid: 21f5f5bb95339aa4bb7070c662fa05eb, type: 2}
-        m_text: <i>- Hungs up -</i>
+        m_text: <i>- Hung up -</i>
     - rid: 1027
       type: {class: TextNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:

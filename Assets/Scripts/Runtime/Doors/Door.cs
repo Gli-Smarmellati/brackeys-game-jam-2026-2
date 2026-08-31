@@ -1,3 +1,4 @@
+using Runtime.Core;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -22,6 +23,8 @@ namespace Runtime.Doors
 
         #region Private Variables
         private static readonly int AnimProp_IsOpen = Animator.StringToHash("Is Open");
+
+        private int _lastDay = -1;
         #endregion
 
         #region Properties
@@ -36,6 +39,20 @@ namespace Runtime.Doors
         private void Awake() => Apply(m_StartOpen);
 
         private void OnEnable() => DoorRegistry.Register(this);
+
+        private void Update()
+        {
+            if (!MasterManager.Singleton || !MasterManager.Singleton.Time)
+                return;
+
+            int day = MasterManager.Singleton.Time.CurrentDay;
+
+            if (day == _lastDay)
+                return;
+
+            _lastDay = day;
+            Apply(m_StartOpen);
+        }
 
         private void OnDisable() => DoorRegistry.Unregister(this);
         #endregion

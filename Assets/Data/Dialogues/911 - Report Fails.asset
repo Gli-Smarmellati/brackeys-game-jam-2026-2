@@ -294,7 +294,7 @@ MonoBehaviour:
           m_connectedLinksIds: []
           m_type: 1
         m_speaker: {fileID: 11400000, guid: 21f5f5bb95339aa4bb7070c662fa05eb, type: 2}
-        m_text: '- Hungs up -'
+        m_text: '- Hung up -'
     - rid: 1008
       type: {class: ExitNode, ns: BranchedDialogues.Runtime.Nodes, asm: ItsTheConnection.BranchedDialogues.Runtime}
       data:
