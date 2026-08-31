@@ -69,7 +69,7 @@ MonoBehaviour:
           m_connectedLinksIds: []
           m_type: 1
         m_speaker: {fileID: 11400000, guid: 91a1e86a8bc9ac2459896b61de4a9413, type: 2}
-        m_text: "Okay\u2026.well I have to go sort some things out, but please settle
+        m_text: "Okay\u2026 well I have to go sort some things out, but please settle
           in and have a look around my humble abode. Go and be an explorer!"
     - rid: 1001
       type: {class: DialogueLinkBase, ns: BranchedDialogues.Runtime.Core, asm: ItsTheConnection.BranchedDialogues.Runtime}
