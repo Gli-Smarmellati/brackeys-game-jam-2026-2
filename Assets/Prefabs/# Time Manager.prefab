@@ -44,4 +44,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 25a6494b855c4034e9a13fd231337718, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MaxTime: 5
+  MaxActions: 6
+  MaxDays: 5
+  actionManager: {fileID: 0}
